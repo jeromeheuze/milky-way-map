@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Star system",
+  "type": "object",
+  "required": ["id", "name", "cross_references", "position_pc", "distance_ly", "planets"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^star:[a-z0-9-]+$" },
+    "name": { "type": "string" },
+    "aliases": { "type": "array", "items": { "type": "string" } },
+    "cross_references": { "type": "array", "items": { "type": "string" } },
+    "position_pc": { "$ref": "#/$defs/value" },
+    "distance_ly": { "$ref": "#/$defs/value" },
+    "apparent_magnitude": { "$ref": "#/$defs/optional" },
+    "colour_index": { "$ref": "#/$defs/optional" },
+    "spectral_type": { "$ref": "#/$defs/optional" },
+    "luminosity_solar": { "$ref": "#/$defs/optional" },
+    "planets": { "type": "array", "items": { "$ref": "#/$defs/planet" } }
+  },
+  "$defs": {
+    "value": {
+      "type": "object",
+      "required": ["value", "provenance", "source"],
+      "additionalProperties": false,
+      "properties": {
+        "value": {},
+        "provenance": { "enum": ["measured", "estimated", "generated"] },
+        "source": { "type": "string" }
+      }
+    },
+    "optional": { "oneOf": [{ "type": "null" }, { "$ref": "#/$defs/value" }] },
+    "planet": {
+      "type": "object",
+      "required": ["id", "name"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^planet:[a-z0-9-]+$" },
+        "name": { "type": "string" },
+        "elements_epoch": { "type": "string", "format": "date" },
+        "discovery_year": { "$ref": "#/$defs/optional" },
+        "orbital_period_days": { "$ref": "#/$defs/optional" },
+        "semi_major_axis_au": { "$ref": "#/$defs/optional" },
+        "eccentricity": { "$ref": "#/$defs/optional" },
+        "radius_earth": { "$ref": "#/$defs/optional" },
+        "mass_earth": { "$ref": "#/$defs/optional" },
+        "mass_kind": { "type": ["string", "null"] }
+      }
+    }
+  }
+}

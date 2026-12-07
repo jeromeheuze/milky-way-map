@@ -1,0 +1,97 @@
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    overflow: hidden;
+    background: #04060c;
+    color: #dfe6f2;
+    font: 14px/1.4 system-ui, sans-serif;
+}
+
+#scene, #labels { position: fixed; inset: 0; }
+#labels { pointer-events: none; }
+
+.label {
+    position: absolute;
+    transform: translate(10px, -50%);
+    white-space: nowrap;
+    color: #fff;
+    text-shadow: 0 0 4px #000, 0 0 4px #000;
+}
+
+.label.ring { color: #6f7d99; transform: translate(-50%, -50%); font-size: 12px; }
+
+/* Between the 3D view and the panels. */
+#fade { position: fixed; inset: 0; background: #04060c; opacity: 0; transition: opacity 0.25s; pointer-events: none; }
+#fade.on { opacity: 1; }
+.label.under { transform: translate(-50%, 0); }
+#trail { top: 12px; left: 12px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; max-width: calc(100vw - 370px); }
+#caveat { left: 12px; bottom: 52px; max-width: 420px; margin: 0; color: #c3cbdc; font-size: 12px; }
+[hidden] { display: none !important; }
+
+.panel {
+    position: fixed;
+    background: rgb(12 17 30 / 0.9);
+    border: 1px solid #25304a;
+    border-radius: 8px;
+    padding: 12px 14px;
+}
+
+#controls { top: 12px; left: 12px; width: 270px; }
+#card { top: 12px; right: 12px; width: 320px; max-height: calc(100vh - 130px); overflow: auto; }
+#notes { left: 12px; right: 12px; bottom: 12px; padding: 6px 14px; color: #8e9ab3; font-size: 12px; }
+#notes p { margin: 2px 0; }
+
+h1 { margin: 0 0 4px; font-size: 16px; }
+h2 { margin: 0 0 8px; font-size: 18px; }
+h3 { margin: 12px 0 4px; font-size: 14px; }
+#status { margin: 0 0 8px; color: #8e9ab3; }
+
+input[type="search"] {
+    width: 100%;
+    margin-top: 4px;
+    padding: 6px 8px;
+    background: #060a14;
+    color: inherit;
+    border: 1px solid #34425f;
+    border-radius: 4px;
+}
+
+ul { list-style: none; margin: 4px 0; padding: 0; }
+
+button {
+    background: #17213a;
+    color: inherit;
+    border: 1px solid #34425f;
+    border-radius: 4px;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+#results button, #card li button { width: 100%; margin-top: 3px; text-align: left; }
+#card > button { margin-top: 6px; }
+.check { display: block; margin: 8px 0; }
+
+dl { margin: 0; }
+dt { color: #8e9ab3; margin-top: 6px; }
+dd { margin: 0; }
+
+.tag {
+    display: inline-block;
+    margin-left: 6px;
+    padding: 0 5px;
+    border: 1px solid #57657f;
+    border-radius: 3px;
+    color: #aeb9cf;
+    font-size: 11px;
+}
+
+.tag.estimated { border-style: dashed; }
+
+@media (max-width: 720px) {
+    #card { top: auto; bottom: 88px; left: 12px; right: 12px; width: auto; max-height: 34vh; z-index: 2; }
+    #trail { right: 12px; max-width: none; }
+    #caveat { top: 100px; bottom: auto; right: 12px; max-width: none; }
+    /* The data credits must stay visible on small screens. */
+    #notes p:first-child { display: none; }
+}
