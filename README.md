@@ -1,6 +1,8 @@
-# Milky Way map
+# ROC Star Chart
 
-A map of the stars within 100 light years, their known planets and our solar system, built from public astronomy data, with the origin of every value recorded. Meant for games and education.
+Real stars and planets for games and education, from [Spaceship Adventures](https://spaceshipadventures.com).
+
+A map of the stars within 100 light years, their known planets and our solar system, built from public astronomy data, with the origin of every value recorded.
 
 Every value is tagged `measured` or `estimated` and names its source. (`generated` is reserved for invented content; there is none yet.) Missing values stay `null`.
 
