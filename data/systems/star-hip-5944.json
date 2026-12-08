@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-5944",
+ "name": "HIP 5944",
+ "aliases": [],
+ "cross_references": [
+  "hip:5944",
+  "hd:7590"
+ ],
+ "position_pc": {
+  "value": [
+   16.044587,
+   5.562801,
+   15.802029
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 75.657,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.59,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.594,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.0834278621501388,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

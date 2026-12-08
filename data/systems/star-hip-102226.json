@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-102226",
+ "name": "HIP 102226",
+ "aliases": [],
+ "cross_references": [
+  "hip:102226",
+  "hd:197396"
+ ],
+ "position_pc": {
+  "value": [
+   15.263893,
+   -17.742363,
+   8.911455
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 81.682,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.26,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.889,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.27139384876415873,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

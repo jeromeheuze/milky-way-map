@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-56997",
+ "name": "61 Ursae Majoris",
+ "aliases": [],
+ "cross_references": [
+  "hip:56997",
+  "hd:101501",
+  "gl:434"
+ ],
+ "position_pc": {
+  "value": [
+   -7.922294,
+   0.656542,
+   5.402774
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 31.349,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.31,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.723,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G8Vvar",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.6047835918818003,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-61946",
+ "name": "GJ 3743",
+ "aliases": [],
+ "cross_references": [
+  "hip:61946",
+  "hd:110463",
+  "gl:3743"
+ ],
+ "position_pc": {
+  "value": [
+   -12.946552,
+   -2.38443,
+   19.316002
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 76.24,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.27,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.955,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.23420706947938236,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

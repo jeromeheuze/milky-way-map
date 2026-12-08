@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-87745",
+ "name": "Gl 697.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:87745",
+  "gl:697.1"
+ ],
+ "position_pc": {
+  "value": [
+   -0.523742,
+   -26.164598,
+   1.717331
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 85.538,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.12,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.46,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.053653739951985156,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-1187",
+ "name": "GJ 1187",
+ "aliases": [],
+ "cross_references": [
+  "gl:1187"
+ ],
+ "position_pc": {
+  "value": [
+   -4.387858,
+   -4.307567,
+   9.344673
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 36.483,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 15.53,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.95,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 6.68651772198e-05,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

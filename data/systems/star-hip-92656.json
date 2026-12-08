@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-92656",
+ "name": "GJ 4082",
+ "aliases": [],
+ "cross_references": [
+  "hip:92656",
+  "gl:4082"
+ ],
+ "position_pc": {
+  "value": [
+   3.215293,
+   -13.689058,
+   -21.758417
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 84.496,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.11,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.48,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.008371436744351556,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

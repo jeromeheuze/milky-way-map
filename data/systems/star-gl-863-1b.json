@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-863-1b",
+ "name": "Gl 863.1B",
+ "aliases": [],
+ "cross_references": [
+  "gl:863.1b"
+ ],
+ "position_pc": {
+  "value": [
+   11.977952,
+   -4.782018,
+   17.617859
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 71.213,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.84,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.01916019832068457,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-169",
+ "name": "GJ 1294A",
+ "aliases": [],
+ "cross_references": [
+  "hip:169",
+  "hd:224953",
+  "gl:1294a"
+ ],
+ "position_pc": {
+  "value": [
+   5.67201,
+   0.053101,
+   -14.239841
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 49.993,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.24,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.39,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.041190778486773716,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

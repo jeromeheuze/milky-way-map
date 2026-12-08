@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-23431",
+ "name": "HIP 23431",
+ "aliases": [],
+ "cross_references": [
+  "hip:23431",
+  "hd:32237"
+ ],
+ "position_pc": {
+  "value": [
+   7.266208,
+   28.179436,
+   7.299756
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 97.857,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.19,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.72,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.4153364054890736,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

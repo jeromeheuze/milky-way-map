@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-11072",
+ "name": "Kappa Fornacis",
+ "aliases": [],
+ "cross_references": [
+  "hip:11072",
+  "hd:14802",
+  "gl:97"
+ ],
+ "position_pc": {
+  "value": [
+   16.330638,
+   11.706947,
+   -8.869059
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 71.635,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.19,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.608,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 3.5285802582852694,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,112 @@
+{
+ "id": "star:hip-98959",
+ "name": "Gl 776",
+ "aliases": [],
+ "cross_references": [
+  "hip:98959",
+  "hd:189567",
+  "gl:776"
+ ],
+ "position_pc": {
+  "value": [
+   3.559782,
+   -5.834946,
+   -16.356595
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 57.819,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.07,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.648,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.021409751989849,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": [
+  {
+   "id": "planet:hd-189567-b",
+   "name": "HD 189567 b",
+   "discovery_year": {
+    "value": 2021,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "orbital_period_days": {
+    "value": 14.288,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "semi_major_axis_au": {
+    "value": 0.111,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "eccentricity": null,
+   "radius_earth": {
+    "value": 2.85,
+    "provenance": "estimated",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "mass_earth": {
+    "value": 8.5,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "mass_kind": "Msini"
+  },
+  {
+   "id": "planet:hd-189567-c",
+   "name": "HD 189567 c",
+   "discovery_year": {
+    "value": 2021,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "orbital_period_days": {
+    "value": 33.688,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "semi_major_axis_au": {
+    "value": 0.197,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "eccentricity": {
+    "value": 0.16,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "radius_earth": {
+    "value": 2.54,
+    "provenance": "estimated",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "mass_earth": {
+    "value": 7.0,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "mass_kind": "Msini"
+  }
+ ]
+}

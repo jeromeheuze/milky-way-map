@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-12749",
+ "name": "GJ 1051",
+ "aliases": [],
+ "cross_references": [
+  "hip:12749",
+  "gl:1051"
+ ],
+ "position_pc": {
+  "value": [
+   20.491288,
+   17.795067,
+   -4.215678
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 89.579,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.92,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.46,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.011209855128753145,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

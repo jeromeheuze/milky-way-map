@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-83797",
+ "name": "HIP 83797",
+ "aliases": [],
+ "cross_references": [
+  "hip:83797",
+  "hd:154387"
+ ],
+ "position_pc": {
+  "value": [
+   -4.206656,
+   -18.049639,
+   -20.763652
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 90.776,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.42,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.111,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K4V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.11513304741558167,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

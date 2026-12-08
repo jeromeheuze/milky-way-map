@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-7339",
+ "name": "Gl 59.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:7339",
+  "hd:9407",
+  "gl:59.1"
+ ],
+ "position_pc": {
+  "value": [
+   6.797516,
+   2.975217,
+   19.27789
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 67.374,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.52,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.686,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G6V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.9162204901219992,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

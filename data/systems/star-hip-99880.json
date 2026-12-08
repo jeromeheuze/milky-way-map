@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-99880",
+ "name": "Gl 786.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:99880",
+  "gl:786.1"
+ ],
+ "position_pc": {
+  "value": [
+   10.073495,
+   -14.951845,
+   16.799692
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 80.374,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.98,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.266,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.053851772199752755,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

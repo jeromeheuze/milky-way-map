@@ -1,0 +1,79 @@
+{
+ "id": "star:gl-3378",
+ "name": "GJ 3378",
+ "aliases": [],
+ "cross_references": [
+  "gl:3378"
+ ],
+ "position_pc": {
+  "value": [
+   -0.019372,
+   3.827631,
+   6.524377
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 24.671,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.71,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0010318106352675907,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": [
+  {
+   "id": "planet:gj-3378-b",
+   "name": "GJ 3378 b",
+   "discovery_year": {
+    "value": 2026,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "orbital_period_days": {
+    "value": 21.45,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "semi_major_axis_au": {
+    "value": 0.09673,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "eccentricity": {
+    "value": 0.0,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "radius_earth": {
+    "value": 1.32,
+    "provenance": "estimated",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "mass_earth": {
+    "value": 2.3,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "mass_kind": "Msini"
+  }
+ ]
+}

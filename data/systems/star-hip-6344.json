@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-6344",
+ "name": "Gl 56.4",
+ "aliases": [],
+ "cross_references": [
+  "hip:6344",
+  "gl:56.4"
+ ],
+ "position_pc": {
+  "value": [
+   3.827456,
+   1.421808,
+   23.520108
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 77.86,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.67,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.292,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K8",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.06723571072343187,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

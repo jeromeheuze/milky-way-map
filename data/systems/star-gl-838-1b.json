@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-838-1b",
+ "name": "Gl 838.1B",
+ "aliases": [],
+ "cross_references": [
+  "gl:838.1b"
+ ],
+ "position_pc": {
+  "value": [
+   20.44764,
+   -13.07712,
+   2.401006
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 79.55,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 14.9,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.75,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0005680675741068,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

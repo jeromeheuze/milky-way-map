@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-3815",
+ "name": "GJ 3815",
+ "aliases": [],
+ "cross_references": [
+  "gl:3815"
+ ],
+ "position_pc": {
+  "value": [
+   -5.42054,
+   -2.907698,
+   14.363276
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 50.962,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 15.69,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.9,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0001126159746908,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

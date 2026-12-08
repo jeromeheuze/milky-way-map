@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-292b",
+ "name": "Gl 292B",
+ "aliases": [],
+ "cross_references": [
+  "gl:292b"
+ ],
+ "position_pc": {
+  "value": [
+   -6.971882,
+   13.075415,
+   -10.262017
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 58.788,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "K3",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.10270698960262815,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

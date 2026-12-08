@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-57959",
+ "name": "Gl 452A",
+ "aliases": [],
+ "cross_references": [
+  "hip:57959",
+  "gl:452a"
+ ],
+ "position_pc": {
+  "value": [
+   -19.3995,
+   0.56999,
+   -2.511811
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 63.827,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.89,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.54,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M4",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.005850594519500051,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

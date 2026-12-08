@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-54532",
+ "name": "Gl 413.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:54532",
+  "gl:413.1"
+ ],
+ "position_pc": {
+  "value": [
+   -9.540629,
+   2.135974,
+   -4.475893
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 35.071,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.44,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.529,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.006717381285473807,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

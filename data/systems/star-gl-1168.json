@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-1168",
+ "name": "GJ 1168",
+ "aliases": [],
+ "cross_references": [
+  "gl:1168"
+ ],
+ "position_pc": {
+  "value": [
+   -15.914889,
+   -5.254338,
+   6.163138
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 58.242,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.02,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.58,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "dM",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0017202834055304336,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-3214",
+ "name": "GJ 3214",
+ "aliases": [],
+ "cross_references": [
+  "gl:3214"
+ ],
+ "position_pc": {
+  "value": [
+   7.940242,
+   9.353483,
+   21.782216
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 81.539,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.33,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.51,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M3.5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.002535128630497907,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

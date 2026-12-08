@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-74190",
+ "name": "GJ 3892",
+ "aliases": [],
+ "cross_references": [
+  "hip:74190",
+  "gl:3892"
+ ],
+ "position_pc": {
+  "value": [
+   -9.768264,
+   -10.622276,
+   0.798432
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 47.139,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.46,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.511,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.004742419852602443,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

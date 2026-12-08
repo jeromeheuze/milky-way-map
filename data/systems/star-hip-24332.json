@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-24332",
+ "name": "HIP 24332",
+ "aliases": [],
+ "cross_references": [
+  "hip:24332",
+  "hd:33632"
+ ],
+ "position_pc": {
+  "value": [
+   4.202759,
+   20.334907,
+   15.839821
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 85.181,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.48,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.542,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F8",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.5205475297324957,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

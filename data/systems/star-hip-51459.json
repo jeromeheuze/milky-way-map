@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-51459",
+ "name": "36 Ursae Majoris",
+ "aliases": [],
+ "cross_references": [
+  "hip:51459",
+  "hd:90839",
+  "gl:395"
+ ],
+ "position_pc": {
+  "value": [
+   -6.613102,
+   2.718087,
+   10.592404
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 41.681,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.82,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.541,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F8V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.6795773139880843,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-85561",
+ "name": "GJ 4008",
+ "aliases": [],
+ "cross_references": [
+  "hip:85561",
+  "hd:158233",
+  "gl:4008"
+ ],
+ "position_pc": {
+  "value": [
+   -2.318307,
+   -17.095595,
+   -7.622063
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 61.516,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.61,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.272,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.04438129803081387,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

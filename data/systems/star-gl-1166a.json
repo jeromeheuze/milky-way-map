@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-1166a",
+ "name": "GJ 1166A",
+ "aliases": [],
+ "cross_references": [
+  "gl:1166a"
+ ],
+ "position_pc": {
+  "value": [
+   -22.583264,
+   -5.151916,
+   9.407576
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 81.539,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.97,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "dM4",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0035318316979195664,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

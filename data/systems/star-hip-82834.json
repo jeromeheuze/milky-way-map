@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-82834",
+ "name": "HIP 82834",
+ "aliases": [],
+ "cross_references": [
+  "hip:82834",
+  "hd:152606"
+ ],
+ "position_pc": {
+  "value": [
+   -4.287748,
+   -14.863408,
+   -9.691855
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 59.539,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.58,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.378,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K4/K5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.042736603149693034,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

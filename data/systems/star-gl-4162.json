@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-4162",
+ "name": "GJ 4162",
+ "aliases": [],
+ "cross_references": [
+  "gl:4162"
+ ],
+ "position_pc": {
+  "value": [
+   12.005058,
+   -13.598716,
+   -10.24597
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 67.949,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.4,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0016504409856522755,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

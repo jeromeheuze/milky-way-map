@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-32366",
+ "name": "Gl 245.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:32366",
+  "hd:49095",
+  "gl:245.1"
+ ],
+ "position_pc": {
+  "value": [
+   -4.076302,
+   20.315775,
+   -12.844197
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 79.512,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.92,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.491,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.2181964198002184,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

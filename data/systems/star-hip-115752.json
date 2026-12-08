@@ -1,0 +1,150 @@
+{
+ "id": "star:hip-115752",
+ "name": "GJ 9827",
+ "aliases": [],
+ "cross_references": [
+  "hip:115752",
+  "gl:9827"
+ ],
+ "position_pc": {
+  "value": [
+   30.001821,
+   -4.339283,
+   -0.680655
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 98.895,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.37,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.272,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.05696393733411833,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": [
+  {
+   "id": "planet:gj-9827-b",
+   "name": "GJ 9827 b",
+   "discovery_year": {
+    "value": 2017,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "orbital_period_days": {
+    "value": 1.208974,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "semi_major_axis_au": {
+    "value": 0.0189,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "eccentricity": {
+    "value": 0.0,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "radius_earth": {
+    "value": 1.44,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "mass_earth": {
+    "value": 4.28,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "mass_kind": "Mass"
+  },
+  {
+   "id": "planet:gj-9827-c",
+   "name": "GJ 9827 c",
+   "discovery_year": {
+    "value": 2017,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "orbital_period_days": {
+    "value": 3.648103,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "semi_major_axis_au": {
+    "value": 0.0395,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "eccentricity": {
+    "value": 0.0,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "radius_earth": {
+    "value": 1.13,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "mass_earth": {
+    "value": 1.86,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "mass_kind": "Mass"
+  },
+  {
+   "id": "planet:gj-9827-d",
+   "name": "GJ 9827 d",
+   "discovery_year": {
+    "value": 2017,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "orbital_period_days": {
+    "value": 6.20183,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "semi_major_axis_au": {
+    "value": 0.053,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "eccentricity": {
+    "value": 0.0,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "radius_earth": {
+    "value": 1.98,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "mass_earth": {
+    "value": 3.02,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "mass_kind": "Mass"
+  }
+ ]
+}

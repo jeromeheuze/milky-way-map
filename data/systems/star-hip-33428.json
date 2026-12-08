@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-33428",
+ "name": "Gl 254",
+ "aliases": [],
+ "cross_references": [
+  "hip:33428",
+  "hd:266611",
+  "gl:254"
+ ],
+ "position_pc": {
+  "value": [
+   -3.888639,
+   15.28971,
+   9.388427
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 59.878,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.68,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.359,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.03940941607322852,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

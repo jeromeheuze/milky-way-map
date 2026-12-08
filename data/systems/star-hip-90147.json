@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-90147",
+ "name": "HIP 90147",
+ "aliases": [],
+ "cross_references": [
+  "hip:90147"
+ ],
+ "position_pc": {
+  "value": [
+   2.662008,
+   -25.537352,
+   -2.314187
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 84.082,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.16,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.383,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.019879250210418815,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

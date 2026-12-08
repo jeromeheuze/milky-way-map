@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-1041b",
+ "name": "GJ 1041B",
+ "aliases": [],
+ "cross_references": [
+  "gl:1041b"
+ ],
+ "position_pc": {
+  "value": [
+   9.313051,
+   5.334067,
+   0.65983
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 35.071,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 14.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0002530463049461,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-81348",
+ "name": "Gl 632.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:81348",
+  "hd:149957",
+  "gl:632.1"
+ ],
+ "position_pc": {
+  "value": [
+   -7.809219,
+   -20.562733,
+   13.266969
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 83.78,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.49,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.2,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0919602196658617,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

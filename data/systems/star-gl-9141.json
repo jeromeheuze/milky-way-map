@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-9141",
+ "name": "GJ 9141",
+ "aliases": [],
+ "cross_references": [
+  "gl:9141"
+ ],
+ "position_pc": {
+  "value": [
+   7.95329,
+   13.931981,
+   20.087056
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 83.845,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.65,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M3.5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.001995262314968879,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-14633",
+ "name": "Gl 122",
+ "aliases": [],
+ "cross_references": [
+  "hip:14633",
+  "gl:122"
+ ],
+ "position_pc": {
+  "value": [
+   3.484956,
+   3.772466,
+   20.66178
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 69.439,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.82,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.321,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.04660151117021838,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

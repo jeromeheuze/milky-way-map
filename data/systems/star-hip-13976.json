@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-13976",
+ "name": "HIP 13976",
+ "aliases": [],
+ "cross_references": [
+  "hip:13976",
+  "hd:18632"
+ ],
+ "position_pc": {
+  "value": [
+   17.085459,
+   17.09245,
+   3.288936
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 79.55,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.97,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.926,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.3360469824606993,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

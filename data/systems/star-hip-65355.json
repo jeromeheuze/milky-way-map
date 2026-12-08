@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-65355",
+ "name": "GJ 3782B",
+ "aliases": [],
+ "cross_references": [
+  "hip:65355",
+  "hd:116443",
+  "gl:3782b"
+ ],
+ "position_pc": {
+  "value": [
+   -15.060939,
+   -5.757294,
+   0.767511
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 52.648,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.35,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.869,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.2606153549998896,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

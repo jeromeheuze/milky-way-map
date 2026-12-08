@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-4353",
+ "name": "GJ 3065",
+ "aliases": [],
+ "cross_references": [
+  "hip:4353",
+  "hd:5425",
+  "gl:3065"
+ ],
+ "position_pc": {
+  "value": [
+   25.691551,
+   6.384307,
+   -15.085163
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 99.377,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.42,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.163,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K4III",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.13791134690235993,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

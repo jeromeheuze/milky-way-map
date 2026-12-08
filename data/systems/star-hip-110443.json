@@ -1,0 +1,81 @@
+{
+ "id": "star:hip-110443",
+ "name": "GJ 1267",
+ "aliases": [],
+ "cross_references": [
+  "hip:110443",
+  "hd:211970",
+  "gl:1267"
+ ],
+ "position_pc": {
+  "value": [
+   7.143656,
+   -3.24539,
+   -11.024756
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 44.135,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.98,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.329,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.04081313915969717,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": [
+  {
+   "id": "planet:hd-211970-b",
+   "name": "HD 211970 b",
+   "discovery_year": {
+    "value": 2019,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "orbital_period_days": {
+    "value": 25.201,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "semi_major_axis_au": {
+    "value": 0.143,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "eccentricity": {
+    "value": 0.15,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "radius_earth": {
+    "value": 3.66,
+    "provenance": "estimated",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "mass_earth": {
+    "value": 13.0,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "mass_kind": "Msini"
+  }
+ ]
+}

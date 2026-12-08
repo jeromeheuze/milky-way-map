@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-101150",
+ "name": "HIP 101150",
+ "aliases": [],
+ "cross_references": [
+  "hip:101150",
+  "hd:340345"
+ ],
+ "position_pc": {
+  "value": [
+   12.948773,
+   -16.848106,
+   10.75368
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 77.675,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.69,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.34,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.06570523909635537,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,116 @@
+{
+ "id": "star:hip-1475",
+ "name": "Groombridge 34",
+ "aliases": [],
+ "cross_references": [
+  "hip:1475",
+  "hd:1326",
+  "gl:15a"
+ ],
+ "position_pc": {
+  "value": [
+   2.571275,
+   0.20667,
+   2.493057
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 11.7,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.09,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.56,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M1V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.006510284984348607,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": [
+  {
+   "id": "planet:gj-15-a-b",
+   "name": "GJ 15 A b",
+   "discovery_year": {
+    "value": 2014,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "orbital_period_days": {
+    "value": 11.4407,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "semi_major_axis_au": {
+    "value": 0.072,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "eccentricity": {
+    "value": 0.094,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "radius_earth": {
+    "value": 1.55,
+    "provenance": "estimated",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "mass_earth": {
+    "value": 3.03,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "mass_kind": "Msini"
+  },
+  {
+   "id": "planet:gj-15-a-c",
+   "name": "GJ 15 A c",
+   "discovery_year": {
+    "value": 2018,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "orbital_period_days": {
+    "value": 7600.0,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "semi_major_axis_au": {
+    "value": 5.4,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "eccentricity": {
+    "value": 0.27,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "radius_earth": {
+    "value": 6.67,
+    "provenance": "estimated",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "mass_earth": {
+    "value": 36.0,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "mass_kind": "Msini"
+  }
+ ]
+}

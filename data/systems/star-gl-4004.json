@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-4004",
+ "name": "GJ 4004",
+ "aliases": [],
+ "cross_references": [
+  "gl:4004"
+ ],
+ "position_pc": {
+  "value": [
+   -0.280605,
+   -2.087699,
+   -12.164665
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 40.266,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.1,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0019195525237613793,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

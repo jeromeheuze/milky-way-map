@@ -1,0 +1,35 @@
+{
+ "id": "star:hip-21492",
+ "name": "HIP 21492",
+ "aliases": [],
+ "cross_references": [
+  "hip:21492"
+ ],
+ "position_pc": {
+  "value": [
+   4.932527,
+   13.014757,
+   23.50298
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 89.089,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.35,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.007461050851930635,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

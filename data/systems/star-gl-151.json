@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-151",
+ "name": "Gl 151",
+ "aliases": [],
+ "cross_references": [
+  "gl:151"
+ ],
+ "position_pc": {
+  "value": [
+   9.387658,
+   13.992984,
+   5.617556
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 57.932,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 15.19,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.31,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "DQ8",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0002305685136947,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

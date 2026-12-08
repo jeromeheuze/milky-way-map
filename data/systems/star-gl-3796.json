@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-3796",
+ "name": "GJ 3796",
+ "aliases": [],
+ "cross_references": [
+  "gl:3796"
+ ],
+ "position_pc": {
+  "value": [
+   -17.125016,
+   -7.885187,
+   -0.745199
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 61.539,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.12,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.58,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M3",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0044014928428681484,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

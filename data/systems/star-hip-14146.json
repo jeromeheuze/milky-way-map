@@ -1,0 +1,48 @@
+{
+ "id": "star:hip-14146",
+ "name": "Tau 3 Eridani",
+ "aliases": [
+  "Tau Eridani",
+  "11 Eridani"
+ ],
+ "cross_references": [
+  "hip:14146",
+  "hd:18978",
+  "gl:121"
+ ],
+ "position_pc": {
+  "value": [
+   17.419759,
+   17.787178,
+   -10.889644
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 88.629,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.08,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.163,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "A4V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 15.010667325703686,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

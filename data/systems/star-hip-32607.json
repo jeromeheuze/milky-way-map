@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-32607",
+ "name": "Alpha Pictoris",
+ "aliases": [],
+ "cross_references": [
+  "hip:32607",
+  "hd:50241",
+  "gl:248"
+ ],
+ "position_pc": {
+  "value": [
+   -2.906455,
+   13.618019,
+   -26.124095
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 96.553,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 3.24,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.225,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "A7IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 38.618908944898976,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

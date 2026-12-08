@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-2112a",
+ "name": "GJ 2112A",
+ "aliases": [],
+ "cross_references": [
+  "gl:2112a"
+ ],
+ "position_pc": {
+  "value": [
+   -9.364408,
+   -11.381854,
+   -7.780756
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 54.36,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.28,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.7,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M3 :",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0011792340206530025,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

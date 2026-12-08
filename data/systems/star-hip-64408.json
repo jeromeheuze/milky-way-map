@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-64408",
+ "name": "Gl 501.2",
+ "aliases": [],
+ "cross_references": [
+  "hip:64408",
+  "hd:114613",
+  "gl:501.2"
+ ],
+ "position_pc": {
+  "value": [
+   -15.531004,
+   -5.050305,
+   -12.669384
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 67.416,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.85,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.693,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 4.2736603149693035,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

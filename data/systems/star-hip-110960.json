@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-110960",
+ "name": "Zeta 1 Aquarii",
+ "aliases": [
+  "Zeta Aquarii",
+  "55 Aquarii"
+ ],
+ "cross_references": [
+  "hip:110960",
+  "hd:213051"
+ ],
+ "position_pc": {
+  "value": [
+   25.969719,
+   -10.912416,
+   -0.009819
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 91.875,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 3.65,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.406,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F3III-IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 23.96624529408638,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

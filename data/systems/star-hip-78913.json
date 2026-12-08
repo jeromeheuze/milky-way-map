@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-78913",
+ "name": "Gl 612",
+ "aliases": [],
+ "cross_references": [
+  "hip:78913",
+  "hd:144872",
+  "gl:612"
+ ],
+ "position_pc": {
+  "value": [
+   -8.725434,
+   -16.153069,
+   14.672761
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 76.653,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.58,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.963,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.17799180203953346,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

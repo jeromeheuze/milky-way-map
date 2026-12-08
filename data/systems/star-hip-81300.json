@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-81300",
+ "name": "12 Ophiuchi",
+ "aliases": [],
+ "cross_references": [
+  "hip:81300",
+  "hd:149661",
+  "gl:631"
+ ],
+ "position_pc": {
+  "value": [
+   -3.477447,
+   -9.101465,
+   -0.395514
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 31.804,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.77,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.827,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.4073802778041125,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,43 @@
+{
+ "id": "star:hip-73481",
+ "name": "HIP 73481",
+ "aliases": [],
+ "cross_references": [
+  "hip:73481"
+ ],
+ "position_pc": {
+  "value": [
+   -5.233454,
+   -5.280124,
+   28.261235
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 95.312,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.74,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.552,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.09453660459579652,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

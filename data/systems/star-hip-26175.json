@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-26175",
+ "name": "HIP 26175",
+ "aliases": [],
+ "cross_references": [
+  "hip:26175",
+  "hd:37065"
+ ],
+ "position_pc": {
+  "value": [
+   2.678773,
+   24.274054,
+   -10.603017
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 86.836,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.8,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.923,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.18638029723461977,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-742",
+ "name": "Gl 742",
+ "aliases": [],
+ "cross_references": [
+  "gl:742"
+ ],
+ "position_pc": {
+  "value": [
+   1.14891,
+   -4.274632,
+   12.614979
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 43.604,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.2,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.05,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "DXP5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0008165823713586,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

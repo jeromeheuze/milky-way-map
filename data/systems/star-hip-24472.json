@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-24472",
+ "name": "GJ 3340",
+ "aliases": [],
+ "cross_references": [
+  "hip:24472",
+  "gl:3340"
+ ],
+ "position_pc": {
+  "value": [
+   4.331378,
+   21.842054,
+   -2.871007
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 73.228,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.54,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.52,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.010626738654024637,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

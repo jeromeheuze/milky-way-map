@@ -1,0 +1,43 @@
+{
+ "id": "star:hip-4067",
+ "name": "HIP 4067",
+ "aliases": [],
+ "cross_references": [
+  "hip:4067"
+ ],
+ "position_pc": {
+  "value": [
+   26.612295,
+   6.163022,
+   3.258762
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 89.727,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.8,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.465,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K7",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.01255451673687138,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-38082",
+ "name": "Gl 289",
+ "aliases": [],
+ "cross_references": [
+  "hip:38082",
+  "gl:289"
+ ],
+ "position_pc": {
+  "value": [
+   -6.302434,
+   12.33287,
+   5.141973
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 48.184,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.46,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.51,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.004952220800885213,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

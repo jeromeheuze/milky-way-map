@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-21865",
+ "name": "HIP 21865",
+ "aliases": [],
+ "cross_references": [
+  "hip:21865",
+  "hd:29985"
+ ],
+ "position_pc": {
+  "value": [
+   8.443726,
+   23.87328,
+   -17.028739
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 99.529,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.98,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.199,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5/M0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.08264184417157948,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

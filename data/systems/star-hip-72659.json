@@ -1,0 +1,49 @@
+{
+ "id": "star:hip-72659",
+ "name": "Xi Boötis A",
+ "aliases": [
+  "37 Boötis A",
+  "Xi Boötis",
+  "37 Boötis"
+ ],
+ "cross_references": [
+  "hip:72659",
+  "hd:131156",
+  "gl:566a"
+ ],
+ "position_pc": {
+  "value": [
+   -4.650321,
+   -4.313397,
+   2.196442
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 21.893,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.54,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.72,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G8V + K4V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.5992389025834781,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

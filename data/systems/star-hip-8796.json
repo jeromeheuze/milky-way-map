@@ -1,0 +1,48 @@
+{
+ "id": "star:hip-8796",
+ "name": "Mothallah",
+ "aliases": [
+  "Alpha Trianguli",
+  "2 Trianguli"
+ ],
+ "cross_references": [
+  "hip:8796",
+  "hd:11443",
+  "gl:78.1"
+ ],
+ "position_pc": {
+  "value": [
+   14.872602,
+   7.99818,
+   9.584806
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 63.331,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 3.42,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.488,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F6IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 14.073431383183483,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

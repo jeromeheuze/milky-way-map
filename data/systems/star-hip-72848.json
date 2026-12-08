@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-72848",
+ "name": "Gl 567",
+ "aliases": [],
+ "cross_references": [
+  "hip:72848",
+  "hd:131511",
+  "gl:567"
+ ],
+ "position_pc": {
+  "value": [
+   -7.906486,
+   -7.463478,
+   3.776241
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 37.541,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.841,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.4591980128368683,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

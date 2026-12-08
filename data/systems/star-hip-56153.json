@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-56153",
+ "name": "Gl 429.4",
+ "aliases": [],
+ "cross_references": [
+  "hip:56153",
+  "hd:304391",
+  "gl:429.4"
+ ],
+ "position_pc": {
+  "value": [
+   -12.301997,
+   1.587729,
+   -19.198591
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 74.55,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.34,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.046,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K4V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.20989398836235235,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

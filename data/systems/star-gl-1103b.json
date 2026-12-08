@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-1103b",
+ "name": "GJ 1103B",
+ "aliases": [],
+ "cross_references": [
+  "gl:1103b"
+ ],
+ "position_pc": {
+  "value": [
+   -4.122923,
+   7.760035,
+   -0.000173
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 28.66,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 15.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 6.72357107234e-05,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

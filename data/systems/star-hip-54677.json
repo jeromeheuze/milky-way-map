@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-54677",
+ "name": "Gl 416",
+ "aliases": [],
+ "cross_references": [
+  "hip:54677",
+  "hd:97233",
+  "gl:416"
+ ],
+ "position_pc": {
+  "value": [
+   -20.37224,
+   4.37189,
+   -5.57965
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 70.353,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.06,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.203,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K4V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.09629417129715555,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

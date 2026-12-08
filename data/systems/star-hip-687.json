@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-687",
+ "name": "GJ 3008",
+ "aliases": [],
+ "cross_references": [
+  "hip:687",
+  "gl:3008"
+ ],
+ "position_pc": {
+  "value": [
+   20.736513,
+   0.765325,
+   6.51252
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 70.934,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.73,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.46,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0210280983703774,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

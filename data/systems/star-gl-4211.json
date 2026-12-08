@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-4211",
+ "name": "GJ 4211",
+ "aliases": [],
+ "cross_references": [
+  "gl:4211"
+ ],
+ "position_pc": {
+  "value": [
+   15.812367,
+   -10.941888,
+   -0.260334
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 62.722,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.57,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.56,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.003019951720402013,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

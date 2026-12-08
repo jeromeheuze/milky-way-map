@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-802",
+ "name": "Gl 802",
+ "aliases": [],
+ "cross_references": [
+  "gl:802"
+ ],
+ "position_pc": {
+  "value": [
+   5.871867,
+   -6.795771,
+   12.995078
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 51.526,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 14.68,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.79,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "dM5  e",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0002918770848197,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

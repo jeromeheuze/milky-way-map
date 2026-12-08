@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-57443",
+ "name": "Gl 442A",
+ "aliases": [],
+ "cross_references": [
+  "hip:57443",
+  "hd:102365",
+  "gl:442a"
+ ],
+ "position_pc": {
+  "value": [
+   -6.99949,
+   0.412234,
+   -5.988563
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 30.074,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.89,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.664,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G3/G5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.8195963204818458,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

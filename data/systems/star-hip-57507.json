@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-57507",
+ "name": "Gl 446",
+ "aliases": [],
+ "cross_references": [
+  "hip:57507",
+  "hd:102438",
+  "gl:446"
+ ],
+ "position_pc": {
+  "value": [
+   -15.065328,
+   0.838098,
+   -8.812314
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 56.991,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.48,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.681,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.6804559249946379,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

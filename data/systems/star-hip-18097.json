@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-18097",
+ "name": "HIP 18097",
+ "aliases": [],
+ "cross_references": [
+  "hip:18097",
+  "hd:24206"
+ ],
+ "position_pc": {
+  "value": [
+   13.181945,
+   21.114644,
+   10.397903
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 87.984,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.57,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.684,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.5942921586155724,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

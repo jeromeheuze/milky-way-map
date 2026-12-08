@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-3306",
+ "name": "GJ 3306",
+ "aliases": [],
+ "cross_references": [
+  "gl:3306"
+ ],
+ "position_pc": {
+  "value": [
+   3.299977,
+   8.804084,
+   -1.458691
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 31.033,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.77,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.33,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "DQ7",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0002447935666196,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

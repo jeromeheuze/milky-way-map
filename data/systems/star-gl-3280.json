@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-3280",
+ "name": "GJ 3280",
+ "aliases": [],
+ "cross_references": [
+  "gl:3280"
+ ],
+ "position_pc": {
+  "value": [
+   8.730148,
+   19.797874,
+   13.758255
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 83.63,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.44,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.51,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "k-m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.006053408747539136,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-9664b",
+ "name": "GJ 9664B",
+ "aliases": [],
+ "cross_references": [
+  "gl:9664b"
+ ],
+ "position_pc": {
+  "value": [
+   6.18928,
+   -12.893098,
+   -23.813169
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 90.599,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.7,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.222433399848511,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

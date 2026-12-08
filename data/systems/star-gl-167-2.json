@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-167-2",
+ "name": "Gl 167.2",
+ "aliases": [],
+ "cross_references": [
+  "gl:167.2"
+ ],
+ "position_pc": {
+  "value": [
+   7.540019,
+   15.659453,
+   -8.495108
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 63.086,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.8,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.38,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.006211550208324409,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

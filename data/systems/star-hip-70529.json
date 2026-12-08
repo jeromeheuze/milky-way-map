@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-70529",
+ "name": "Gl 548A",
+ "aliases": [],
+ "cross_references": [
+  "hip:70529",
+  "gl:548a"
+ ],
+ "position_pc": {
+  "value": [
+   -12.063243,
+   -8.903918,
+   6.555773
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 53.372,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.77,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.419,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M1",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.02881376434839697,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

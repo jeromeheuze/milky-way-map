@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-10370",
+ "name": "HIP 10370",
+ "aliases": [],
+ "cross_references": [
+  "hip:10370"
+ ],
+ "position_pc": {
+  "value": [
+   19.770679,
+   13.039325,
+   -16.710938
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 94.538,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.83,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.456,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.013564381629092674,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

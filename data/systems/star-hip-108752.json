@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-108752",
+ "name": "Gl 844",
+ "aliases": [],
+ "cross_references": [
+  "hip:108752",
+  "gl:844"
+ ],
+ "position_pc": {
+  "value": [
+   13.501678,
+   -7.653087,
+   4.587594
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 52.784,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.65,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.498,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.01253141174941415,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hd-225732",
+ "name": "Gl 767.1B",
+ "aliases": [],
+ "cross_references": [
+  "hd:225732",
+  "gl:767.1b"
+ ],
+ "position_pc": {
+  "value": [
+   7.772171,
+   -15.509804,
+   11.582897
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 68.034,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.56,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.04,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "dK6",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.14282360800191823,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

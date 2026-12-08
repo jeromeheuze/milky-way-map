@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3079",
+ "name": "GJ 3079",
+ "aliases": [],
+ "cross_references": [
+  "gl:3079"
+ ],
+ "position_pc": {
+  "value": [
+   9.595226,
+   3.139221,
+   -0.327295
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 32.945,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 14.09,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "DAwk",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0002054944041345,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-23932",
+ "name": "Gl 190",
+ "aliases": [],
+ "cross_references": [
+  "hip:23932",
+  "gl:190"
+ ],
+ "position_pc": {
+  "value": [
+   1.95987,
+   8.588938,
+   -2.891723
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 30.242,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.28,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.52,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.005786287388179515,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

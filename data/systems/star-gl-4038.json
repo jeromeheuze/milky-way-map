@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-4038",
+ "name": "GJ 4038",
+ "aliases": [],
+ "cross_references": [
+  "gl:4038"
+ ],
+ "position_pc": {
+  "value": [
+   -0.174307,
+   -13.552741,
+   3.829618
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 45.937,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.21,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0022573557110214474,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

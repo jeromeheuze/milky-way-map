@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-2072",
+ "name": "Kappa Phoenicis",
+ "aliases": [],
+ "cross_references": [
+  "hip:2072",
+  "hd:2262",
+  "gl:20"
+ ],
+ "position_pc": {
+  "value": [
+   17.106924,
+   1.964466,
+   -16.443574
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 77.656,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 3.93,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.175,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "A7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 13.231223331133709,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-94376",
+ "name": "Altais",
+ "aliases": [
+  "Delta Draconis",
+  "57 Draconis"
+ ],
+ "cross_references": [
+  "hip:94376",
+  "hd:180711"
+ ],
+ "position_pc": {
+  "value": [
+   3.534238,
+   -10.788301,
+   27.627312
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 97.418,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 3.07,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.99,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G9III",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 45.96211446660011,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

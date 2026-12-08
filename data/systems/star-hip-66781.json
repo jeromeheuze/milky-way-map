@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-66781",
+ "name": "HIP 66781",
+ "aliases": [],
+ "cross_references": [
+  "hip:66781",
+  "hd:119332"
+ ],
+ "position_pc": {
+  "value": [
+   -12.219251,
+   -5.77754,
+   20.597865
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 80.354,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.77,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.83,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0IV-V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.4122873407228865,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

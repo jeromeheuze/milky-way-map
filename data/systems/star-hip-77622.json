@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-77622",
+ "name": "Epsilon Serpentis",
+ "aliases": [
+  "37 Serpentis"
+ ],
+ "cross_references": [
+  "hip:77622",
+  "hd:141795",
+  "gl:3921"
+ ],
+ "position_pc": {
+  "value": [
+   -11.504554,
+   -18.201236,
+   1.686207
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 70.444,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 3.71,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.147,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "A2m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 13.32907464231338,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

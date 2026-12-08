@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-15371",
+ "name": "Zeta 2 Reticuli",
+ "aliases": [
+  "Zeta Reticuli"
+ ],
+ "cross_references": [
+  "hip:15371",
+  "hd:20807",
+  "gl:138"
+ ],
+ "position_pc": {
+  "value": [
+   3.603559,
+   4.227199,
+   -10.6734
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 39.244,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.24,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G1V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.0111137119549065,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

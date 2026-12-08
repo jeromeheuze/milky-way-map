@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-3145",
+ "name": "GJ 3145",
+ "aliases": [],
+ "cross_references": [
+  "gl:3145"
+ ],
+ "position_pc": {
+  "value": [
+   18.392746,
+   12.384539,
+   -4.986007
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 74.127,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.5,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M3",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.002839226239424905,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-1162",
+ "name": "GJ 1162",
+ "aliases": [],
+ "cross_references": [
+  "gl:1162"
+ ],
+ "position_pc": {
+  "value": [
+   -19.463563,
+   -3.325551,
+   -1.49319
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 64.585,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.52,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0013353650333271859,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

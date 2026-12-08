@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-4342",
+ "name": "GJ 4342",
+ "aliases": [],
+ "cross_references": [
+  "gl:4342"
+ ],
+ "position_pc": {
+  "value": [
+   18.308502,
+   -1.972297,
+   10.658446
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 69.395,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.21,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0020511621788255625,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hd-7438",
+ "name": "Gl 54.2B",
+ "aliases": [],
+ "cross_references": [
+  "hd:7438",
+  "gl:54.2b"
+ ],
+ "position_pc": {
+  "value": [
+   22.892911,
+   7.700849,
+   -3.355702
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 79.531,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.85,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.78,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K1 V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.37531852423791395,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

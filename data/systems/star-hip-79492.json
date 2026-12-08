@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-79492",
+ "name": "Gl 615.1A",
+ "aliases": [],
+ "cross_references": [
+  "hip:79492",
+  "hd:145958",
+  "gl:615.1a"
+ ],
+ "position_pc": {
+  "value": [
+   -10.293638,
+   -20.490568,
+   5.516595
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 76.924,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.68,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.764,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G8V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.0308607400626255,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

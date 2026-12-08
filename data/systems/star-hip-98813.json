@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-98813",
+ "name": "HIP 98813",
+ "aliases": [],
+ "cross_references": [
+  "hip:98813",
+  "hd:189931"
+ ],
+ "position_pc": {
+  "value": [
+   11.240055,
+   -18.698344,
+   -16.969438
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 90.148,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.91,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.614,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G1V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.1460405911366023,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

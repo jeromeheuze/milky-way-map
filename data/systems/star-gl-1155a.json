@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-1155a",
+ "name": "GJ 1155A",
+ "aliases": [],
+ "cross_references": [
+  "gl:1155a"
+ ],
+ "position_pc": {
+  "value": [
+   -21.651491,
+   -1.595139,
+   1.126088
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 70.903,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.28,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.62,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "sdM3",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0020063190647905725,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

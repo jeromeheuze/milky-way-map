@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-31634",
+ "name": "Gl 240",
+ "aliases": [],
+ "cross_references": [
+  "hip:31634",
+  "gl:240"
+ ],
+ "position_pc": {
+  "value": [
+   -1.593362,
+   9.73352,
+   -11.770307
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 50.086,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.61,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.456,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.029403565736725056,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

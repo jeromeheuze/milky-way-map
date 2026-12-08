@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-46843",
+ "name": "Gl 354.1A",
+ "aliases": [],
+ "cross_references": [
+  "hip:46843",
+  "hd:82443",
+  "gl:354.1a"
+ ],
+ "position_pc": {
+  "value": [
+   -12.69339,
+   9.501976,
+   8.074989
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 58.035,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.05,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.779,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.41725351123179355,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-42291",
+ "name": "Gl 312",
+ "aliases": [],
+ "cross_references": [
+  "hip:42291",
+  "hd:73524",
+  "gl:312"
+ ],
+ "position_pc": {
+  "value": [
+   -13.277366,
+   16.202546,
+   -17.669504
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 89.383,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.53,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.598,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G1V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.5980854594730907,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

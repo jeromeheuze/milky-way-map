@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-47620",
+ "name": "Gl 360",
+ "aliases": [],
+ "cross_references": [
+  "hip:47620",
+  "gl:360"
+ ],
+ "position_pc": {
+  "value": [
+   -3.464414,
+   2.368123,
+   11.550894
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 40.083,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.56,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.463,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M3",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.007855973322609887,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

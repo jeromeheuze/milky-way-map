@@ -1,0 +1,46 @@
+{
+ "id": "star:hip-6813",
+ "name": "Omega Andromedae",
+ "aliases": [
+  "48 Andromedae"
+ ],
+ "cross_references": [
+  "hip:6813",
+  "hd:8799"
+ ],
+ "position_pc": {
+  "value": [
+   18.641784,
+   7.499275,
+   20.380957
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 93.348,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.83,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.421,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F5IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 8.340651974086626,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

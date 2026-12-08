@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-406",
+ "name": "Wolf 359",
+ "aliases": [],
+ "cross_references": [
+  "gl:406"
+ ],
+ "position_pc": {
+  "value": [
+   -2.282811,
+   0.649334,
+   0.292057
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 7.797,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.45,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 2.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M6",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.0758692705e-05,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

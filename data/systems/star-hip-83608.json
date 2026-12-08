@@ -1,0 +1,49 @@
+{
+ "id": "star:hip-83608",
+ "name": "Mu Draconis B",
+ "aliases": [
+  "21 Draconis B",
+  "Mu Draconis",
+  "21 Draconis"
+ ],
+ "cross_references": [
+  "hip:83608",
+  "hd:154905",
+  "gl:9584b"
+ ],
+ "position_pc": {
+  "value": [
+   -3.766782,
+   -15.491692,
+   22.326644
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 89.48,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.91,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.471,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 7.125248247522669,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

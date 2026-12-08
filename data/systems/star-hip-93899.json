@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-93899",
+ "name": "Gl 745B",
+ "aliases": [],
+ "cross_references": [
+  "hip:93899",
+  "hd:349726",
+  "gl:745b"
+ ],
+ "position_pc": {
+  "value": [
+   2.364482,
+   -7.829067,
+   3.119241
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 28.547,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.76,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.57,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.00331436245009259,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

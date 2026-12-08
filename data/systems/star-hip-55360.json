@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-55360",
+ "name": "Gl 424",
+ "aliases": [],
+ "cross_references": [
+  "hip:55360",
+  "gl:424"
+ ],
+ "position_pc": {
+  "value": [
+   -3.594174,
+   0.632449,
+   8.137924
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 29.087,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.31,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.412,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M1Vvar",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.013073744701631328,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

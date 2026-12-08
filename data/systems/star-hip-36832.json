@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-36832",
+ "name": "HIP 36832",
+ "aliases": [],
+ "cross_references": [
+  "hip:36832",
+  "hd:61033"
+ ],
+ "position_pc": {
+  "value": [
+   -6.97933,
+   15.962292,
+   -23.092291
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 94.347,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.59,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.724,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5/G6V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.6711197196984207,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

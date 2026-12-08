@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-95417",
+ "name": "Gl 757",
+ "aliases": [],
+ "cross_references": [
+  "hip:95417",
+  "gl:757"
+ ],
+ "position_pc": {
+  "value": [
+   9.800054,
+   -25.341269,
+   -11.011797
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 95.619,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.91,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.391,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K4",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.032389183499687724,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

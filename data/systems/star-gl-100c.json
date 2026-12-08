@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-100c",
+ "name": "Gl 100C",
+ "aliases": [],
+ "cross_references": [
+  "gl:100c"
+ ],
+ "position_pc": {
+  "value": [
+   14.157466,
+   10.721933,
+   -6.477068
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 61.655,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.85,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.61,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M3",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0022552775667452445,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

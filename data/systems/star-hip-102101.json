@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-102101",
+ "name": "GJ 4156",
+ "aliases": [],
+ "cross_references": [
+  "hip:102101",
+  "gl:4156"
+ ],
+ "position_pc": {
+  "value": [
+   8.450472,
+   -9.940748,
+   20.424706
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 79.049,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.27,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.36,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.03988411869090523,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

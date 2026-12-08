@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-387b",
+ "name": "Gl 387B",
+ "aliases": [],
+ "cross_references": [
+  "gl:387b"
+ ],
+ "position_pc": {
+  "value": [
+   -18.835318,
+   9.059771,
+   8.918207
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 74.11,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.4,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M1",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.01238226230958992,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

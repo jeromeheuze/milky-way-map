@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-5521",
+ "name": "HIP 5521",
+ "aliases": [],
+ "cross_references": [
+  "hip:5521",
+  "hd:6963"
+ ],
+ "position_pc": {
+  "value": [
+   18.88992,
+   6.019319,
+   18.443781
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 88.318,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.66,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.73,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.5510614111390657,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

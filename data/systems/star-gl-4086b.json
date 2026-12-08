@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-4086b",
+ "name": "GJ 4086B",
+ "aliases": [],
+ "cross_references": [
+  "gl:4086b"
+ ],
+ "position_pc": {
+  "value": [
+   3.407853,
+   -14.163419,
+   -20.317089
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 81.539,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.3,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.006546361740672741,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

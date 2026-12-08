@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3361b",
+ "name": "GJ 3361B",
+ "aliases": [],
+ "cross_references": [
+  "gl:3361b"
+ ],
+ "position_pc": {
+  "value": [
+   1.649117,
+   17.255206,
+   -18.015904
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 81.539,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.7,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "K5 V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.07177942912713615,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

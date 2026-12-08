@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-114703",
+ "name": "HIP 114703",
+ "aliases": [],
+ "cross_references": [
+  "hip:114703",
+  "hd:219175"
+ ],
+ "position_pc": {
+  "value": [
+   24.622095,
+   -4.995232,
+   -3.948342
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 82.949,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.2,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.651,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.29566505650829406,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

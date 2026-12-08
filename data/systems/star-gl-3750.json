@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3750",
+ "name": "GJ 3750",
+ "aliases": [],
+ "cross_references": [
+  "gl:3750"
+ ],
+ "position_pc": {
+  "value": [
+   -9.504677,
+   -2.032767,
+   15.762734
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 60.399,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 15.56,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "DC8 :",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0001783199772233,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

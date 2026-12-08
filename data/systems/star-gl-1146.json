@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-1146",
+ "name": "GJ 1146",
+ "aliases": [],
+ "cross_references": [
+  "gl:1146"
+ ],
+ "position_pc": {
+  "value": [
+   -18.154991,
+   3.067387,
+   1.98049
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 60.399,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.58,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.64,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "k-m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.001104587183988628,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

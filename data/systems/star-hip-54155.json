@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-54155",
+ "name": "HIP 54155",
+ "aliases": [],
+ "cross_references": [
+  "hip:54155",
+  "hd:96064"
+ ],
+ "position_pc": {
+  "value": [
+   -25.443691,
+   6.262377,
+   -1.933928
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 85.695,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.64,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.77,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.5286886658508808,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

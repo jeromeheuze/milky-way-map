@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-1223",
+ "name": "GJ 1223",
+ "aliases": [],
+ "cross_references": [
+  "gl:1223"
+ ],
+ "position_pc": {
+  "value": [
+   0.114678,
+   -9.49854,
+   7.293091
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 39.06,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 14.85,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.77,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0001434828518233,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

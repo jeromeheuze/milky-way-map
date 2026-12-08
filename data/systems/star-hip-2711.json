@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-2711",
+ "name": "Gl 22.2",
+ "aliases": [],
+ "cross_references": [
+  "hip:2711",
+  "hd:3158",
+  "gl:22.2"
+ ],
+ "position_pc": {
+  "value": [
+   15.383147,
+   2.330868,
+   -20.183809
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 83.118,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.57,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.472,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F3IV-V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 3.3450298682601365,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

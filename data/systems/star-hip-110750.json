@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-110750",
+ "name": "HIP 110750",
+ "aliases": [],
+ "cross_references": [
+  "hip:110750",
+  "hd:212658"
+ ],
+ "position_pc": {
+  "value": [
+   23.603371,
+   -10.235436,
+   -8.953297
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 88.847,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.25,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.135,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K3/K4V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.12894366199598703,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

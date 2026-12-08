@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-81746",
+ "name": "HIP 81746",
+ "aliases": [],
+ "cross_references": [
+  "hip:81746",
+  "hd:150248"
+ ],
+ "position_pc": {
+  "value": [
+   -6.260252,
+   -17.636829,
+   -18.957372
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 86.883,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.03,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.653,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.9532350439205145,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

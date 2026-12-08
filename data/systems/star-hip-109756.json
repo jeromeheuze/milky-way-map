@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-109756",
+ "name": "GJ 4265",
+ "aliases": [],
+ "cross_references": [
+  "hip:109756",
+  "gl:4265"
+ ],
+ "position_pc": {
+  "value": [
+   23.650799,
+   -11.806182,
+   2.441269
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 86.582,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.82,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.456,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2V:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.01148153621496883,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

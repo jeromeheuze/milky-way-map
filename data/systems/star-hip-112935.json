@@ -1,0 +1,49 @@
+{
+ "id": "star:hip-112935",
+ "name": "Sigma Pegasi A",
+ "aliases": [
+  "49 Pegasi A",
+  "Sigma Pegasi",
+  "49 Pegasi"
+ ],
+ "cross_references": [
+  "hip:112935",
+  "hd:216385",
+  "gl:9801a"
+ ],
+ "position_pc": {
+  "value": [
+   25.716183,
+   -7.81302,
+   4.65967
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 88.968,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.16,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.487,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F7IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 5.592422830409,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

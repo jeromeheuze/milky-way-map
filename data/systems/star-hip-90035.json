@@ -1,0 +1,43 @@
+{
+ "id": "star:hip-90035",
+ "name": "HIP 90035",
+ "aliases": [],
+ "cross_references": [
+  "hip:90035"
+ ],
+ "position_pc": {
+  "value": [
+   2.603246,
+   -26.685418,
+   0.799078
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 87.488,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.12,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.258,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.05613064076752009,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

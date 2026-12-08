@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-36927",
+ "name": "HIP 36927",
+ "aliases": [],
+ "cross_references": [
+  "hip:36927",
+  "hd:61214"
+ ],
+ "position_pc": {
+  "value": [
+   -6.231632,
+   14.087815,
+   -20.033948
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 82.425,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.78,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.049,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K3IV-V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.1710802987599327,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

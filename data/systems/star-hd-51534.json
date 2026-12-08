@@ -1,0 +1,40 @@
+{
+ "id": "star:hd-51534",
+ "name": "GJ 3418",
+ "aliases": [],
+ "cross_references": [
+  "hd:51534",
+  "gl:3418"
+ ],
+ "position_pc": {
+  "value": [
+   -5.073679,
+   19.54707,
+   5.118224
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 67.949,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.28,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "G5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.1843316879505754,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

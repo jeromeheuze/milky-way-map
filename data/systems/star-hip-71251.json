@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-71251",
+ "name": "HIP 71251",
+ "aliases": [],
+ "cross_references": [
+  "hip:71251",
+  "hd:128332"
+ ],
+ "position_pc": {
+  "value": [
+   -12.45518,
+   -9.930882,
+   24.590791
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 95.563,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.46,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.526,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.9480495532907638,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

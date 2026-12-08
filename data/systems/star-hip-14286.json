@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-14286",
+ "name": "GJ 3194A",
+ "aliases": [],
+ "cross_references": [
+  "hip:14286",
+  "hd:18757",
+  "gl:3194a"
+ ],
+ "position_pc": {
+  "value": [
+   7.972592,
+   8.267447,
+   21.335781
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 79.03,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.64,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.634,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G4V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.1292757442094157,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

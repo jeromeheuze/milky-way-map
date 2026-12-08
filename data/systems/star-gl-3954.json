@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3954",
+ "name": "GJ 3954",
+ "aliases": [],
+ "cross_references": [
+  "gl:3954"
+ ],
+ "position_pc": {
+  "value": [
+   -4.493949,
+   -10.433779,
+   -3.558784
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 38.828,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 14.3,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0002352881201938,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-3158",
+ "name": "GJ 3158",
+ "aliases": [],
+ "cross_references": [
+  "gl:3158"
+ ],
+ "position_pc": {
+  "value": [
+   17.67531,
+   13.330749,
+   1.229662
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 72.318,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 17.46,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 2.06,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 4.44221935471e-05,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

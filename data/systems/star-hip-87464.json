@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-87464",
+ "name": "HIP 87464",
+ "aliases": [],
+ "cross_references": [
+  "hip:87464",
+  "hd:162598"
+ ],
+ "position_pc": {
+  "value": [
+   -1.001487,
+   -29.707455,
+   -3.945168
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 97.798,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.94,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.151,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.08279421637123341,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

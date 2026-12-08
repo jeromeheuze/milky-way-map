@@ -1,0 +1,35 @@
+{
+ "id": "star:hip-86489",
+ "name": "HIP 86489",
+ "aliases": [],
+ "cross_references": [
+  "hip:86489"
+ ],
+ "position_pc": {
+  "value": [
+   -1.523466,
+   -17.811596,
+   -17.182491
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 80.872,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.66,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.029160837985212282,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

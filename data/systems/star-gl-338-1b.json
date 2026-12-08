@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-338-1b",
+ "name": "Gl 338.1B",
+ "aliases": [],
+ "cross_references": [
+  "gl:338.1b"
+ ],
+ "position_pc": {
+  "value": [
+   -4.562149,
+   3.910395,
+   26.546779
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 88.774,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.025680294506673466,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

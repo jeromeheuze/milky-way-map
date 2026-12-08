@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-8433",
+ "name": "GJ 3115",
+ "aliases": [],
+ "cross_references": [
+  "hip:8433",
+  "hd:11007",
+  "gl:3115"
+ ],
+ "position_pc": {
+  "value": [
+   20.855444,
+   10.705904,
+   15.044369
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 90.852,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.78,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.572,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F8V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 3.2960971217745763,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

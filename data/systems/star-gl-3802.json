@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3802",
+ "name": "GJ 3802",
+ "aliases": [],
+ "cross_references": [
+  "gl:3802"
+ ],
+ "position_pc": {
+  "value": [
+   -17.439186,
+   -8.413087,
+   3.092021
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 63.952,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.09,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0019444644164481285,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

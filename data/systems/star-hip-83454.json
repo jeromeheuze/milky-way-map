@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-83454",
+ "name": "GJ 9582B",
+ "aliases": [],
+ "cross_references": [
+  "hip:83454",
+  "gl:9582b"
+ ],
+ "position_pc": {
+  "value": [
+   -2.913872,
+   -11.542938,
+   20.28176
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 76.706,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.34,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.369,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.03522086356184673,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hd-23585",
+ "name": "GJ 9131",
+ "aliases": [],
+ "cross_references": [
+  "hd:23585",
+  "gl:9131"
+ ],
+ "position_pc": {
+  "value": [
+   10.301963,
+   15.723549,
+   8.368066
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 67.11,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.38,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.29,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F0 V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.16398344276265361,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

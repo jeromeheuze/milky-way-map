@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-58880",
+ "name": "HIP 58880",
+ "aliases": [],
+ "cross_references": [
+  "hip:58880"
+ ],
+ "position_pc": {
+  "value": [
+   -21.598889,
+   -0.434483,
+   -17.04506
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 89.751,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.77,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.492,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.012918140390030572,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

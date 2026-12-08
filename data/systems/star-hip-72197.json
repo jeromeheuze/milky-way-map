@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-72197",
+ "name": "54 Hydrae A",
+ "aliases": [
+  "54 Hydrae"
+ ],
+ "cross_references": [
+  "hip:72197",
+  "hd:129926",
+  "gl:561.1a"
+ ],
+ "position_pc": {
+  "value": [
+   -20.481798,
+   -18.120976,
+   -13.01071
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 98.775,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.15,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.315,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F0V + G/K",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 6.95664753528352,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

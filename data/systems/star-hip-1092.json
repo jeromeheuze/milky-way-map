@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-1092",
+ "name": "GJ 3014A",
+ "aliases": [],
+ "cross_references": [
+  "hip:1092",
+  "gl:3014a"
+ ],
+ "position_pc": {
+  "value": [
+   3.171508,
+   0.18905,
+   19.329227
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 63.889,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.14,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.556,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.011694993910198705,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

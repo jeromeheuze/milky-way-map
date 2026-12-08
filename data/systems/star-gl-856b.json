@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-856b",
+ "name": "Gl 856B",
+ "aliases": [],
+ "cross_references": [
+  "gl:856b"
+ ],
+ "position_pc": {
+  "value": [
+   12.384308,
+   -5.547349,
+   8.631118
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 52.453,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.005161786054966728,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

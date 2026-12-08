@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-47741",
+ "name": "GJ 3564",
+ "aliases": [],
+ "cross_references": [
+  "hip:47741",
+  "gl:3564"
+ ],
+ "position_pc": {
+  "value": [
+   -10.362206,
+   6.994208,
+   6.361454
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 45.751,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.08,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.542,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.00252348077248057,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

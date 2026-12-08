@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-280b",
+ "name": "Gl 280B",
+ "aliases": [],
+ "cross_references": [
+  "gl:280b"
+ ],
+ "position_pc": {
+  "value": [
+   -1.462274,
+   3.161021,
+   0.31861
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 11.407,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.7,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "DA",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0005592422830409,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

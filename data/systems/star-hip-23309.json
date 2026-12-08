@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-23309",
+ "name": "HIP 23309",
+ "aliases": [],
+ "cross_references": [
+  "hip:23309"
+ ],
+ "position_pc": {
+  "value": [
+   3.701019,
+   14.004205,
+   -22.52557
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 87.348,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.02,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.297,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.061319696971568215,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

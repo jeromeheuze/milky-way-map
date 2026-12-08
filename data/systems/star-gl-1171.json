@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-1171",
+ "name": "GJ 1171",
+ "aliases": [],
+ "cross_references": [
+  "gl:1171"
+ ],
+ "position_pc": {
+  "value": [
+   -12.617921,
+   -5.259969,
+   4.749084
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 47.201,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 14.73,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.8,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.0002339914561055,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

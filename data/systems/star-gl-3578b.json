@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3578b",
+ "name": "GJ 3578B",
+ "aliases": [],
+ "cross_references": [
+  "gl:3578b"
+ ],
+ "position_pc": {
+  "value": [
+   -13.858133,
+   8.052701,
+   15.392606
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 72.479,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 14.16,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0009323951375406,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-117081",
+ "name": "HIP 117081",
+ "aliases": [],
+ "cross_references": [
+  "hip:117081",
+  "hd:222834"
+ ],
+ "position_pc": {
+  "value": [
+   13.960292,
+   -0.968687,
+   -7.190652
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 51.315,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.01,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.535,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G:+...",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.053653739951985156,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

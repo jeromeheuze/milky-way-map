@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-8709",
+ "name": "GJ 3121",
+ "aliases": [],
+ "cross_references": [
+  "hip:8709",
+  "gl:3121"
+ ],
+ "position_pc": {
+  "value": [
+   9.330583,
+   4.963735,
+   11.33433
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 50.543,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.44,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.17,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "DAs",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0022100393173491817,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

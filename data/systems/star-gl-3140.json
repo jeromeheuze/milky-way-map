@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3140",
+ "name": "GJ 3140",
+ "aliases": [],
+ "cross_references": [
+  "gl:3140"
+ ],
+ "position_pc": {
+  "value": [
+   9.175921,
+   5.858512,
+   2.221901
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 36.24,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.72,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "dM4",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.000878213279898,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

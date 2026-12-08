@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-106557",
+ "name": "GJ 4205",
+ "aliases": [],
+ "cross_references": [
+  "hip:106557",
+  "gl:4205"
+ ],
+ "position_pc": {
+  "value": [
+   8.975228,
+   -6.590613,
+   14.017387
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 58.388,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.01,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.8,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0043812698202249254,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

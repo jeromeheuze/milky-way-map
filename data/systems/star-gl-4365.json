@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-4365",
+ "name": "GJ 4365",
+ "aliases": [],
+ "cross_references": [
+  "gl:4365"
+ ],
+ "position_pc": {
+  "value": [
+   18.48792,
+   -0.815004,
+   10.498873
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 69.395,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 15.72,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.58,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "DA9",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0002032357010936,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

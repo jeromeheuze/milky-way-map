@@ -1,0 +1,40 @@
+{
+ "id": "star:hip-105336",
+ "name": "GJ 9732",
+ "aliases": [],
+ "cross_references": [
+  "hip:105336",
+  "gl:9732"
+ ],
+ "position_pc": {
+  "value": [
+   5.969957,
+   -5.002145,
+   -18.944863
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 66.808,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.9,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.45,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.015951443869276015,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

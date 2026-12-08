@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-28035",
+ "name": "HIP 28035",
+ "aliases": [],
+ "cross_references": [
+  "hip:28035"
+ ],
+ "position_pc": {
+  "value": [
+   0.242947,
+   13.008355,
+   -6.588253
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 47.565,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.7,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.054,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.00971851702940168,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

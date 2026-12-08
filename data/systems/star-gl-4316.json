@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-4316",
+ "name": "GJ 4316",
+ "aliases": [],
+ "cross_references": [
+  "gl:4316"
+ ],
+ "position_pc": {
+  "value": [
+   18.976701,
+   -4.016854,
+   -4.873365
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 65.231,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0021978598727848252,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-3522",
+ "name": "GJ 3522",
+ "aliases": [],
+ "cross_references": [
+  "gl:3522"
+ ],
+ "position_pc": {
+  "value": [
+   -3.107711,
+   3.136747,
+   0.657969
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 14.561,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.89,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.67,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "k",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0007648917910071,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

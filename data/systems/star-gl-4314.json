@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-4314",
+ "name": "GJ 4314",
+ "aliases": [],
+ "cross_references": [
+  "gl:4314"
+ ],
+ "position_pc": {
+  "value": [
+   22.683389,
+   -5.064914,
+   -0.801703
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 75.85,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.66,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.54,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "k-m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.004066305463404283,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

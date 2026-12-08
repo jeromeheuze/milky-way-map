@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-69824",
+ "name": "Gl 541.2",
+ "aliases": [],
+ "cross_references": [
+  "hip:69824",
+  "gl:541.2"
+ ],
+ "position_pc": {
+  "value": [
+   -11.012056,
+   -7.526455,
+   13.546971
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 62.007,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.19,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.391,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.026424087573219446,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-106-1c",
+ "name": "Gl 106.1C",
+ "aliases": [],
+ "cross_references": [
+  "gl:106.1c"
+ ],
+ "position_pc": {
+  "value": [
+   19.047045,
+   16.338686,
+   1.480391
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 81.99,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.16,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.36,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.047511637637756156,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,35 @@
+{
+ "id": "star:hip-70185",
+ "name": "HIP 70185",
+ "aliases": [],
+ "cross_references": [
+  "hip:70185"
+ ],
+ "position_pc": {
+  "value": [
+   -7.623809,
+   -5.416765,
+   -2.727426
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 31.774,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.45,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.0003445085462866,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

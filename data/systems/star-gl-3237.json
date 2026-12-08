@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3237",
+ "name": "GJ 3237",
+ "aliases": [],
+ "cross_references": [
+  "gl:3237"
+ ],
+ "position_pc": {
+  "value": [
+   8.346749,
+   11.560952,
+   0.870279
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 46.594,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.86,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "dM5  :",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0005081594425606,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

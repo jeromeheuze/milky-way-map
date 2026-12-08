@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-49593",
+ "name": "21 Leonis Minoris",
+ "aliases": [],
+ "cross_references": [
+  "hip:49593",
+  "hd:87696",
+  "gl:378.3"
+ ],
+ "position_pc": {
+  "value": [
+   -20.337129,
+   10.878482,
+   16.2967
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 92.109,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.49,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.19,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "A7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 11.107082559188644,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

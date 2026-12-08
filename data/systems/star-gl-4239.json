@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-4239",
+ "name": "GJ 4239",
+ "aliases": [],
+ "cross_references": [
+  "gl:4239"
+ ],
+ "position_pc": {
+  "value": [
+   11.450041,
+   -6.817448,
+   -0.442586
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 43.487,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 14.64,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.76,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "dM5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0002157744409153,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

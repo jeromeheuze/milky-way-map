@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-33560",
+ "name": "Gl 256",
+ "aliases": [],
+ "cross_references": [
+  "hip:33560",
+  "hd:51849",
+  "gl:256"
+ ],
+ "position_pc": {
+  "value": [
+   -5.333265,
+   20.462213,
+   -4.87872
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 70.781,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.14,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.162,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K4V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0905315591648484,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

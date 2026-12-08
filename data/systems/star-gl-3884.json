@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-3884",
+ "name": "GJ 3884",
+ "aliases": [],
+ "cross_references": [
+  "gl:3884"
+ ],
+ "position_pc": {
+  "value": [
+   -11.257409,
+   -11.374144,
+   2.011027
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 52.606,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.73,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.49,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M3.5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0018331584286708515,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

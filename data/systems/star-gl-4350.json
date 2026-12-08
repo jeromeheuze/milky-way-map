@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-4350",
+ "name": "GJ 4350",
+ "aliases": [],
+ "cross_references": [
+  "gl:4350"
+ ],
+ "position_pc": {
+  "value": [
+   9.87607,
+   -1.000247,
+   -7.340237
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 40.266,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.72,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.62,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M4",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0004317178444709,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

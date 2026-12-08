@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-3618",
+ "name": "GJ 3618",
+ "aliases": [],
+ "cross_references": [
+  "gl:3618"
+ ],
+ "position_pc": {
+  "value": [
+   -2.046475,
+   0.699423,
+   -3.932885
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 14.639,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.92,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.82,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 4.7424198526e-05,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

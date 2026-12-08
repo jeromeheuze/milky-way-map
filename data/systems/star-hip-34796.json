@@ -1,0 +1,40 @@
+{
+ "id": "star:hip-34796",
+ "name": "GJ 3432",
+ "aliases": [],
+ "cross_references": [
+  "hip:34796",
+  "gl:3432"
+ ],
+ "position_pc": {
+  "value": [
+   -5.094508,
+   15.635272,
+   21.256129
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 87.653,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.25,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.47,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.01989756811090657,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

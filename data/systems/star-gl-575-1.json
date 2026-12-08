@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-575-1",
+ "name": "Gl 575.1",
+ "aliases": [],
+ "cross_references": [
+  "gl:575.1"
+ ],
+ "position_pc": {
+  "value": [
+   -13.327232,
+   -13.845777,
+   10.862292
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 71.999,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.75,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.53,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "k-m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.003372873086588689,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

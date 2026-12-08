@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-3850",
+ "name": "Gl 36",
+ "aliases": [],
+ "cross_references": [
+  "hip:3850",
+  "hd:4747",
+  "gl:36"
+ ],
+ "position_pc": {
+  "value": [
+   16.777142,
+   3.676884,
+   -7.365786
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 60.952,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.15,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.769,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G8/K0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.41995233466406573,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

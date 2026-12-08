@@ -1,0 +1,48 @@
+{
+ "id": "star:hip-27288",
+ "name": "Darlugal",
+ "aliases": [
+  "Zeta Leporis",
+  "14 Leporis"
+ ],
+ "cross_references": [
+  "hip:27288",
+  "hd:38678",
+  "gl:217.1"
+ ],
+ "position_pc": {
+  "value": [
+   1.188275,
+   20.854933,
+   -5.52761
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 70.475,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 3.55,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.104,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "A2Vann",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 15.459662193866743,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

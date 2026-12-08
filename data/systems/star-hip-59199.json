@@ -1,0 +1,48 @@
+{
+ "id": "star:hip-59199",
+ "name": "Alchiba",
+ "aliases": [
+  "Alpha Corvi",
+  "1 Corvi"
+ ],
+ "cross_references": [
+  "hip:59199",
+  "hd:105452",
+  "gl:455.3"
+ ],
+ "position_pc": {
+  "value": [
+   -13.557668,
+   -0.497944,
+   -6.248321
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 48.716,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.02,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.334,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F0IV/V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 4.790711300030742,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

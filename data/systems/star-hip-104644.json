@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-104644",
+ "name": "GJ 9724",
+ "aliases": [],
+ "cross_references": [
+  "hip:104644",
+  "gl:9724"
+ ],
+ "position_pc": {
+  "value": [
+   7.959631,
+   -7.177825,
+   -10.211543
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 48.284,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.98,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.586,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M1:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0030817684166115087,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-102805",
+ "name": "15 Delphini",
+ "aliases": [],
+ "cross_references": [
+  "hip:102805",
+  "hd:198390"
+ ],
+ "position_pc": {
+  "value": [
+   20.156055,
+   -22.067998,
+   6.650602
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 99.864,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.01,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.42,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 3.2210687912834337,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-3380",
+ "name": "GJ 3380",
+ "aliases": [],
+ "cross_references": [
+  "gl:3380"
+ ],
+ "position_pc": {
+  "value": [
+   -0.064926,
+   5.979256,
+   7.091959
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 30.256,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 14.47,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.87,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0001221237130165,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

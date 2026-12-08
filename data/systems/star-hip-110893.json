@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-110893",
+ "name": "Kruger 60",
+ "aliases": [],
+ "cross_references": [
+  "hip:110893",
+  "hd:239960",
+  "gl:860a"
+ ],
+ "position_pc": {
+  "value": [
+   1.968033,
+   -0.83547,
+   3.381486
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 13.05,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.59,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.613,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.002034229743211725,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-59072",
+ "name": "Eta Crucis",
+ "aliases": [],
+ "cross_references": [
+  "hip:59072",
+  "hd:105211",
+  "gl:455.2"
+ ],
+ "position_pc": {
+  "value": [
+   -8.465553,
+   -0.254271,
+   -17.847491
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 64.432,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.14,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.353,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F2III",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 7.502396279074636,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

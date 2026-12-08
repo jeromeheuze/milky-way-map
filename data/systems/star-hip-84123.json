@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-84123",
+ "name": "Gl 660A",
+ "aliases": [],
+ "cross_references": [
+  "hip:84123",
+  "gl:660a"
+ ],
+ "position_pc": {
+  "value": [
+   -2.121931,
+   -9.955354,
+   -0.329093
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 33.217,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.45,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0023768402866248734,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

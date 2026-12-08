@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-67155",
+ "name": "Gl 526",
+ "aliases": [],
+ "cross_references": [
+  "hip:67155",
+  "hd:119850",
+  "gl:526"
+ ],
+ "position_pc": {
+  "value": [
+   -4.665503,
+   -2.319265,
+   1.385494
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 17.583,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.46,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.435,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.010452014414584357,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

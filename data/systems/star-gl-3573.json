@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3573",
+ "name": "GJ 3573",
+ "aliases": [],
+ "cross_references": [
+  "gl:3573"
+ ],
+ "position_pc": {
+  "value": [
+   -12.773795,
+   7.641466,
+   6.211508
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 52.606,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 14.2,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0004733692033483,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

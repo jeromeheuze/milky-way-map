@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-185b",
+ "name": "Gl 185B",
+ "aliases": [],
+ "cross_references": [
+  "gl:185b"
+ ],
+ "position_pc": {
+  "value": [
+   1.972362,
+   7.690888,
+   -3.088445
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 27.786,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.5,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.003988411869090523,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

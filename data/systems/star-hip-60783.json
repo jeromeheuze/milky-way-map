@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-60783",
+ "name": "HIP 60783",
+ "aliases": [],
+ "cross_references": [
+  "hip:60783"
+ ],
+ "position_pc": {
+  "value": [
+   -20.001489,
+   -2.410732,
+   15.426727
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 82.76,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.08,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.7,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.008256576326213263,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-24786",
+ "name": "Gl 198",
+ "aliases": [],
+ "cross_references": [
+  "hip:24786",
+  "hd:34721",
+  "gl:198"
+ ],
+ "position_pc": {
+  "value": [
+   4.248232,
+   23.400421,
+   -7.787264
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 81.621,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.96,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.572,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.253201335629483,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

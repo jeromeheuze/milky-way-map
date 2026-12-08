@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-51986",
+ "name": "HIP 51986",
+ "aliases": [],
+ "cross_references": [
+  "hip:51986",
+  "hd:92139"
+ ],
+ "position_pc": {
+  "value": [
+   -16.728402,
+   6.3126,
+   -20.015507
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 87.535,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 3.84,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.3,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "A3m+...",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 18.264172487743544,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

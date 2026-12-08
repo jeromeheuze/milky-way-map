@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-67986",
+ "name": "HIP 67986",
+ "aliases": [],
+ "cross_references": [
+  "hip:67986",
+  "hd:120744"
+ ],
+ "position_pc": {
+  "value": [
+   -5.588812,
+   -3.077146,
+   -26.113639
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 87.676,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.33,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.913,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.2929543829769431,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

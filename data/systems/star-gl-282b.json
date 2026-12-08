@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-282b",
+ "name": "Gl 282B",
+ "aliases": [],
+ "cross_references": [
+  "gl:282b"
+ ],
+ "position_pc": {
+  "value": [
+   -5.990527,
+   12.838979,
+   -0.891832
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 46.303,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.94,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.33,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.04660151117021838,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

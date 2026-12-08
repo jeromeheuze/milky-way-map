@@ -1,0 +1,43 @@
+{
+ "id": "star:hip-13345",
+ "name": "HIP 13345",
+ "aliases": [],
+ "cross_references": [
+  "hip:13345"
+ ],
+ "position_pc": {
+  "value": [
+   22.163125,
+   20.620647,
+   -4.399705
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 99.773,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.82,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.216,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.09620552191862139,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

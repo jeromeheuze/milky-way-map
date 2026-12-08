@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-9007",
+ "name": "Chi Eridani A",
+ "aliases": [
+  "Chi Eridani"
+ ],
+ "cross_references": [
+  "hip:9007",
+  "hd:11937",
+  "gl:81a"
+ ],
+ "position_pc": {
+  "value": [
+   9.696827,
+   5.372709,
+   -13.991232
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 58.222,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 3.69,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.844,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 9.272567425805942,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

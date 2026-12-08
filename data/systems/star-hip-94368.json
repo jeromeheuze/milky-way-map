@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-94368",
+ "name": "Gl 747.4",
+ "aliases": [],
+ "cross_references": [
+  "hip:94368",
+  "gl:747.4"
+ ],
+ "position_pc": {
+  "value": [
+   3.791401,
+   -11.596218,
+   -17.998617
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 70.919,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.31,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.45,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.01232537098203345,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

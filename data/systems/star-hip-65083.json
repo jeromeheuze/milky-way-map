@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-65083",
+ "name": "HIP 65083",
+ "aliases": [],
+ "cross_references": [
+  "hip:65083"
+ ],
+ "position_pc": {
+  "value": [
+   -20.221373,
+   -7.40154,
+   -0.623112
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 70.262,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.51,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.009255502447634359,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-95501",
+ "name": "Delta Aquilae",
+ "aliases": [
+  "30 Aquilae"
+ ],
+ "cross_references": [
+  "hip:95501",
+  "hd:182640",
+  "gl:760"
+ ],
+ "position_pc": {
+  "value": [
+   5.650026,
+   -14.436012,
+   0.843584
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 50.637,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 3.36,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.319,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F0IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 9.50604793656281,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,50 @@
+{
+ "id": "star:hip-64241",
+ "name": "Diadem",
+ "aliases": [
+  "Alpha Comae Berenices A",
+  "42 Comae Berenices A",
+  "Alpha Comae Berenices",
+  "42 Comae Berenices"
+ ],
+ "cross_references": [
+  "hip:64241",
+  "hd:114378",
+  "gl:501a"
+ ],
+ "position_pc": {
+  "value": [
+   -16.211012,
+   -5.110375,
+   5.368871
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 58.138,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.32,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.455,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 5.176068319505676,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

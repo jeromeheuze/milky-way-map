@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-84143",
+ "name": "Eta Scorpii",
+ "aliases": [],
+ "cross_references": [
+  "hip:84143",
+  "hd:155203",
+  "gl:657"
+ ],
+ "position_pc": {
+  "value": [
+   -3.401345,
+   -16.05484,
+   -15.432267
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 73.475,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 3.32,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.441,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F3p",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 20.77782097504266,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3630",
+ "name": "GJ 3630",
+ "aliases": [],
+ "cross_references": [
+  "gl:3630"
+ ],
+ "position_pc": {
+  "value": [
+   -15.939141,
+   4.86801,
+   0.1585
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 54.36,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.85,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0006975896043328,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

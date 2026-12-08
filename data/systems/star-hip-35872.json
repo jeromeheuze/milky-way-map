@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-35872",
+ "name": "GJ 2057",
+ "aliases": [],
+ "cross_references": [
+  "hip:35872",
+  "hd:57901",
+  "gl:2057"
+ ],
+ "position_pc": {
+  "value": [
+   -8.350467,
+   21.815017,
+   5.377614
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 78.177,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.19,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.959,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.2649720098878963,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-49868",
+ "name": "Gl 379A",
+ "aliases": [],
+ "cross_references": [
+  "hip:49868",
+  "gl:379a"
+ ],
+ "position_pc": {
+  "value": [
+   -4.907592,
+   2.528246,
+   20.808195
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 70.217,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.48,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.335,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.06516283940608428,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

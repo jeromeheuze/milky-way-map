@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-71311",
+ "name": "Gl 558",
+ "aliases": [],
+ "cross_references": [
+  "hip:71311",
+  "gl:558"
+ ],
+ "position_pc": {
+  "value": [
+   -13.120413,
+   -10.526812,
+   11.2383
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 65.983,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.54,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.283,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K8",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.054450265284242086,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

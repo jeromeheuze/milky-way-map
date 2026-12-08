@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-3373a",
+ "name": "GJ 3373A",
+ "aliases": [],
+ "cross_references": [
+  "gl:3373a"
+ ],
+ "position_pc": {
+  "value": [
+   -0.027704,
+   7.518102,
+   18.750953
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 65.89,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.9,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.56,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "k-m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0024592348238462315,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

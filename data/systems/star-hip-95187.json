@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-95187",
+ "name": "Gl 756",
+ "aliases": [],
+ "cross_references": [
+  "hip:95187",
+  "gl:756"
+ ],
+ "position_pc": {
+  "value": [
+   6.878161,
+   -18.43148,
+   10.755594
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 73.129,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.52,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.42,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M1",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.01079443709984453,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

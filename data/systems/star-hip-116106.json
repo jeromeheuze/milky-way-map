@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-116106",
+ "name": "GJ 9829",
+ "aliases": [],
+ "cross_references": [
+  "hip:116106",
+  "hd:221356",
+  "gl:9829"
+ ],
+ "position_pc": {
+  "value": [
+   25.849148,
+   -3.228267,
+   -1.861529
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 85.181,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.5,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.531,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F8V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.4927944095789956,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

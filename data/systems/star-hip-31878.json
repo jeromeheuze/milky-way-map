@@ -1,0 +1,43 @@
+{
+ "id": "star:hip-31878",
+ "name": "HIP 31878",
+ "aliases": [],
+ "cross_references": [
+  "hip:31878"
+ ],
+ "position_pc": {
+  "value": [
+   -1.845656,
+   10.51184,
+   -19.638734
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 72.901,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.71,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.257,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M1V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.056859102469885486,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-34414",
+ "name": "GJ 3428",
+ "aliases": [],
+ "cross_references": [
+  "hip:34414",
+  "hd:53927",
+  "gl:3428"
+ ],
+ "position_pc": {
+  "value": [
+   -5.650564,
+   18.46181,
+   11.072769
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 72.592,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.32,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.907,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.20267491520989644,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

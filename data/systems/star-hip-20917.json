@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-20917",
+ "name": "Gl 169",
+ "aliases": [],
+ "cross_references": [
+  "hip:20917",
+  "hd:28343",
+  "gl:169"
+ ],
+ "position_pc": {
+  "value": [
+   4.086695,
+   9.745911,
+   4.253197
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 37.156,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.3,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.363,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.05410034068634678,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,40 @@
+{
+ "id": "star:hip-30256",
+ "name": "GJ 2049",
+ "aliases": [],
+ "cross_references": [
+  "hip:30256",
+  "gl:2049"
+ ],
+ "position_pc": {
+  "value": [
+   -2.199819,
+   22.954352,
+   -9.657045
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 81.539,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.76,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.44,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.027039583641088435,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

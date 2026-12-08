@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-98470",
+ "name": "Gl 773.4",
+ "aliases": [],
+ "cross_references": [
+  "hip:98470",
+  "hd:189245",
+  "gl:773.4"
+ ],
+ "position_pc": {
+  "value": [
+   8.861455,
+   -15.296423,
+   -11.791191
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 69.307,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.65,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.498,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.1617227843354705,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-3739",
+ "name": "GJ 3739",
+ "aliases": [],
+ "cross_references": [
+  "gl:3739"
+ ],
+ "position_pc": {
+  "value": [
+   -18.914014,
+   -3.312095,
+   9.164268
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 69.395,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 14.81,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.63,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0004698941086052,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

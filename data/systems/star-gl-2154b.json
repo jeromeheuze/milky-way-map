@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-2154b",
+ "name": "GJ 2154B",
+ "aliases": [],
+ "cross_references": [
+  "gl:2154b"
+ ],
+ "position_pc": {
+  "value": [
+   20.978257,
+   -4.248512,
+   -7.641534
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 74.127,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.8,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0013589391171008015,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

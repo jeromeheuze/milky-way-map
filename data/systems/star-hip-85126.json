@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-85126",
+ "name": "Gl 672.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:85126",
+  "gl:672.1"
+ ],
+ "position_pc": {
+  "value": [
+   -3.182115,
+   -19.989712,
+   -12.773606
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 78.065,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.64,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.47,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.01101539309541415,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

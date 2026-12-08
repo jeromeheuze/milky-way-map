@@ -1,0 +1,44 @@
+{
+ "id": "star:hd-15833",
+ "name": "GJ 3163",
+ "aliases": [],
+ "cross_references": [
+  "hd:15833",
+  "gl:3163"
+ ],
+ "position_pc": {
+  "value": [
+   19.448034,
+   15.32967,
+   3.431507
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 81.539,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.89,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.15,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.1513561248436207,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

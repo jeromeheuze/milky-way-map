@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-226-1",
+ "name": "Gl 226.1",
+ "aliases": [],
+ "cross_references": [
+  "gl:226.1"
+ ],
+ "position_pc": {
+  "value": [
+   -0.319801,
+   18.737502,
+   9.200246
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 68.091,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.67,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.65,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M3.5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0012918140390030571,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

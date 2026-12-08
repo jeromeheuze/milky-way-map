@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-116085",
+ "name": "Gl 895.4",
+ "aliases": [],
+ "cross_references": [
+  "hip:116085",
+  "hd:221354",
+  "gl:895.4"
+ ],
+ "position_pc": {
+  "value": [
+   8.610871,
+   -1.081312,
+   14.538416
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 55.224,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.76,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.839,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.49385561961760777,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-3548a",
+ "name": "GJ 3548A",
+ "aliases": [],
+ "cross_references": [
+  "gl:3548a"
+ ],
+ "position_pc": {
+  "value": [
+   -13.619019,
+   11.552731,
+   9.00315
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 65.231,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.77,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.5,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "k-m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.00682338694141669,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

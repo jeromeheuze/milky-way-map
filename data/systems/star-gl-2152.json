@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-2152",
+ "name": "GJ 2152",
+ "aliases": [],
+ "cross_references": [
+  "gl:2152"
+ ],
+ "position_pc": {
+  "value": [
+   17.816808,
+   -15.834521,
+   3.111073
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 78.403,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 16.17,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.45,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "f",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0001713957307508,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

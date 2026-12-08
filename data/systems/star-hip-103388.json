@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-103388",
+ "name": "Gl 811.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:103388",
+  "gl:811.1"
+ ],
+ "position_pc": {
+  "value": [
+   10.500147,
+   -10.799731,
+   -2.77772
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 49.955,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.38,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.563,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M4",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.005733238386538401,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

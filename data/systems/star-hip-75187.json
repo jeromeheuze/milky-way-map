@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-75187",
+ "name": "GJ 9520",
+ "aliases": [],
+ "cross_references": [
+  "hip:75187",
+  "gl:9520"
+ ],
+ "position_pc": {
+  "value": [
+   -6.781787,
+   -8.218354,
+   4.085415
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 37.22,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.66,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 2.1,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M9",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0061773185859152,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

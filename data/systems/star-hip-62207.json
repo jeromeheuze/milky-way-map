@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-62207",
+ "name": "10 Canum Venaticorum",
+ "aliases": [],
+ "cross_references": [
+  "hip:62207",
+  "hd:110897",
+  "gl:484"
+ ],
+ "position_pc": {
+  "value": [
+   -13.192666,
+   -2.623591,
+   11.001261
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 56.674,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.95,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.557,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.0964781961431846,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

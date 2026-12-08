@@ -1,0 +1,48 @@
+{
+ "id": "star:hip-77070",
+ "name": "Unukalhai",
+ "aliases": [
+  "Alpha Serpentis",
+  "24 Serpentis"
+ ],
+ "cross_references": [
+  "hip:77070",
+  "hd:140573",
+  "gl:596.2"
+ ],
+ "position_pc": {
+  "value": [
+   -12.5786,
+   -18.695648,
+   2.537718
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 73.958,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 2.63,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.167,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2III",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 39.73745050614631,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

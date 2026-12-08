@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-88745",
+ "name": "99 Herculis A",
+ "aliases": [
+  "99 Herculis"
+ ],
+ "cross_references": [
+  "hip:88745",
+  "hd:165908",
+  "gl:704a"
+ ],
+ "position_pc": {
+  "value": [
+   0.412832,
+   -13.462756,
+   7.953585
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 51.018,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.05,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.528,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.0342297432117284,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

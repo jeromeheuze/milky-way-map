@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-433-2b",
+ "name": "Gl 433.2B",
+ "aliases": [],
+ "cross_references": [
+  "gl:433.2b"
+ ],
+ "position_pc": {
+  "value": [
+   -16.364859,
+   1.522971,
+   16.497632
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 75.956,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.4,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.96,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2 V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.20625286978465718,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

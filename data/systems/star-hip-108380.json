@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-108380",
+ "name": "GJ 4241",
+ "aliases": [],
+ "cross_references": [
+  "hip:108380",
+  "gl:4241"
+ ],
+ "position_pc": {
+  "value": [
+   17.453237,
+   -10.338546,
+   2.900494
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 66.835,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.02,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.439,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M1V:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.014295521400370345,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

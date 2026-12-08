@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-88601",
+ "name": "70 Ophiuchi A",
+ "aliases": [
+  "70 Ophiuchi"
+ ],
+ "cross_references": [
+  "hip:88601",
+  "hd:165341",
+  "gl:702a"
+ ],
+ "position_pc": {
+  "value": [
+   0.120862,
+   -5.077062,
+   0.221741
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 16.58,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.03,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.86,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0V SB",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.5500472528676338,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

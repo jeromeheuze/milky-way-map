@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-5799",
+ "name": "37 Ceti A",
+ "aliases": [
+  "37 Ceti"
+ ],
+ "cross_references": [
+  "hip:5799",
+  "hd:7439",
+  "gl:54.2a"
+ ],
+ "position_pc": {
+  "value": [
+   21.953382,
+   7.3882,
+   -3.223573
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 76.276,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.14,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.448,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 4.187935651179182,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

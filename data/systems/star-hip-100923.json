@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-100923",
+ "name": "Gl 791",
+ "aliases": [],
+ "cross_references": [
+  "hip:100923",
+  "gl:791"
+ ],
+ "position_pc": {
+  "value": [
+   7.890496,
+   -10.500156,
+   -6.909686
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 48.406,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.41,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.504,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M3",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.005233593651867575,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

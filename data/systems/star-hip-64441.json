@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-64441",
+ "name": "HIP 64441",
+ "aliases": [],
+ "cross_references": [
+  "hip:64441"
+ ],
+ "position_pc": {
+  "value": [
+   -14.229096,
+   -4.656869,
+   -26.136008
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 98.24,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.52,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.04,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.12291361730601669,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

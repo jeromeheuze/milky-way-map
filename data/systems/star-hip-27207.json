@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-27207",
+ "name": "Gl 217",
+ "aliases": [],
+ "cross_references": [
+  "hip:27207",
+  "hd:38230",
+  "gl:217"
+ ],
+ "position_pc": {
+  "value": [
+   1.059066,
+   17.354633,
+   13.237921
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 71.275,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.34,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.833,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.4821697939006177,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

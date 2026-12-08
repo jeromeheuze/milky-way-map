@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-114986",
+ "name": "GJ 4321A",
+ "aliases": [],
+ "cross_references": [
+  "hip:114986",
+  "hd:219509",
+  "gl:4321a"
+ ],
+ "position_pc": {
+  "value": [
+   11.09318,
+   -2.088726,
+   -26.489336
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 93.912,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.71,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.049,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5v...",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.23680997938737922,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

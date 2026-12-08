@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-49376",
+ "name": "HIP 49376",
+ "aliases": [],
+ "cross_references": [
+  "hip:49376"
+ ],
+ "position_pc": {
+  "value": [
+   -17.256859,
+   9.482809,
+   -11.874005
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 74.996,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.99,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.938,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.007365462114702302,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

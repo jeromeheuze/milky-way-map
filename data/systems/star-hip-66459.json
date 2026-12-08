@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-66459",
+ "name": "Gl 519",
+ "aliases": [],
+ "cross_references": [
+  "hip:66459",
+  "gl:519"
+ ],
+ "position_pc": {
+  "value": [
+   -8.087832,
+   -3.663676,
+   6.38434
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 35.669,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.06,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.391,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M9",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.024751413180743125,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

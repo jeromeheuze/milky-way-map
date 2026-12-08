@@ -1,0 +1,40 @@
+{
+ "id": "star:hip-14813",
+ "name": "Gl 126",
+ "aliases": [],
+ "cross_references": [
+  "hip:14813",
+  "gl:126"
+ ],
+ "position_pc": {
+  "value": [
+   14.084338,
+   15.540506,
+   -22.114771
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 99.408,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.53,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.417,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.01976969640111861,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

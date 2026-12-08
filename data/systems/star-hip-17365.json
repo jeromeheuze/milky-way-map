@@ -1,0 +1,43 @@
+{
+ "id": "star:hip-17365",
+ "name": "HIP 17365",
+ "aliases": [],
+ "cross_references": [
+  "hip:17365"
+ ],
+ "position_pc": {
+  "value": [
+   16.395021,
+   24.102657,
+   -6.673256
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 97.535,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.87,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.339,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.034962300400270166,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

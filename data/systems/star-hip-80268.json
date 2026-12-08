@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-80268",
+ "name": "Gl 620",
+ "aliases": [],
+ "cross_references": [
+  "hip:80268",
+  "gl:620"
+ ],
+ "position_pc": {
+  "value": [
+   -6.126134,
+   -13.61972,
+   -6.871993
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 53.618,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.23,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.458,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.019037065317420748,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

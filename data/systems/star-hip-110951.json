@@ -1,0 +1,40 @@
+{
+ "id": "star:hip-110951",
+ "name": "GJ 9784",
+ "aliases": [],
+ "cross_references": [
+  "hip:110951",
+  "gl:9784"
+ ],
+ "position_pc": {
+  "value": [
+   19.197261,
+   -8.073174,
+   7.143115
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 71.809,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.73,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.359,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.021557579680386272,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

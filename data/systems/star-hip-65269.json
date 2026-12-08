@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-65269",
+ "name": "HIP 65269",
+ "aliases": [],
+ "cross_references": [
+  "hip:65269",
+  "hd:116220"
+ ],
+ "position_pc": {
+  "value": [
+   -14.89052,
+   -5.609453,
+   -6.73857
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 56.36,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.34,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.667,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G1/G2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.12000518202042645,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

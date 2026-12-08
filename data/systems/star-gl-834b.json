@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-834b",
+ "name": "Gl 834B",
+ "aliases": [],
+ "cross_references": [
+  "gl:834b"
+ ],
+ "position_pc": {
+  "value": [
+   13.374423,
+   -9.660103,
+   13.57856
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 69.691,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.3,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.004781894606659079,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

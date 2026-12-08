@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-38908",
+ "name": "Gl 294A",
+ "aliases": [],
+ "cross_references": [
+  "hip:38908",
+  "hd:65907",
+  "gl:294a"
+ ],
+ "position_pc": {
+  "value": [
+   -3.946583,
+   6.991075,
+   -14.07654
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 52.853,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.59,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.573,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G2V...",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.32800588624373,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

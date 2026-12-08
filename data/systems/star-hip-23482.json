@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-23482",
+ "name": "Eta 1 Pictoris",
+ "aliases": [
+  "Eta Pictoris"
+ ],
+ "cross_references": [
+  "hip:23482",
+  "hd:32743",
+  "gl:187"
+ ],
+ "position_pc": {
+  "value": [
+   4.211792,
+   16.526961,
+   -19.724788
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 85.047,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.37,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.421,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 4.211143104363181,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

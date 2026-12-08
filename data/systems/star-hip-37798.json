@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-37798",
+ "name": "Gl 287",
+ "aliases": [],
+ "cross_references": [
+  "hip:37798",
+  "gl:287"
+ ],
+ "position_pc": {
+  "value": [
+   -12.228343,
+   24.791264,
+   1.031686
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 90.223,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.19,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.349,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.05592422830408999,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3773",
+ "name": "GJ 3773",
+ "aliases": [],
+ "cross_references": [
+  "gl:3773"
+ ],
+ "position_pc": {
+  "value": [
+   -6.377648,
+   -2.203163,
+   -22.255424
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 75.85,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.05,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.002839226239424905,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

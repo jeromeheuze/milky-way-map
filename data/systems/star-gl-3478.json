@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-3478",
+ "name": "GJ 3478",
+ "aliases": [],
+ "cross_references": [
+  "gl:3478"
+ ],
+ "position_pc": {
+  "value": [
+   -8.077131,
+   13.181293,
+   7.634091
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 56.234,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.21,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.46,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.02134027442848977,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

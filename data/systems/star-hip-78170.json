@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-78170",
+ "name": "Gl 604",
+ "aliases": [],
+ "cross_references": [
+  "hip:78170",
+  "hd:142709",
+  "gl:604"
+ ],
+ "position_pc": {
+  "value": [
+   -5.514853,
+   -9.332453,
+   -9.976471
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 48.049,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.06,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.118,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.11282361216489915,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

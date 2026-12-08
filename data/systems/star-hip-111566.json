@@ -1,0 +1,43 @@
+{
+ "id": "star:hip-111566",
+ "name": "HIP 111566",
+ "aliases": [],
+ "cross_references": [
+  "hip:111566"
+ ],
+ "position_pc": {
+  "value": [
+   10.786386,
+   -4.133699,
+   -27.114365
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 96.126,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.62,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.103,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.10734949358052355,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

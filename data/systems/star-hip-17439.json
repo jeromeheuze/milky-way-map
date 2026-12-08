@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-17439",
+ "name": "Gl 152",
+ "aliases": [],
+ "cross_references": [
+  "hip:17439",
+  "hd:23484",
+  "gl:152"
+ ],
+ "position_pc": {
+  "value": [
+   7.028771,
+   10.43559,
+   -9.930118
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 52.277,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.99,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.87,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K1V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.35776676993611056,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

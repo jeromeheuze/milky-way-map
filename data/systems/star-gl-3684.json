@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3684",
+ "name": "GJ 3684",
+ "aliases": [],
+ "cross_references": [
+  "gl:3684"
+ ],
+ "position_pc": {
+  "value": [
+   -5.778534,
+   0.325652,
+   15.930408
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 55.281,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0009086570489581,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

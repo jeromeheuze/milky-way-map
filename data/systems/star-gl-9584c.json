@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-9584c",
+ "name": "GJ 9584C",
+ "aliases": [],
+ "cross_references": [
+  "gl:9584c"
+ ],
+ "position_pc": {
+  "value": [
+   -3.193987,
+   -13.132083,
+   18.925621
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 75.85,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.5,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M3 :",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.001875858173799282,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

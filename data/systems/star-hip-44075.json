@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-44075",
+ "name": "GJ 3523",
+ "aliases": [],
+ "cross_references": [
+  "hip:44075",
+  "hd:76932",
+  "gl:3523"
+ ],
+ "position_pc": {
+  "value": [
+   -14.209667,
+   14.367753,
+   -5.845129
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 68.607,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.8,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.521,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F7/F8IV/V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.8450154191794736,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-1086",
+ "name": "GJ 1086",
+ "aliases": [],
+ "cross_references": [
+  "gl:1086"
+ ],
+ "position_pc": {
+  "value": [
+   0.417995,
+   11.041742,
+   -0.033168
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 36.039,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 14.55,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.48,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "DQP8",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0001609904076216,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

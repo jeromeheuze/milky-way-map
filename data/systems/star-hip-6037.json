@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-6037",
+ "name": "Gl 56",
+ "aliases": [],
+ "cross_references": [
+  "hip:6037",
+  "hd:7808",
+  "gl:56"
+ ],
+ "position_pc": {
+  "value": [
+   27.386211,
+   9.639787,
+   -8.053447
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 98.27,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.75,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.008,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.09954054173515259,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

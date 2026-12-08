@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-113229",
+ "name": "Gl 877",
+ "aliases": [],
+ "cross_references": [
+  "hip:113229",
+  "gl:877"
+ ],
+ "position_pc": {
+  "value": [
+   2.078553,
+   -0.598387,
+   -8.338773
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 28.1,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.42,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.485,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.004389347855347169,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

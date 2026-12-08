@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-93185",
+ "name": "GJ 9639",
+ "aliases": [],
+ "cross_references": [
+  "hip:93185",
+  "hd:176377",
+  "gl:9639"
+ ],
+ "position_pc": {
+  "value": [
+   5.234601,
+   -19.935375,
+   11.986666
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 77.767,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.8,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.606,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.9436262202767263,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

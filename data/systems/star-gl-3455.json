@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3455",
+ "name": "GJ 3455",
+ "aliases": [],
+ "cross_references": [
+  "gl:3455"
+ ],
+ "position_pc": {
+  "value": [
+   -4.053308,
+   9.085985,
+   -12.69489
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 52.606,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.45,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0023724660151048073,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

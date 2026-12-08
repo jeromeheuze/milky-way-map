@@ -1,0 +1,51 @@
+{
+ "id": "star:hip-27913",
+ "name": "Chi 1 Orionis A",
+ "aliases": [
+  "Chi Orionis A",
+  "54 Orionis A",
+  "Chi 1 Orionis",
+  "Chi Orionis",
+  "54 Orionis"
+ ],
+ "cross_references": [
+  "hip:27913",
+  "hd:39587",
+  "gl:222a"
+ ],
+ "position_pc": {
+  "value": [
+   0.199145,
+   8.12391,
+   3.002187
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 28.256,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.39,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.594,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.1460405911366023,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

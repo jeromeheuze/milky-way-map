@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-58345",
+ "name": "Gl 453",
+ "aliases": [],
+ "cross_references": [
+  "hip:58345",
+  "hd:103932",
+  "gl:453"
+ ],
+ "position_pc": {
+  "value": [
+   -8.992748,
+   0.080959,
+   -4.7229
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 33.129,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.99,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.128,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K4V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.14374740058743607,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

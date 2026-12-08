@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-80093",
+ "name": "Gl 619",
+ "aliases": [],
+ "cross_references": [
+  "hip:80093",
+  "gl:619"
+ ],
+ "position_pc": {
+  "value": [
+   -4.975073,
+   -10.776797,
+   10.304192
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 51.266,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.99,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.286,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.05455065881703734,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

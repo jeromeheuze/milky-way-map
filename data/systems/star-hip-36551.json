@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-36551",
+ "name": "Gl 276",
+ "aliases": [],
+ "cross_references": [
+  "hip:36551",
+  "hd:59582",
+  "gl:276"
+ ],
+ "position_pc": {
+  "value": [
+   -7.796716,
+   18.56386,
+   5.250002
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 67.864,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.94,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.107,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.10009214583192953,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

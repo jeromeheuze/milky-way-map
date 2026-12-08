@@ -1,0 +1,35 @@
+{
+ "id": "star:hip-73169",
+ "name": "HIP 73169",
+ "aliases": [],
+ "cross_references": [
+  "hip:73169"
+ ],
+ "position_pc": {
+  "value": [
+   -19.429493,
+   -18.962226,
+   -3.005418
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 89.089,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.82,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.012156260552373791,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-95447",
+ "name": "31 Aquilae",
+ "aliases": [],
+ "cross_references": [
+  "hip:95447",
+  "hd:182572",
+  "gl:759"
+ ],
+ "position_pc": {
+  "value": [
+   5.379424,
+   -13.838527,
+   3.140845
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 49.5,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.17,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.761,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G8IVvar",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.715536647728346,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

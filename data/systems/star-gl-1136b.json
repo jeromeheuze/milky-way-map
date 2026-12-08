@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-1136b",
+ "name": "GJ 1136B",
+ "aliases": [],
+ "cross_references": [
+  "gl:1136b"
+ ],
+ "position_pc": {
+  "value": [
+   -13.50525,
+   4.792276,
+   -10.654499
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 58.242,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.67,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.52,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.0059648564991937785,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

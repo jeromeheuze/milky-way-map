@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-3535",
+ "name": "Gl 31.4",
+ "aliases": [],
+ "cross_references": [
+  "hip:3535",
+  "hd:4256",
+  "gl:31.4"
+ ],
+ "position_pc": {
+  "value": [
+   21.139641,
+   4.212759,
+   0.671951
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 70.338,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.03,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.983,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.2486566051307934,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

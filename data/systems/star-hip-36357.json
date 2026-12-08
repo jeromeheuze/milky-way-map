@@ -1,0 +1,43 @@
+{
+ "id": "star:hip-36357",
+ "name": "HIP 36357",
+ "aliases": [],
+ "cross_references": [
+  "hip:36357"
+ ],
+ "position_pc": {
+  "value": [
+   -5.672526,
+   13.860408,
+   9.355969
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 57.594,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.73,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.923,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.21978598727848236,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

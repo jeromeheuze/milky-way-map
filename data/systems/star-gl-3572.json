@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3572",
+ "name": "GJ 3572",
+ "aliases": [],
+ "cross_references": [
+  "gl:3572"
+ ],
+ "position_pc": {
+  "value": [
+   -12.254977,
+   7.383316,
+   10.153355
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 57.221,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.73,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M4",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0021697015538008494,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

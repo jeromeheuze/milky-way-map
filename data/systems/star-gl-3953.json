@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3953",
+ "name": "GJ 3953",
+ "aliases": [],
+ "cross_references": [
+  "gl:3953"
+ ],
+ "position_pc": {
+  "value": [
+   -5.454341,
+   -12.474747,
+   6.648218
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 49.418,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.24,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0025398028137728155,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

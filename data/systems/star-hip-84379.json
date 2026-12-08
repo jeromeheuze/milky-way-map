@@ -1,0 +1,50 @@
+{
+ "id": "star:hip-84379",
+ "name": "Sarin",
+ "aliases": [
+  "Delta Herculis A",
+  "65 Herculis A",
+  "Delta Herculis",
+  "65 Herculis"
+ ],
+ "cross_references": [
+  "hip:84379",
+  "hd:156164",
+  "gl:3995a"
+ ],
+ "position_pc": {
+  "value": [
+   -4.075476,
+   -20.503689,
+   9.676738
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 75.134,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 3.12,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.08,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "A3IVv SB",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 26.109586865859324,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-80559",
+ "name": "HIP 80559",
+ "aliases": [],
+ "cross_references": [
+  "hip:80559",
+  "hd:330856"
+ ],
+ "position_pc": {
+  "value": [
+   -6.865589,
+   -15.949456,
+   -20.407515
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 87.395,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.69,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.44,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M1",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.03311311214825908,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

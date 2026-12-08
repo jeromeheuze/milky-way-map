@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-3210",
+ "name": "GJ 3210",
+ "aliases": [],
+ "cross_references": [
+  "gl:3210"
+ ],
+ "position_pc": {
+  "value": [
+   4.295221,
+   4.800344,
+   -8.903141
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 35.841,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 14.75,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.52,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "DZ7",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0001324341535195,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-114996",
+ "name": "Gamma Tucanae",
+ "aliases": [],
+ "cross_references": [
+  "hip:114996",
+  "hd:219571",
+  "gl:9818"
+ ],
+ "position_pc": {
+  "value": [
+   11.929297,
+   -2.241691,
+   -19.60403
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 75.203,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 3.99,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.41,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F1III",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 11.738159324832205,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

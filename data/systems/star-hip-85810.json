@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-85810",
+ "name": "Gl 679",
+ "aliases": [],
+ "cross_references": [
+  "hip:85810",
+  "hd:159222",
+  "gl:679"
+ ],
+ "position_pc": {
+  "value": [
+   -2.407304,
+   -19.617622,
+   13.468034
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 78.009,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.52,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.639,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.229136173060167,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-894-2b",
+ "name": "Gl 894.2B",
+ "aliases": [],
+ "cross_references": [
+  "gl:894.2b"
+ ],
+ "position_pc": {
+  "value": [
+   19.849523,
+   -3.579267,
+   -4.825376
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 67.639,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.61,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.91,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2 V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.3385322128153541,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

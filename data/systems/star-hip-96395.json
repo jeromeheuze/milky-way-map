@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-96395",
+ "name": "HIP 96395",
+ "aliases": [],
+ "cross_references": [
+  "hip:96395",
+  "hd:185414"
+ ],
+ "position_pc": {
+  "value": [
+   5.338967,
+   -12.001819,
+   20.214861
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 78.63,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.73,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.636,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.0289635722967536,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

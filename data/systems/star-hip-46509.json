@@ -1,0 +1,51 @@
+{
+ "id": "star:hip-46509",
+ "name": "Tau 1 Hydrae A",
+ "aliases": [
+  "Tau Hydrae A",
+  "31 Hydrae A",
+  "Tau 1 Hydrae",
+  "Tau Hydrae",
+  "31 Hydrae"
+ ],
+ "cross_references": [
+  "hip:46509",
+  "hd:81997",
+  "gl:348a"
+ ],
+ "position_pc": {
+  "value": [
+   -13.696743,
+   10.590983,
+   -0.837388
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 56.536,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.59,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.411,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F6V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 3.815926491189337,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

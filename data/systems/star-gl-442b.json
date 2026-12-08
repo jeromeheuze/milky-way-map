@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-442b",
+ "name": "Gl 442B",
+ "aliases": [],
+ "cross_references": [
+  "gl:442b"
+ ],
+ "position_pc": {
+  "value": [
+   -7.014188,
+   0.412626,
+   -6.000094
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 30.136,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 15.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 7.43361389655e-05,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

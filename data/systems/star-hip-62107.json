@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-62107",
+ "name": "HIP 62107",
+ "aliases": [],
+ "cross_references": [
+  "hip:62107",
+  "hd:110619"
+ ],
+ "position_pc": {
+  "value": [
+   -21.212016,
+   -4.095549,
+   -16.702203
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 89.065,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.53,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.664,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.631538745374385,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

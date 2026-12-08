@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-950",
+ "name": "Theta Sculptoris",
+ "aliases": [],
+ "cross_references": [
+  "hip:950",
+  "hd:739",
+  "gl:3013"
+ ],
+ "position_pc": {
+  "value": [
+   17.377471,
+   0.890451,
+   -12.244148
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 69.395,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.24,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.459,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F3/F5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 3.162277660168378,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

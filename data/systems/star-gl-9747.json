@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-9747",
+ "name": "GJ 9747",
+ "aliases": [],
+ "cross_references": [
+  "gl:9747"
+ ],
+ "position_pc": {
+  "value": [
+   11.239228,
+   -7.833074,
+   18.859449
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 76.027,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 14.1,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M3.5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0010844261957670734,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

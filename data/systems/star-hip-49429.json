@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-49429",
+ "name": "HIP 49429",
+ "aliases": [],
+ "cross_references": [
+  "hip:49429",
+  "hd:87445"
+ ],
+ "position_pc": {
+  "value": [
+   -23.015647,
+   12.569127,
+   13.067878
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 95.563,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.12,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.097,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.16811249744769596,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

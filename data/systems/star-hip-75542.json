@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-75542",
+ "name": "GJ 3905",
+ "aliases": [],
+ "cross_references": [
+  "hip:75542",
+  "hd:137303",
+  "gl:3905"
+ ],
+ "position_pc": {
+  "value": [
+   -13.401809,
+   -16.844618,
+   -10.82895
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 78.592,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.82,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.045,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K3/K4V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.14996848355023726,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

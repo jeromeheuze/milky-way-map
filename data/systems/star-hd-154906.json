@@ -1,0 +1,49 @@
+{
+ "id": "star:hd-154906",
+ "name": "Alrakis",
+ "aliases": [
+  "Mu Draconis A",
+  "21 Draconis A",
+  "Mu Draconis",
+  "21 Draconis"
+ ],
+ "cross_references": [
+  "hd:154906",
+  "gl:9584a"
+ ],
+ "position_pc": {
+  "value": [
+   -3.193886,
+   -13.13167,
+   18.925026
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 75.85,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.63,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.47,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F7 V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.637545740889343,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

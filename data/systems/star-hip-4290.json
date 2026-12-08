@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-4290",
+ "name": "Gl 42.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:4290",
+  "hd:5294",
+  "gl:42.1"
+ ],
+ "position_pc": {
+  "value": [
+   25.768118,
+   6.303969,
+   11.866707
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 94.785,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.41,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.652,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.7994660025203159,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

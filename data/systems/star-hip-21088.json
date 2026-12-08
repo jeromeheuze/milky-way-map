@@ -1,0 +1,40 @@
+{
+ "id": "star:hip-21088",
+ "name": "Gl 169.1A",
+ "aliases": [],
+ "cross_references": [
+  "hip:21088",
+  "gl:169.1a"
+ ],
+ "position_pc": {
+  "value": [
+   1.086377,
+   2.661819,
+   4.780431
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 18.194,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.82,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.17,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.00127291674619356,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

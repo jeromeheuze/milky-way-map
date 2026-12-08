@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-25544",
+ "name": "Gl 204.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:25544",
+  "hd:36435",
+  "gl:204.1"
+ ],
+ "position_pc": {
+  "value": [
+   1.33341,
+   9.385425,
+   -16.698094
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 62.626,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.99,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.755,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.5138069802323443,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

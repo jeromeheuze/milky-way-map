@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-103820",
+ "name": "HIP 103820",
+ "aliases": [],
+ "cross_references": [
+  "hip:103820",
+  "hd:199933"
+ ],
+ "position_pc": {
+  "value": [
+   12.904728,
+   -12.647829,
+   -23.371694
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 96.353,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.36,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.046,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.13702505971242443,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-4378a",
+ "name": "GJ 4378A",
+ "aliases": [],
+ "cross_references": [
+  "gl:4378a"
+ ],
+ "position_pc": {
+  "value": [
+   17.399674,
+   -0.201634,
+   -4.010825
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 58.242,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.93,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M4",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0018689599716514907,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

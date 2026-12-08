@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-107522",
+ "name": "Gl 836.9A",
+ "aliases": [],
+ "cross_references": [
+  "hip:107522",
+  "hd:206804",
+  "gl:836.9a"
+ ],
+ "position_pc": {
+  "value": [
+   8.314293,
+   -5.472052,
+   -15.746832
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 60.759,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.77,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.322,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.09384259312370177,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-1220",
+ "name": "GJ 1220",
+ "aliases": [],
+ "cross_references": [
+  "gl:1220"
+ ],
+ "position_pc": {
+  "value": [
+   -0.242511,
+   -1.925318,
+   13.97027
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 46.002,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 14.18,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.76,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0003688077172262,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,40 @@
+{
+ "id": "star:hip-4569",
+ "name": "Gl 46",
+ "aliases": [],
+ "cross_references": [
+  "hip:4569",
+  "gl:46"
+ ],
+ "position_pc": {
+  "value": [
+   10.568623,
+   2.756147,
+   -5.772468
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 40.291,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.77,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.558,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.002603754298938733,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

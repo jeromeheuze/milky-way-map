@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-39826",
+ "name": "GJ 3481A",
+ "aliases": [],
+ "cross_references": [
+  "hip:39826",
+  "gl:3481a"
+ ],
+ "position_pc": {
+  "value": [
+   -8.239831,
+   13.158393,
+   5.992333
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 54.278,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.41,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.34,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.04153364054890735,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

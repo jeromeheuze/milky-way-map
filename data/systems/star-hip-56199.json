@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-56199",
+ "name": "Gl 430",
+ "aliases": [],
+ "cross_references": [
+  "hip:56199",
+  "gl:430"
+ ],
+ "position_pc": {
+  "value": [
+   -10.091957,
+   1.274096,
+   20.100234
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 73.475,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.98,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.315,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.04504016781680873,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

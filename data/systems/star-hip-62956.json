@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-62956",
+ "name": "Alioth",
+ "aliases": [
+  "Epsilon Ursae Majoris",
+  "77 Ursae Majoris"
+ ],
+ "cross_references": [
+  "hip:62956",
+  "hd:112185"
+ ],
+ "position_pc": {
+  "value": [
+   -13.775959,
+   -3.309169,
+   20.972944
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 82.55,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 1.76,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": -0.022,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "A0p",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 110.25543321022239,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

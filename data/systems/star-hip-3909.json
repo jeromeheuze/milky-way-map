@@ -1,0 +1,48 @@
+{
+ "id": "star:hip-3909",
+ "name": "Phi 2 Ceti",
+ "aliases": [
+  "Phi Ceti",
+  "19 Ceti"
+ ],
+ "cross_references": [
+  "hip:3909",
+  "hd:4813",
+  "gl:37"
+ ],
+ "position_pc": {
+  "value": [
+   15.113168,
+   3.359263,
+   -2.909778
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 51.379,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.17,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.514,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F7IV-V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.8484171953696558,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

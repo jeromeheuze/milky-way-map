@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-56157",
+ "name": "HIP 56157",
+ "aliases": [],
+ "cross_references": [
+  "hip:56157"
+ ],
+ "position_pc": {
+  "value": [
+   -12.963068,
+   1.666525,
+   -1.858998
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 43.057,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.98,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.548,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.0024501913368807802,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

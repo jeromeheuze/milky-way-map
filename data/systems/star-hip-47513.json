@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-47513",
+ "name": "Gl 361",
+ "aliases": [],
+ "cross_references": [
+  "hip:47513",
+  "gl:361"
+ ],
+ "position_pc": {
+  "value": [
+   -9.011736,
+   6.241614,
+   2.573084
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 36.725,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.38,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.49,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.007783949326267261,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

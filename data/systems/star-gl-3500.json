@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3500",
+ "name": "GJ 3500",
+ "aliases": [],
+ "cross_references": [
+  "gl:3500"
+ ],
+ "position_pc": {
+  "value": [
+   -4.873376,
+   6.507064,
+   -8.125716
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 37.489,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.85,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M3",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.002093148303447447,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

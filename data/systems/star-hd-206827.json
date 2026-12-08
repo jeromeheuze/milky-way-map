@@ -1,0 +1,46 @@
+{
+ "id": "star:hd-206827",
+ "name": "Mu 2 Cygni B",
+ "aliases": [
+  "Mu Cygni B",
+  "78 Cygni B",
+  "Mu 2 Cygni",
+  "Mu Cygni",
+  "78 Cygni"
+ ],
+ "cross_references": [
+  "hd:206827",
+  "gl:836.6b"
+ ],
+ "position_pc": {
+  "value": [
+   16.290512,
+   -10.974411,
+   10.773027
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 73.064,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.09,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "G2 V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.6010319546673313,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

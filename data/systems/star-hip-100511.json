@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-100511",
+ "name": "HIP 100511",
+ "aliases": [],
+ "cross_references": [
+  "hip:100511",
+  "hd:194012"
+ ],
+ "position_pc": {
+  "value": [
+   14.835217,
+   -20.631552,
+   6.596046
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 85.628,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.16,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.498,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F8V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.062528697846572,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

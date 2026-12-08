@@ -1,0 +1,40 @@
+{
+ "id": "star:hip-67090",
+ "name": "Gl 525",
+ "aliases": [],
+ "cross_references": [
+  "hip:67090",
+  "gl:525"
+ ],
+ "position_pc": {
+  "value": [
+   -11.304998,
+   -5.580201,
+   4.044197
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 43.182,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.79,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.42,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.01851825243638179,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

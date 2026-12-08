@@ -1,0 +1,48 @@
+{
+ "id": "star:hip-69732",
+ "name": "Xuange",
+ "aliases": [
+  "Lambda Boötis",
+  "19 Boötis"
+ ],
+ "cross_references": [
+  "hip:69732",
+  "hd:125162",
+  "gl:3837"
+ ],
+ "position_pc": {
+  "value": [
+   -17.435524,
+   -11.802923,
+   21.870286
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 99.015,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.18,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.087,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "A0sh",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 17.076544728138742,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

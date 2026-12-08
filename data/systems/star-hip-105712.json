@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-105712",
+ "name": "GJ 1262",
+ "aliases": [],
+ "cross_references": [
+  "hip:105712",
+  "hd:203244",
+  "gl:1262"
+ ],
+ "position_pc": {
+  "value": [
+   5.90049,
+   -4.749317,
+   -18.964108
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 66.603,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.98,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.723,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.5861381645140287,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

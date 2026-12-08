@@ -1,0 +1,48 @@
+{
+ "id": "star:hip-71908",
+ "name": "Xami",
+ "aliases": [
+  "Alpha Circini A",
+  "Alpha Circini"
+ ],
+ "cross_references": [
+  "hip:71908",
+  "hd:128898",
+  "gl:560a"
+ ],
+ "position_pc": {
+  "value": [
+   -5.319852,
+   -4.563974,
+   -15.014538
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 54.044,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 3.18,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.256,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F1Vp",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 12.78792262935846,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

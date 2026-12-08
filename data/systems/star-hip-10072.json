@@ -1,0 +1,40 @@
+{
+ "id": "star:hip-10072",
+ "name": "GJ 3139",
+ "aliases": [],
+ "cross_references": [
+  "hip:10072",
+  "gl:3139"
+ ],
+ "position_pc": {
+  "value": [
+   16.139393,
+   10.242592,
+   -4.893398
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 64.356,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.78,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.517,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.0065826384164090115,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

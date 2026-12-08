@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-100963",
+ "name": "HIP 100963",
+ "aliases": [],
+ "cross_references": [
+  "hip:100963",
+  "hd:195034"
+ ],
+ "position_pc": {
+  "value": [
+   15.757169,
+   -20.873131,
+   10.635025
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 92.082,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.09,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.642,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.0129779687601013,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

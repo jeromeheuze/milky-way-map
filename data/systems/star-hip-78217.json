@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-78217",
+ "name": "HIP 78217",
+ "aliases": [],
+ "cross_references": [
+  "hip:78217",
+  "hd:144061"
+ ],
+ "position_pc": {
+  "value": [
+   -4.903536,
+   -8.353737,
+   27.964369
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 96.525,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.26,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.654,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.9514807363517583,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

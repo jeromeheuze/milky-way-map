@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-114980",
+ "name": "GJ 4322B",
+ "aliases": [],
+ "cross_references": [
+  "hip:114980",
+  "hd:219495",
+  "gl:4322b"
+ ],
+ "position_pc": {
+  "value": [
+   10.849889,
+   -2.045732,
+   -25.932933
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 91.927,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.02,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.13,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.17060823890031235,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

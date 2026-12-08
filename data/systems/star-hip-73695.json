@@ -1,0 +1,48 @@
+{
+ "id": "star:hip-73695",
+ "name": "Quadrans",
+ "aliases": [
+  "44 Boötis A",
+  "44 Boötis"
+ ],
+ "cross_references": [
+  "hip:73695",
+  "hd:133640",
+  "gl:575a"
+ ],
+ "position_pc": {
+  "value": [
+   -5.858189,
+   -6.055134,
+   9.244209
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 40.795,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.83,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.647,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G2V + G2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.593675881028766,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

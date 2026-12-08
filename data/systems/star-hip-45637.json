@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-45637",
+ "name": "GJ 3551",
+ "aliases": [],
+ "cross_references": [
+  "hip:45637",
+  "hd:80545",
+  "gl:3551"
+ ],
+ "position_pc": {
+  "value": [
+   -9.408272,
+   8.024922,
+   -19.613048
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 75.622,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.52,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.185,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.07284504232923297,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

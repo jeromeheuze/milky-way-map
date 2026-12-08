@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-47890",
+ "name": "HIP 47890",
+ "aliases": [],
+ "cross_references": [
+  "hip:47890"
+ ],
+ "position_pc": {
+  "value": [
+   -13.077134,
+   8.68283,
+   -12.729855
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 65.917,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.05,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.57,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.005385177219975279,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

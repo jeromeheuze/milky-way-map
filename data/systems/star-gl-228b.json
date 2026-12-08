@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-228b",
+ "name": "Gl 228B",
+ "aliases": [],
+ "cross_references": [
+  "gl:228b"
+ ],
+ "position_pc": {
+  "value": [
+   -0.505011,
+   10.592888,
+   1.931065
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 35.157,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.5,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.0010120454110965416,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

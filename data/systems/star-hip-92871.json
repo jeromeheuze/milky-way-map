@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-92871",
+ "name": "Gl 735",
+ "aliases": [],
+ "cross_references": [
+  "hip:92871",
+  "gl:735"
+ ],
+ "position_pc": {
+  "value": [
+   2.790755,
+   -11.307203,
+   1.720327
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 38.398,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.1,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.539,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2Ve",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.011005252214205412,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

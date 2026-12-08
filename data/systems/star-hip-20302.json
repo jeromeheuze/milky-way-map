@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-20302",
+ "name": "HIP 20302",
+ "aliases": [],
+ "cross_references": [
+  "hip:20302"
+ ],
+ "position_pc": {
+  "value": [
+   9.848867,
+   21.365997,
+   -17.00281
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 94.675,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.69,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.385,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.038868698613730226,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

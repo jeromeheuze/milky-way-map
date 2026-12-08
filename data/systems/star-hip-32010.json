@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-32010",
+ "name": "Gl 241",
+ "aliases": [],
+ "cross_references": [
+  "hip:32010",
+  "hd:47752",
+  "gl:241"
+ ],
+ "position_pc": {
+  "value": [
+   -2.854786,
+   15.684808,
+   7.083961
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 56.901,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.08,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.021,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.1553102075232846,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

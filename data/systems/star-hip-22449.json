@@ -1,0 +1,49 @@
+{
+ "id": "star:hip-22449",
+ "name": "Tabit",
+ "aliases": [
+  "Pi 3 Orionis",
+  "Pi Orionis",
+  "1 Orionis"
+ ],
+ "cross_references": [
+  "hip:22449",
+  "hd:30652",
+  "gl:178"
+ ],
+ "position_pc": {
+  "value": [
+   2.413721,
+   7.63677,
+   0.977904
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 26.316,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 3.19,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.484,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F6V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 3.003308878676558,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

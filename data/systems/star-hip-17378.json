@@ -1,0 +1,48 @@
+{
+ "id": "star:hip-17378",
+ "name": "Rana",
+ "aliases": [
+  "Delta Eridani",
+  "23 Eridani"
+ ],
+ "cross_references": [
+  "hip:17378",
+  "hd:23249",
+  "gl:150"
+ ],
+ "position_pc": {
+  "value": [
+   5.006502,
+   7.370189,
+   -1.533131
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 29.487,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 3.52,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.915,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.782274657675122,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

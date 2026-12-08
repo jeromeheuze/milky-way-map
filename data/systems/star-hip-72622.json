@@ -1,0 +1,49 @@
+{
+ "id": "star:hip-72622",
+ "name": "Zubenelgenubi",
+ "aliases": [
+  "Alpha 2 Librae",
+  "Alpha Librae",
+  "9 Librae"
+ ],
+ "cross_references": [
+  "hip:72622",
+  "hd:130841",
+  "gl:564.1"
+ ],
+ "position_pc": {
+  "value": [
+   -16.408581,
+   -15.151818,
+   -6.421874
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 75.797,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 2.75,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.147,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "A3IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 37.35940922587999,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

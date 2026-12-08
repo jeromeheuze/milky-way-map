@@ -1,0 +1,35 @@
+{
+ "id": "star:hip-44965",
+ "name": "HIP 44965",
+ "aliases": [],
+ "cross_references": [
+  "hip:44965"
+ ],
+ "position_pc": {
+  "value": [
+   -16.644813,
+   15.304448,
+   -20.436806
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 99.408,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.63,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.018030177408595662,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

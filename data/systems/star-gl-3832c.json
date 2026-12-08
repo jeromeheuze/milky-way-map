@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-3832c",
+ "name": "GJ 3832C",
+ "aliases": [],
+ "cross_references": [
+  "gl:3832c"
+ ],
+ "position_pc": {
+  "value": [
+   -20.086334,
+   -13.331022,
+   -6.619897
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 81.539,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.96,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0014190575216890898,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

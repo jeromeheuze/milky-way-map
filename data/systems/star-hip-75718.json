@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-75718",
+ "name": "Gl 586A",
+ "aliases": [],
+ "cross_references": [
+  "hip:75718",
+  "hd:137763",
+  "gl:586a"
+ ],
+ "position_pc": {
+  "value": [
+   -12.493698,
+   -16.014262,
+   -3.343604
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 67.138,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.89,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.788,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.6474407045688149,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

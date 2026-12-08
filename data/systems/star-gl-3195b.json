@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3195b",
+ "name": "GJ 3195B",
+ "aliases": [],
+ "cross_references": [
+  "gl:3195b"
+ ],
+ "position_pc": {
+  "value": [
+   7.285524,
+   7.591877,
+   19.573215
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 72.479,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M3",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.003922834625395205,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

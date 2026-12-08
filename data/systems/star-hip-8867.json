@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-8867",
+ "name": "GJ 3122",
+ "aliases": [],
+ "cross_references": [
+  "hip:8867",
+  "hd:11373",
+  "gl:3122"
+ ],
+ "position_pc": {
+  "value": [
+   7.996647,
+   4.346431,
+   20.612732
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 73.492,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.47,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.01,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.18096725547887912,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

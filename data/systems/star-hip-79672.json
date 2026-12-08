@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-79672",
+ "name": "18 Scorpii",
+ "aliases": [],
+ "cross_references": [
+  "hip:79672",
+  "hd:146233",
+  "gl:616"
+ ],
+ "position_pc": {
+  "value": [
+   -6.049152,
+   -12.350743,
+   -2.023308
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 45.337,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.49,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.652,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G1V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.0715193052376057,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

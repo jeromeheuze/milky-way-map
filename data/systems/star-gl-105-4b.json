@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-105-4b",
+ "name": "Gl 105.4B",
+ "aliases": [],
+ "cross_references": [
+  "gl:105.4b"
+ ],
+ "position_pc": {
+  "value": [
+   20.29923,
+   16.967967,
+   -5.561404
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 88.174,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "F5 V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 3.664375746478332,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

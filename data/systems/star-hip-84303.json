@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-84303",
+ "name": "HIP 84303",
+ "aliases": [],
+ "cross_references": [
+  "hip:84303",
+  "hd:155802"
+ ],
+ "position_pc": {
+  "value": [
+   -5.902106,
+   -29.097186,
+   -4.386235
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 97.886,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.49,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.925,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.3150648832972393,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

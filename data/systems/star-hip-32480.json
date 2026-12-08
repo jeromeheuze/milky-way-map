@@ -1,0 +1,48 @@
+{
+ "id": "star:hip-32480",
+ "name": "Psi 5 Aurigae",
+ "aliases": [
+  "Psi Aurigae",
+  "56 Aurigae"
+ ],
+ "cross_references": [
+  "hip:32480",
+  "hd:48682",
+  "gl:245"
+ ],
+ "position_pc": {
+  "value": [
+   -2.452642,
+   11.859259,
+   11.523315
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 54.523,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.24,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.575,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.9516413002858264,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

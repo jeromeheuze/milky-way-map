@@ -1,0 +1,48 @@
+{
+ "id": "star:hip-42913",
+ "name": "Alsephina",
+ "aliases": [
+  "Delta Velorum A",
+  "Delta Velorum"
+ ],
+ "cross_references": [
+  "hip:42913",
+  "hd:74956",
+  "gl:321.3a"
+ ],
+ "position_pc": {
+  "value": [
+   -9.394033,
+   10.739813,
+   -20.158771
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 80.552,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 1.93,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.043,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "A1V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 89.78421709097269,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

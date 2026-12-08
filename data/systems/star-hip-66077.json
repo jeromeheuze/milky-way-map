@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-66077",
+ "name": "Gl 516A",
+ "aliases": [],
+ "cross_references": [
+  "hip:66077",
+  "gl:516a"
+ ],
+ "position_pc": {
+  "value": [
+   -11.228139,
+   -4.809091,
+   3.690353
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 41.618,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.38,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.54,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M4Ve",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.003977406691050282,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3456",
+ "name": "GJ 3456",
+ "aliases": [],
+ "cross_references": [
+  "gl:3456"
+ ],
+ "position_pc": {
+  "value": [
+   -0.838792,
+   1.617385,
+   20.753479
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 67.949,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.8,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.002868137712668465,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

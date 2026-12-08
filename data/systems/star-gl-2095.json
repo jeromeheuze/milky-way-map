@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-2095",
+ "name": "GJ 2095",
+ "aliases": [],
+ "cross_references": [
+  "gl:2095"
+ ],
+ "position_pc": {
+  "value": [
+   -10.529608,
+   -1.797532,
+   -12.648596
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 53.999,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.96,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.18,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "DA6",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0006223002851692,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

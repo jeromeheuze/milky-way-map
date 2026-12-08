@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-9724",
+ "name": "Gl 84",
+ "aliases": [],
+ "cross_references": [
+  "hip:9724",
+  "gl:84"
+ ],
+ "position_pc": {
+  "value": [
+   7.447634,
+   4.522928,
+   -2.766518
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 29.819,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.19,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.514,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M3",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0061094202490557204,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

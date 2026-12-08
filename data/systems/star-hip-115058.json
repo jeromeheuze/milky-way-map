@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-115058",
+ "name": "Gl 894.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:115058",
+  "gl:894.1"
+ ],
+ "position_pc": {
+  "value": [
+   16.826159,
+   -3.095846,
+   17.89642
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 80.752,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.92,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.434,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M1",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0228875865706236,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

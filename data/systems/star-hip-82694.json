@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-82694",
+ "name": "Gl 642",
+ "aliases": [],
+ "cross_references": [
+  "hip:82694",
+  "gl:642"
+ ],
+ "position_pc": {
+  "value": [
+   -5.395659,
+   -18.274138,
+   4.02042
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 63.516,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.75,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.405,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M1",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.016550076287699878,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,40 @@
+{
+ "id": "star:hip-104137",
+ "name": "GJ 4180",
+ "aliases": [],
+ "cross_references": [
+  "hip:104137",
+  "gl:4180"
+ ],
+ "position_pc": {
+  "value": [
+   18.062204,
+   -17.149407,
+   1.928718
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 81.478,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.13,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.548,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.007641876239634676,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-3234",
+ "name": "GJ 3234",
+ "aliases": [],
+ "cross_references": [
+  "gl:3234"
+ ],
+ "position_pc": {
+  "value": [
+   14.759249,
+   20.119235,
+   13.412328
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 92.396,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 16.67,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.94,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.000150106673257,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,40 @@
+{
+ "id": "star:hip-43510",
+ "name": "GJ 1114",
+ "aliases": [],
+ "cross_references": [
+  "hip:43510",
+  "gl:1114"
+ ],
+ "position_pc": {
+  "value": [
+   -11.87121,
+   12.760433,
+   5.704936
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 59.812,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.54,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.481,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.007092510705558533,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

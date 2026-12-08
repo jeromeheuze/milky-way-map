@@ -1,0 +1,46 @@
+{
+ "id": "star:hip-54182",
+ "name": "Chi Leonis",
+ "aliases": [
+  "63 Leonis"
+ ],
+ "cross_references": [
+  "hip:54182",
+  "hd:96097"
+ ],
+ "position_pc": {
+  "value": [
+   -27.933018,
+   6.832954,
+   3.702177
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 94.565,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.62,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.332,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F2III-IVvar",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 10.394413751488006,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

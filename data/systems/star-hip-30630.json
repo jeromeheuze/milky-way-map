@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-30630",
+ "name": "Gl 233A",
+ "aliases": [],
+ "cross_references": [
+  "hip:30630",
+  "hd:45088",
+  "gl:233a"
+ ],
+ "position_pc": {
+  "value": [
+   -1.589214,
+   13.856519,
+   4.736364
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 48.042,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.78,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.938,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.36677523159949493,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

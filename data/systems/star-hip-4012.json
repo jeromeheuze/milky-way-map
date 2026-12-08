@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-4012",
+ "name": "Gl 38",
+ "aliases": [],
+ "cross_references": [
+  "hip:4012",
+  "gl:38"
+ ],
+ "position_pc": {
+  "value": [
+   9.48222,
+   2.167246,
+   15.750178
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 60.377,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.66,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.363,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.016248003352273183,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-76074",
+ "name": "Gl 588",
+ "aliases": [],
+ "cross_references": [
+  "hip:76074",
+  "gl:588"
+ ],
+ "position_pc": {
+  "value": [
+   -2.678394,
+   -3.561312,
+   -3.911408
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 19.338,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.31,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.524,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.005780960474057175,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

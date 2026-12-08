@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3311",
+ "name": "GJ 3311",
+ "aliases": [],
+ "cross_references": [
+  "gl:3311"
+ ],
+ "position_pc": {
+  "value": [
+   4.022687,
+   12.076275,
+   14.51429
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 62.964,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 17.29,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 3.93731353701e-05,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

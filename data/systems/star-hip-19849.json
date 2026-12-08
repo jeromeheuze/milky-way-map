@@ -1,0 +1,52 @@
+{
+ "id": "star:hip-19849",
+ "name": "Keid",
+ "aliases": [
+  "Omicron 2 Eridani A",
+  "Omicron Eridani A",
+  "40 Eridani A",
+  "Omicron 2 Eridani",
+  "Omicron Eridani",
+  "40 Eridani"
+ ],
+ "cross_references": [
+  "hip:19849",
+  "hd:26965",
+  "gl:166a"
+ ],
+ "position_pc": {
+  "value": [
+   2.179524,
+   4.432894,
+   -0.66374
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 16.257,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.43,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.82,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K1V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.3657631930094519,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

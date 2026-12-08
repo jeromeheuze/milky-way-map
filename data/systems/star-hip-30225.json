@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-30225",
+ "name": "HIP 30225",
+ "aliases": [],
+ "cross_references": [
+  "hip:30225",
+  "hd:44573"
+ ],
+ "position_pc": {
+  "value": [
+   -2.439804,
+   25.868135,
+   -10.611247
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 91.54,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.48,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.915,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.2782274657675122,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

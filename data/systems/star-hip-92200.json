@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-92200",
+ "name": "Gl 726",
+ "aliases": [],
+ "cross_references": [
+  "hip:92200",
+  "hd:173818",
+  "gl:726"
+ ],
+ "position_pc": {
+  "value": [
+   2.92932,
+   -13.944585,
+   -0.906412
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 46.567,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.81,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.295,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.053112898185501245,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

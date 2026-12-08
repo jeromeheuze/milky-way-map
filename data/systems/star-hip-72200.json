@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-72200",
+ "name": "HIP 72200",
+ "aliases": [],
+ "cross_references": [
+  "hip:72200",
+  "hd:130215"
+ ],
+ "position_pc": {
+  "value": [
+   -16.71587,
+   -14.795613,
+   11.626897
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 82.093,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.98,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.87,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.35448674447379985,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

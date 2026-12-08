@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-101540",
+ "name": "GJ 4149",
+ "aliases": [],
+ "cross_references": [
+  "hip:101540",
+  "gl:4149"
+ ],
+ "position_pc": {
+  "value": [
+   16.771356,
+   -20.949541,
+   1.569761
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 87.676,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.96,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.45,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.01034665575842436,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

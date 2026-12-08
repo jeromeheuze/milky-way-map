@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-428b",
+ "name": "Gl 428B",
+ "aliases": [],
+ "cross_references": [
+  "gl:428b"
+ ],
+ "position_pc": {
+  "value": [
+   -6.048871,
+   0.940339,
+   -11.343825
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 42.041,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.3,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M0 Ve",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.06924684643226363,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

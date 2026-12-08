@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-34423",
+ "name": "HIP 34423",
+ "aliases": [],
+ "cross_references": [
+  "hip:34423",
+  "hd:54359"
+ ],
+ "position_pc": {
+  "value": [
+   -8.205777,
+   26.775059,
+   -4.922136
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 92.737,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.85,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.952,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.20304860027168045,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

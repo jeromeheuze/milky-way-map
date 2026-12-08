@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-63366",
+ "name": "Gl 491A",
+ "aliases": [],
+ "cross_references": [
+  "hip:63366",
+  "hd:112758",
+  "gl:491a"
+ ],
+ "position_pc": {
+  "value": [
+   -19.904135,
+   -5.24274,
+   -3.567917
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 68.134,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.54,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.769,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.36643757464783333,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

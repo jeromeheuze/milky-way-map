@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-65420",
+ "name": "66 Virginis",
+ "aliases": [],
+ "cross_references": [
+  "hip:65420",
+  "hd:116568"
+ ],
+ "position_pc": {
+  "value": [
+   -27.837241,
+   -10.762966,
+   -2.697251
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 97.739,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.76,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.415,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 3.883291570049549,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

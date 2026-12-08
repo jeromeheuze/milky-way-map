@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-48833",
+ "name": "19 Leonis Minoris",
+ "aliases": [],
+ "cross_references": [
+  "hip:48833",
+  "hd:86146",
+  "gl:3574"
+ ],
+ "position_pc": {
+  "value": [
+   -18.271887,
+   10.796902,
+   18.485477
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 91.797,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.11,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.481,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F6Vs",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 6.2344766110500585,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

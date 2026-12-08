@@ -1,0 +1,40 @@
+{
+ "id": "star:hip-12886",
+ "name": "GJ 3178A",
+ "aliases": [],
+ "cross_references": [
+  "hip:12886",
+  "gl:3178a"
+ ],
+ "position_pc": {
+  "value": [
+   12.252009,
+   10.807423,
+   16.308248
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 75.29,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.8,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "K5V:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.022222862543282013,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

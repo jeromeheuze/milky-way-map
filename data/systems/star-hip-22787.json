@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-22787",
+ "name": "GJ 3319",
+ "aliases": [],
+ "cross_references": [
+  "hip:22787",
+  "hd:31392",
+  "gl:3319"
+ ],
+ "position_pc": {
+  "value": [
+   5.819249,
+   19.667559,
+   -14.578417
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 82.073,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.792,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.5030370810846249,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

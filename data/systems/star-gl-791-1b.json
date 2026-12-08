@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-791-1b",
+ "name": "Gl 791.1B",
+ "aliases": [],
+ "cross_references": [
+  "gl:791.1b"
+ ],
+ "position_pc": {
+  "value": [
+   17.428305,
+   -22.94695,
+   -9.259621
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 98.715,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.07979946872679765,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,40 @@
+{
+ "id": "star:hip-31126",
+ "name": "Gl 237",
+ "aliases": [],
+ "cross_references": [
+  "hip:31126",
+  "gl:237"
+ ],
+ "position_pc": {
+  "value": [
+   -2.350409,
+   16.8028,
+   -16.119673
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 76.33,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.58,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.432,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.027951170539918427,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

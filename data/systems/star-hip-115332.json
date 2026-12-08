@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-115332",
+ "name": "GJ 4333",
+ "aliases": [],
+ "cross_references": [
+  "hip:115332",
+  "gl:4333"
+ ],
+ "position_pc": {
+  "value": [
+   10.345664,
+   -1.748718,
+   3.26609
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 35.841,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.7,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.524,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0021978598727848252,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

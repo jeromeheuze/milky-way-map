@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-17978",
+ "name": "HIP 17978",
+ "aliases": [],
+ "cross_references": [
+  "hip:17978",
+  "hd:24331"
+ ],
+ "position_pc": {
+  "value": [
+   10.84541,
+   17.12123,
+   -18.614159
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 89.751,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.61,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.913,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.2372466015104809,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

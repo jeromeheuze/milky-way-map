@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-63028",
+ "name": "HIP 63028",
+ "aliases": [],
+ "cross_references": [
+  "hip:63028",
+  "hd:112311"
+ ],
+ "position_pc": {
+  "value": [
+   -12.398801,
+   -3.03134,
+   20.55475
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 78.915,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.85,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.169,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.05855985598492877,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

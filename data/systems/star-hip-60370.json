@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-60370",
+ "name": "HIP 60370",
+ "aliases": [],
+ "cross_references": [
+  "hip:60370",
+  "hd:107692"
+ ],
+ "position_pc": {
+  "value": [
+   -19.662904,
+   -1.958008,
+   -16.103174
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 83.14,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.7,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.639,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G3IV/V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.1824968703831042,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

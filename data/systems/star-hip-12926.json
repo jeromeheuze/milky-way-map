@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-12926",
+ "name": "Gl 112",
+ "aliases": [],
+ "cross_references": [
+  "hip:12926",
+  "hd:17190",
+  "gl:112"
+ ],
+ "position_pc": {
+  "value": [
+   17.478405,
+   15.498079,
+   11.217216
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 84.518,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.89,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.84,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K1IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.4085074676631248,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

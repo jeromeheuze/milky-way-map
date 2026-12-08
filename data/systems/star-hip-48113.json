@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-48113",
+ "name": "Gl 368",
+ "aliases": [],
+ "cross_references": [
+  "hip:48113",
+  "hd:84737",
+  "gl:368"
+ ],
+ "position_pc": {
+  "value": [
+   -10.715267,
+   6.919455,
+   13.218119
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 59.911,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.08,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.619,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.7289777828080406,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

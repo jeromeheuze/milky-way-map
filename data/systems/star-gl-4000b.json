@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-4000b",
+ "name": "GJ 4000B",
+ "aliases": [],
+ "cross_references": [
+  "gl:4000b"
+ ],
+ "position_pc": {
+  "value": [
+   -3.740319,
+   -20.045069,
+   -4.269847
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 67.949,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.91,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.49,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M3",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0025917911346159408,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,40 @@
+{
+ "id": "star:hip-79551",
+ "name": "Gl 615.2C",
+ "aliases": [],
+ "cross_references": [
+  "hip:79551",
+  "gl:615.2c"
+ ],
+ "position_pc": {
+  "value": [
+   -8.174006,
+   -16.383386,
+   12.244697
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 71.841,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.23,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.005420008904016233,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

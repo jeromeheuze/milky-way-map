@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-1720",
+ "name": "GJ 3029",
+ "aliases": [],
+ "cross_references": [
+  "hip:1720",
+  "gl:3029"
+ ],
+ "position_pc": {
+  "value": [
+   13.328384,
+   1.261143,
+   -13.908512
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 62.964,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.21,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.537,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M6",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.004238381057743498,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

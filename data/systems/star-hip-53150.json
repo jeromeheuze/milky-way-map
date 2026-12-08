@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-53150",
+ "name": "HIP 53150",
+ "aliases": [],
+ "cross_references": [
+  "hip:53150"
+ ],
+ "position_pc": {
+  "value": [
+   -25.281292,
+   7.676319,
+   -11.045471
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 93.401,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.97,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.472,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.011641260294104902,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

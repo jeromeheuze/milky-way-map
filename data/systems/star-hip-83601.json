@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-83601",
+ "name": "Gl 654.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:83601",
+  "hd:154417",
+  "gl:654.1"
+ ],
+ "position_pc": {
+  "value": [
+   -4.886918,
+   -20.077518,
+   0.253391
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 67.402,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.578,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F9V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.4804713248976245,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

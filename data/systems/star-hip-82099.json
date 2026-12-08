@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-82099",
+ "name": "GJ 3972",
+ "aliases": [],
+ "cross_references": [
+  "hip:82099",
+  "gl:3972"
+ ],
+ "position_pc": {
+  "value": [
+   -4.878777,
+   -14.629722,
+   4.561703
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 52.453,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.74,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 2.4,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.004537326169379409,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

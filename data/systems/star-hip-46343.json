@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-46343",
+ "name": "Gl 342",
+ "aliases": [],
+ "cross_references": [
+  "hip:46343",
+  "hd:80768",
+  "gl:342"
+ ],
+ "position_pc": {
+  "value": [
+   -3.91994,
+   3.09341,
+   19.930414
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 67.014,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.02,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.203,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.09069847815057916,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

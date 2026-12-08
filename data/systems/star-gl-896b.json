@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-896b",
+ "name": "Gl 896B",
+ "aliases": [],
+ "cross_references": [
+  "gl:896b"
+ ],
+ "position_pc": {
+  "value": [
+   5.829022,
+   -0.718963,
+   2.130394
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 20.377,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.4,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.65,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "dM6  e",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0003729065399622,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

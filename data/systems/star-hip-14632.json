@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-14632",
+ "name": "Iota Persei",
+ "aliases": [],
+ "cross_references": [
+  "hip:14632",
+  "hd:19373",
+  "gl:124"
+ ],
+ "position_pc": {
+  "value": [
+   4.634786,
+   5.016825,
+   8.029067
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 34.379,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.05,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.595,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.320598461598921,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

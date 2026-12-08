@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-17420",
+ "name": "HIP 17420",
+ "aliases": [],
+ "cross_references": [
+  "hip:17420",
+  "hd:23356"
+ ],
+ "position_pc": {
+  "value": [
+   7.373935,
+   10.924326,
+   -4.566838
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 45.495,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.1,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.927,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.24501913368807834,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

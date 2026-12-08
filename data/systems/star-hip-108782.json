@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-108782",
+ "name": "Gl 846",
+ "aliases": [],
+ "cross_references": [
+  "hip:108782",
+  "hd:209290",
+  "gl:846"
+ ],
+ "position_pc": {
+  "value": [
+   8.917954,
+   -5.036744,
+   0.25035
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 33.414,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.17,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.453,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.01964264645879853,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-33373",
+ "name": "GJ 3415A",
+ "aliases": [],
+ "cross_references": [
+  "hip:33373",
+  "gl:3415a"
+ ],
+ "position_pc": {
+  "value": [
+   -4.591439,
+   18.256142,
+   15.837431
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 80.235,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.08,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.117,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.1230268770812381,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

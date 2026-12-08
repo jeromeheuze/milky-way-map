@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-493-1",
+ "name": "Gl 493.1",
+ "aliases": [],
+ "cross_references": [
+  "gl:493.1"
+ ],
+ "position_pc": {
+  "value": [
+   -7.819993,
+   -2.115948,
+   0.806542
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 26.56,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.4,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.75,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "dM5  e",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0002521157630807,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

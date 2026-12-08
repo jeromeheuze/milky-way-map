@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-67164",
+ "name": "GJ 3804",
+ "aliases": [],
+ "cross_references": [
+  "hip:67164",
+  "gl:3804"
+ ],
+ "position_pc": {
+  "value": [
+   -8.723342,
+   -4.341944,
+   -3.160104
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 33.411,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.81,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.542,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0017250432972458441,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

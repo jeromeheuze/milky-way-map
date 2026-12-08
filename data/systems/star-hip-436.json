@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-436",
+ "name": "Gl 3",
+ "aliases": [],
+ "cross_references": [
+  "hip:436",
+  "hd:55",
+  "gl:3"
+ ],
+ "position_pc": {
+  "value": [
+   5.993342,
+   0.138488,
+   -14.714076
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 51.82,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.49,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.076,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.08830799004185622,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

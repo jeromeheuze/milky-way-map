@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-335b",
+ "name": "Gl 335B",
+ "aliases": [],
+ "cross_references": [
+  "gl:335b"
+ ],
+ "position_pc": {
+  "value": [
+   -5.871234,
+   5.360634,
+   18.854869
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 66.74,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.44,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "K2 V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.15346169827992942,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

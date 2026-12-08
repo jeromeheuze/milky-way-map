@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-4325",
+ "name": "GJ 4325",
+ "aliases": [],
+ "cross_references": [
+  "gl:4325"
+ ],
+ "position_pc": {
+  "value": [
+   14.21114,
+   -2.647838,
+   -16.236407
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 70.903,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.7,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.001362699196994869,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

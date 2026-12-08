@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-107427",
+ "name": "HIP 107427",
+ "aliases": [],
+ "cross_references": [
+  "hip:107427"
+ ],
+ "position_pc": {
+  "value": [
+   10.671331,
+   -7.097006,
+   -5.063408
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 44.944,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.95,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.448,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.006892868607318448,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

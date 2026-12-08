@@ -1,0 +1,40 @@
+{
+ "id": "star:hip-3261",
+ "name": "GJ 1016",
+ "aliases": [],
+ "cross_references": [
+  "hip:3261",
+  "gl:1016"
+ ],
+ "position_pc": {
+  "value": [
+   15.994015,
+   2.928807,
+   -10.813553
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 63.69,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.58,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.432,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.01946256159361238,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-12097",
+ "name": "Gl 104",
+ "aliases": [],
+ "cross_references": [
+  "hip:12097",
+  "gl:104"
+ ],
+ "position_pc": {
+  "value": [
+   9.917443,
+   8.022999,
+   4.698446
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 44.339,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.68,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.47,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.008605973411928215,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3891",
+ "name": "GJ 3891",
+ "aliases": [],
+ "cross_references": [
+  "gl:3891"
+ ],
+ "position_pc": {
+  "value": [
+   -7.303279,
+   -7.684329,
+   15.183809
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 60.399,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.35,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0013652116950664441,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

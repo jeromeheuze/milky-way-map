@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3117a",
+ "name": "GJ 3117A",
+ "aliases": [],
+ "cross_references": [
+  "gl:3117a"
+ ],
+ "position_pc": {
+  "value": [
+   5.688831,
+   3.019458,
+   13.46346
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 48.68,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.37,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "dM2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.005495408738576243,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

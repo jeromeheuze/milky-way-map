@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-40015",
+ "name": "Gl 296.2",
+ "aliases": [],
+ "cross_references": [
+  "hip:40015",
+  "hd:66751",
+  "gl:296.2"
+ ],
+ "position_pc": {
+  "value": [
+   -5.289739,
+   8.276016,
+   26.588364
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 92.448,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.54,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.567,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F8",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.6935577086915172,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

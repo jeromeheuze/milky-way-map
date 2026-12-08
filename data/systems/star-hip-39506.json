@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-39506",
+ "name": "HIP 39506",
+ "aliases": [],
+ "cross_references": [
+  "hip:39506",
+  "hd:66573"
+ ],
+ "position_pc": {
+  "value": [
+   -14.999981,
+   24.841875,
+   4.735409
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 95.9,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.26,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.632,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.9392906516183988,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

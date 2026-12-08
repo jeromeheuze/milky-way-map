@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-115680",
+ "name": "GJ 2155",
+ "aliases": [],
+ "cross_references": [
+  "hip:115680",
+  "gl:2155"
+ ],
+ "position_pc": {
+  "value": [
+   22.73741,
+   -3.377226,
+   3.597109
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 75.885,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.56,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.461,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "sdM:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.02815788299710311,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

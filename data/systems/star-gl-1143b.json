@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-1143b",
+ "name": "GJ 1143B",
+ "aliases": [],
+ "cross_references": [
+  "gl:1143b"
+ ],
+ "position_pc": {
+  "value": [
+   -17.685478,
+   3.534037,
+   -7.694174
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 63.952,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.5,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.0013329074642313367,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-1157",
+ "name": "GJ 1157",
+ "aliases": [],
+ "cross_references": [
+  "gl:1157"
+ ],
+ "position_pc": {
+  "value": [
+   -9.904109,
+   -0.999035,
+   -10.536322
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 47.269,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.62,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.61,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "k",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0006522288424656,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

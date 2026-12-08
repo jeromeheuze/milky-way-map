@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-5215",
+ "name": "GJ 1030",
+ "aliases": [],
+ "cross_references": [
+  "hip:5215",
+  "gl:1030"
+ ],
+ "position_pc": {
+  "value": [
+   20.431674,
+   6.119284,
+   5.823896
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 72.111,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.45,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.473,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M3",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.011199535223848872,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

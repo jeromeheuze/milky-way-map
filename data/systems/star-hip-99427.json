@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-99427",
+ "name": "Gl 786",
+ "aliases": [],
+ "cross_references": [
+  "hip:99427",
+  "hd:193202",
+  "gl:786"
+ ],
+ "position_pc": {
+  "value": [
+   2.02083,
+   -3.145545,
+   16.508111
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 55.206,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.88,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.32,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.07001643593729744,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

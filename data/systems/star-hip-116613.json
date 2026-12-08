@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-116613",
+ "name": "GJ 4351",
+ "aliases": [],
+ "cross_references": [
+  "hip:116613",
+  "hd:222143",
+  "gl:4351"
+ ],
+ "position_pc": {
+  "value": [
+   16.07459,
+   -1.54959,
+   16.839803
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 76.098,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.58,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.665,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.1066237839776658,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

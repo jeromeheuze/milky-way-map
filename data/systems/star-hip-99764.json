@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-99764",
+ "name": "GJ 4140",
+ "aliases": [],
+ "cross_references": [
+  "hip:99764",
+  "gl:4140"
+ ],
+ "position_pc": {
+  "value": [
+   11.132754,
+   -16.745069,
+   -2.569477
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 66.117,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.19,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.351,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.030033088786765562,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

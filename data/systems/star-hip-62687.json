@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-62687",
+ "name": "Gl 488",
+ "aliases": [],
+ "cross_references": [
+  "hip:62687",
+  "hd:111631",
+  "gl:488"
+ ],
+ "position_pc": {
+  "value": [
+   -10.312056,
+   -2.32043,
+   -0.141713
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 34.477,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.49,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.409,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0.5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.03912010393873508,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-50075",
+ "name": "Gl 385.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:50075",
+  "hd:88742",
+  "gl:385.1"
+ ],
+ "position_pc": {
+  "value": [
+   -17.119843,
+   8.590536,
+   -12.454016
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 74.516,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.38,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.592,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.2752637064597296,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-36249",
+ "name": "HIP 36249",
+ "aliases": [],
+ "cross_references": [
+  "hip:36249",
+  "hd:58781"
+ ],
+ "position_pc": {
+  "value": [
+   -9.994735,
+   24.785667,
+   9.225522
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 92.213,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.24,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.734,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.8847080928705308,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-22715",
+ "name": "GJ 2035",
+ "aliases": [],
+ "cross_references": [
+  "hip:22715",
+  "hd:30973",
+  "gl:2035"
+ ],
+ "position_pc": {
+  "value": [
+   7.071678,
+   23.525938,
+   10.042711
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 86.56,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.78,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.019,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.18862532453510658,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

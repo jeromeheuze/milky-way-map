@@ -1,0 +1,43 @@
+{
+ "id": "star:hip-86963",
+ "name": "HIP 86963",
+ "aliases": [],
+ "cross_references": [
+  "hip:86963"
+ ],
+ "position_pc": {
+  "value": [
+   -0.667558,
+   -11.105518,
+   -6.979678
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 42.836,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.39,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.439,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2V:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.004176379929509734,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

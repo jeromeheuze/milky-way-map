@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-528b",
+ "name": "Gl 528B",
+ "aliases": [],
+ "cross_references": [
+  "gl:528b"
+ ],
+ "position_pc": {
+  "value": [
+   -10.813751,
+   -5.572951,
+   6.192753
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 44.527,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.03,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "dK6",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.09963226419544172,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

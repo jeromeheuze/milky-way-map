@@ -1,0 +1,36 @@
+{
+ "id": "star:hip-81655",
+ "name": "GJ 3968",
+ "aliases": [],
+ "cross_references": [
+  "hip:81655",
+  "gl:3968"
+ ],
+ "position_pc": {
+  "value": [
+   -5.244878,
+   -14.571181,
+   11.382831
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 62.686,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.45,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.008464474480976992,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

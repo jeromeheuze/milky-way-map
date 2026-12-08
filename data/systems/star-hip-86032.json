@@ -1,0 +1,48 @@
+{
+ "id": "star:hip-86032",
+ "name": "Rasalhague",
+ "aliases": [
+  "Alpha Ophiuchi",
+  "55 Ophiuchi"
+ ],
+ "cross_references": [
+  "hip:86032",
+  "hd:159561",
+  "gl:681"
+ ],
+ "position_pc": {
+  "value": [
+   -1.587067,
+   -14.453242,
+   3.239454
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 48.586,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 2.08,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.155,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "A5III",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 28.444611074479155,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

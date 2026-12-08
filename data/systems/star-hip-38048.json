@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-38048",
+ "name": "5 Puppis",
+ "aliases": [],
+ "cross_references": [
+  "hip:38048",
+  "hd:63336"
+ ],
+ "position_pc": {
+  "value": [
+   -12.683589,
+   24.907633,
+   -6.039515
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 93.267,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.48,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.478,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F5+...",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 4.579309531517439,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

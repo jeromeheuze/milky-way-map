@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-5896",
+ "name": "Kappa Tucanae A",
+ "aliases": [
+  "Kappa Tucanae"
+ ],
+ "cross_references": [
+  "hip:5896",
+  "hd:7788",
+  "gl:55.3a"
+ ],
+ "position_pc": {
+  "value": [
+   7.143194,
+   2.45156,
+   -19.547464
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 68.348,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.25,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.48,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F6IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 7.634841051830966,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

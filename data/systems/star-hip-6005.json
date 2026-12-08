@@ -1,0 +1,40 @@
+{
+ "id": "star:hip-6005",
+ "name": "GJ 1036",
+ "aliases": [],
+ "cross_references": [
+  "hip:6005",
+  "gl:1036"
+ ],
+ "position_pc": {
+  "value": [
+   12.422589,
+   4.353786,
+   -9.464432
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 52.879,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.31,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.51,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.0068485715912585555,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

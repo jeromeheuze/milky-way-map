@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-103682",
+ "name": "11 Aquarii",
+ "aliases": [],
+ "cross_references": [
+  "hip:103682",
+  "hd:199960"
+ ],
+ "position_pc": {
+  "value": [
+   19.232955,
+   -19.138526,
+   -2.245151
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 88.798,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.21,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.635,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G1V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.118361135248501,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

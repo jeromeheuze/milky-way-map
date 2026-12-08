@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-21818",
+ "name": "Gl 174",
+ "aliases": [],
+ "cross_references": [
+  "hip:21818",
+  "hd:29697",
+  "gl:174"
+ ],
+ "position_pc": {
+  "value": [
+   4.147652,
+   11.602164,
+   4.7054
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 43.017,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.09,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.092,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.08798324994418663,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

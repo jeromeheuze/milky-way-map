@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-37766",
+ "name": "Gl 285",
+ "aliases": [],
+ "cross_references": [
+  "hip:37766",
+  "gl:285"
+ ],
+ "position_pc": {
+  "value": [
+   -2.621889,
+   5.336048,
+   0.369099
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 19.428,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.19,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M4.5Ve",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.001032761405761397,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

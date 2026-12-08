@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-70016",
+ "name": "Gl 544A",
+ "aliases": [],
+ "cross_references": [
+  "hip:70016",
+  "hd:125455",
+  "gl:544a"
+ ],
+ "position_pc": {
+  "value": [
+   -17.057505,
+   -11.897385,
+   -1.874795
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 68.105,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.58,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.867,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K1V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.3528580258285268,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

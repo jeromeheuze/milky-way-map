@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-29052",
+ "name": "HIP 29052",
+ "aliases": [],
+ "cross_references": [
+  "hip:29052"
+ ],
+ "position_pc": {
+  "value": [
+   -0.344573,
+   10.213593,
+   -4.928126
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 37.004,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.87,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.0020026266903409007,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

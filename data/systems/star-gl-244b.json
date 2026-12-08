@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-244b",
+ "name": "Gl 244B",
+ "aliases": [],
+ "cross_references": [
+  "gl:244b"
+ ],
+ "position_pc": {
+  "value": [
+   -0.494379,
+   2.476814,
+   -0.75847
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 8.601,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.44,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": -0.03,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "DA2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.002549177050509118,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

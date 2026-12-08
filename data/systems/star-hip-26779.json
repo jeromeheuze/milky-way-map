@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-26779",
+ "name": "Gl 211",
+ "aliases": [],
+ "cross_references": [
+  "hip:26779",
+  "hd:37394",
+  "gl:211"
+ ],
+ "position_pc": {
+  "value": [
+   0.594246,
+   7.282002,
+   9.866951
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 40.044,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.21,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.84,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K1V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.4309233228186262,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-66886",
+ "name": "GJ 1176",
+ "aliases": [],
+ "cross_references": [
+  "hip:66886",
+  "hd:119291",
+  "gl:1176"
+ ],
+ "position_pc": {
+  "value": [
+   -21.751424,
+   -10.425495,
+   -0.710106
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 78.706,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.24,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.186,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.1021409751989849,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

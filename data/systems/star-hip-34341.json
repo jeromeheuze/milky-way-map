@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-34341",
+ "name": "Gl 266",
+ "aliases": [],
+ "cross_references": [
+  "hip:34341",
+  "gl:266"
+ ],
+ "position_pc": {
+  "value": [
+   -7.567492,
+   25.082491,
+   1.578282
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 85.605,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.84,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.27,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.06950243175887966,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

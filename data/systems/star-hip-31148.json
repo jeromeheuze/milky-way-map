@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-31148",
+ "name": "Gl 236",
+ "aliases": [],
+ "cross_references": [
+  "hip:31148",
+  "gl:236"
+ ],
+ "position_pc": {
+  "value": [
+   -3.314828,
+   23.477033,
+   -12.097908
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 86.813,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.42,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.36,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.01668783511365389,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

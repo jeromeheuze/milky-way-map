@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-38784",
+ "name": "Gl 290",
+ "aliases": [],
+ "cross_references": [
+  "hip:38784",
+  "hd:62613",
+  "gl:290"
+ ],
+ "position_pc": {
+  "value": [
+   -1.412371,
+   2.540472,
+   16.94342
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 56.07,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.55,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.719,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G8V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.6177318585915197,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

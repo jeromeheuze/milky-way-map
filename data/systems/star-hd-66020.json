@@ -1,0 +1,44 @@
+{
+ "id": "star:hd-66020",
+ "name": "Gl 296",
+ "aliases": [],
+ "cross_references": [
+  "hd:66020",
+  "gl:296"
+ ],
+ "position_pc": {
+  "value": [
+   -7.224963,
+   12.509189,
+   -12.13789
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 61.539,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.66,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.34,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K7 V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.042422865492294994,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

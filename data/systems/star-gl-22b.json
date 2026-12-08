@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-22b",
+ "name": "Gl 22B",
+ "aliases": [],
+ "cross_references": [
+  "gl:22b"
+ ],
+ "position_pc": {
+  "value": [
+   3.879436,
+   0.553436,
+   9.338735
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 33.032,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.4,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "dM3.5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0009799411610956,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

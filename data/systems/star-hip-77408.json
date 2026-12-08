@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-77408",
+ "name": "GJ 3917",
+ "aliases": [],
+ "cross_references": [
+  "hip:77408",
+  "hd:141272",
+  "gl:3917"
+ ],
+ "position_pc": {
+  "value": [
+   -11.578688,
+   -17.856506,
+   0.583954
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 69.439,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.44,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.801,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G8V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.41725351123179355,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

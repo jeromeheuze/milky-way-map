@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-30314",
+ "name": "HIP 30314",
+ "aliases": [],
+ "cross_references": [
+  "hip:30314",
+  "hd:45270"
+ ],
+ "position_pc": {
+  "value": [
+   -1.158575,
+   11.754962,
+   -20.64035
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 77.564,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.53,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.614,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G1V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.2033722711826842,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

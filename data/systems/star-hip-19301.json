@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-19301",
+ "name": "HIP 19301",
+ "aliases": [],
+ "cross_references": [
+  "hip:19301",
+  "hd:25918"
+ ],
+ "position_pc": {
+  "value": [
+   9.845284,
+   18.562701,
+   20.76613
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 96.353,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.7,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.725,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.6321206820052682,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

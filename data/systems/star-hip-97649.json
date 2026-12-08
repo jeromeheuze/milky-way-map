@@ -1,0 +1,48 @@
+{
+ "id": "star:hip-97649",
+ "name": "Altair",
+ "aliases": [
+  "Alpha Aquilae",
+  "53 Aquilae"
+ ],
+ "cross_references": [
+  "hip:97649",
+  "hd:187642",
+  "gl:768"
+ ],
+ "position_pc": {
+  "value": [
+   2.355468,
+   -4.4873,
+   0.790749
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 16.73,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 0.76,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.221,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "A7IV-V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 11.376272858234303,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

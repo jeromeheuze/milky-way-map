@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-86742",
+ "name": "Cebalrai",
+ "aliases": [
+  "Beta Ophiuchi",
+  "60 Ophiuchi"
+ ],
+ "cross_references": [
+  "hip:86742",
+  "hd:161096"
+ ],
+ "position_pc": {
+  "value": [
+   -1.802333,
+   -24.949291,
+   1.998237
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 81.846,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 2.76,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.168,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2III",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 43.171784447092264,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

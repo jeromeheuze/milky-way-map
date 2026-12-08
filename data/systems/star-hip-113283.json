@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-113283",
+ "name": "Gl 879",
+ "aliases": [],
+ "cross_references": [
+  "hip:113283",
+  "hd:216803",
+  "gl:879"
+ ],
+ "position_pc": {
+  "value": [
+   6.235383,
+   -1.77617,
+   -3.98326
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 24.818,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.48,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.094,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K4Vp",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.12906247820605365,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

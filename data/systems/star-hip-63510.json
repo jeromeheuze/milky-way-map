@@ -1,0 +1,68 @@
+{
+ "id": "star:hip-63510",
+ "name": "Gl 494",
+ "aliases": [],
+ "cross_references": [
+  "hip:63510",
+  "gl:494"
+ ],
+ "position_pc": {
+  "value": [
+   -11.0195,
+   -2.992712,
+   2.505483
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 38.129,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.76,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.448,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.014845676750522722,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": [
+  {
+   "id": "planet:ross-458-c",
+   "name": "Ross 458 c",
+   "discovery_year": {
+    "value": 2010,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "orbital_period_days": null,
+   "semi_major_axis_au": null,
+   "eccentricity": null,
+   "radius_earth": {
+    "value": 14.01125,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "mass_earth": {
+    "value": 1906.98,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "mass_kind": "Mass"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-9716",
+ "name": "GJ 3133",
+ "aliases": [],
+ "cross_references": [
+  "hip:9716",
+  "hd:12786",
+  "gl:3133"
+ ],
+ "position_pc": {
+  "value": [
+   21.07343,
+   12.786259,
+   -6.918385
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 83.501,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.79,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.832,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.436918063385288,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

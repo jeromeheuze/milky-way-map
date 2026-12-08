@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-4029",
+ "name": "GJ 4029",
+ "aliases": [],
+ "cross_references": [
+  "gl:4029"
+ ],
+ "position_pc": {
+  "value": [
+   -0.599918,
+   -13.716844,
+   5.738679
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 48.535,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 20.1,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.7587333541e-06,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

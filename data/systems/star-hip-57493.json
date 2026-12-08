@@ -1,0 +1,43 @@
+{
+ "id": "star:hip-57493",
+ "name": "HIP 57493",
+ "aliases": [],
+ "cross_references": [
+  "hip:57493"
+ ],
+ "position_pc": {
+  "value": [
+   -15.416833,
+   0.871496,
+   19.049421
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 79.979,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.51,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.252,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0V:p",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.08226213938831098,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

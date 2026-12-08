@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3554",
+ "name": "GJ 3554",
+ "aliases": [],
+ "cross_references": [
+  "gl:3554"
+ ],
+ "position_pc": {
+  "value": [
+   -9.643058,
+   7.961236,
+   11.869963
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 56.234,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 14.02,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0006385574850788,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

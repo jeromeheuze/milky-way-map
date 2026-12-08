@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-15312",
+ "name": "HIP 15312",
+ "aliases": [],
+ "cross_references": [
+  "hip:15312"
+ ],
+ "position_pc": {
+  "value": [
+   16.973604,
+   19.800843,
+   -13.690374
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 96.07,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.58,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.463,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.017635996338979942,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

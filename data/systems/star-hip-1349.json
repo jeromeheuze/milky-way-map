@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-1349",
+ "name": "Gl 13",
+ "aliases": [],
+ "cross_references": [
+  "hip:1349",
+  "hd:1273",
+  "gl:13"
+ ],
+ "position_pc": {
+  "value": [
+   13.672666,
+   1.009951,
+   -17.965041
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 73.708,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.84,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.655,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.8165823713585919,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

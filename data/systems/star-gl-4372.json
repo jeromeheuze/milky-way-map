@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-4372",
+ "name": "GJ 4372",
+ "aliases": [],
+ "cross_references": [
+  "gl:4372"
+ ],
+ "position_pc": {
+  "value": [
+   19.183393,
+   -0.493876,
+   -17.006304
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 83.63,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.3,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M4",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.002741574171927878,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

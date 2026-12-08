@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-30104",
+ "name": "HIP 30104",
+ "aliases": [],
+ "cross_references": [
+  "hip:30104",
+  "hd:44594"
+ ],
+ "position_pc": {
+  "value": [
+   -1.451878,
+   16.510189,
+   -18.89299
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 81.969,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.61,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.657,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G4V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.2485329261594944,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

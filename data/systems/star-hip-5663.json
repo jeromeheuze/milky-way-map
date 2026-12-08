@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-5663",
+ "name": "HIP 5663",
+ "aliases": [],
+ "cross_references": [
+  "hip:5663",
+  "hd:7279"
+ ],
+ "position_pc": {
+  "value": [
+   19.468689,
+   6.398048,
+   -9.658842
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 73.891,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.55,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.267,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K4V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.06767059576741907,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

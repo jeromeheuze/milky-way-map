@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-21861",
+ "name": "Beta Caeli",
+ "aliases": [],
+ "cross_references": [
+  "hip:21861",
+  "hd:29992",
+  "gl:176.1"
+ ],
+ "position_pc": {
+  "value": [
+   7.623137,
+   21.544405,
+   -17.311611
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 93.508,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.04,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.391,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 6.899220098440472,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

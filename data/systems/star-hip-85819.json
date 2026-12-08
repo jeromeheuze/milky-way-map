@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-85819",
+ "name": "Nu 1 Draconis",
+ "aliases": [
+  "Nu Draconis",
+  "24 Draconis"
+ ],
+ "cross_references": [
+  "hip:85819",
+  "hd:159541"
+ ],
+ "position_pc": {
+  "value": [
+   -2.091471,
+   -17.142584,
+   24.833263
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 98.656,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.89,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.251,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "Am...",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 8.814547044472212,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

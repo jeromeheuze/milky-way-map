@@ -1,0 +1,35 @@
+{
+ "id": "star:hip-12703",
+ "name": "HIP 12703",
+ "aliases": [],
+ "cross_references": [
+  "hip:12703"
+ ],
+ "position_pc": {
+  "value": [
+   4.421565,
+   3.818177,
+   -8.075542
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 32.508,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.16,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.0011835864919618605,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-36627",
+ "name": "Gl 277B",
+ "aliases": [],
+ "cross_references": [
+  "hip:36627",
+  "gl:277b"
+ ],
+ "position_pc": {
+  "value": [
+   -3.774746,
+   8.897552,
+   7.081553
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 39.079,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.82,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.567,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M4",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.002339914561055098,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

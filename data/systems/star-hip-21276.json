@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-21276",
+ "name": "GJ 3295",
+ "aliases": [],
+ "cross_references": [
+  "hip:21276",
+  "hd:28495",
+  "gl:3295"
+ ],
+ "position_pc": {
+  "value": [
+   3.992371,
+   10.122846,
+   22.951123
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 82.844,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.75,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.759,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.4462723707622522,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

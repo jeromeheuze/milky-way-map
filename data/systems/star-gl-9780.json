@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-9780",
+ "name": "GJ 9780",
+ "aliases": [],
+ "cross_references": [
+  "gl:9780"
+ ],
+ "position_pc": {
+  "value": [
+   7.311156,
+   -3.213265,
+   -8.828715
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 38.828,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.51,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M3.5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0012234888053268141,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

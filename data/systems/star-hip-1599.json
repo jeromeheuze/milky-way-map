@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-1599",
+ "name": "Zeta Tucanae",
+ "aliases": [],
+ "cross_references": [
+  "hip:1599",
+  "hd:1581",
+  "gl:17"
+ ],
+ "position_pc": {
+  "value": [
+   3.631914,
+   0.318885,
+   -7.774227
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 28.006,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.23,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.576,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F9V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.3049684141302225,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

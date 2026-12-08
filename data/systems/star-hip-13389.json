@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-13389",
+ "name": "Gl 118",
+ "aliases": [],
+ "cross_references": [
+  "hip:13389",
+  "gl:118"
+ ],
+ "position_pc": {
+  "value": [
+   3.770908,
+   3.527811,
+   -10.438969
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 37.983,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.36,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.549,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0033759810485542515,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

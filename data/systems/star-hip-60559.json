@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-60559",
+ "name": "Gl 465",
+ "aliases": [],
+ "cross_references": [
+  "hip:60559",
+  "gl:465"
+ ],
+ "position_pc": {
+  "value": [
+   -8.357279,
+   -0.91066,
+   -2.770875
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 28.868,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.28,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.574,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M4",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.002098939883623522,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-1091",
+ "name": "GJ 1091",
+ "aliases": [],
+ "cross_references": [
+  "gl:1091"
+ ],
+ "position_pc": {
+  "value": [
+   -3.804758,
+   17.586639,
+   13.630565
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 73.625,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.34,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.35,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.0020473872763416396,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,48 @@
+{
+ "id": "star:hip-109427",
+ "name": "Biham",
+ "aliases": [
+  "Theta Pegasi",
+  "26 Pegasi"
+ ],
+ "cross_references": [
+  "hip:109427",
+  "hd:210418",
+  "gl:9771"
+ ],
+ "position_pc": {
+  "value": [
+   24.963846,
+   -12.967714,
+   3.054948
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 92.291,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 3.52,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.086,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "A2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 27.264654585290064,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

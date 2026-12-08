@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-17743",
+ "name": "Gl 155.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:17743",
+  "gl:155.1"
+ ],
+ "position_pc": {
+  "value": [
+   9.166296,
+   14.110594,
+   0.819361
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 54.946,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.05,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.495,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0V:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.009401561688035694,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-5286",
+ "name": "Gl 53.1A",
+ "aliases": [],
+ "cross_references": [
+  "hip:5286",
+  "hd:6660",
+  "gl:53.1a"
+ ],
+ "position_pc": {
+  "value": [
+   18.547575,
+   5.637942,
+   8.210699
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 68.664,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.41,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.122,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K4V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.16703212258150413,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

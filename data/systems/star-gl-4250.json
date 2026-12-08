@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-4250",
+ "name": "GJ 4250",
+ "aliases": [],
+ "cross_references": [
+  "gl:4250"
+ ],
+ "position_pc": {
+  "value": [
+   20.215728,
+   -11.257825,
+   0.648253
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 75.499,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.34,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.73,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.03413500729493111,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

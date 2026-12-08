@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-9291",
+ "name": "Gl 82",
+ "aliases": [],
+ "cross_references": [
+  "hip:9291",
+  "gl:82"
+ ],
+ "position_pc": {
+  "value": [
+   5.547005,
+   3.182972,
+   10.444918
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 39.946,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.21,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.54,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M4Ve",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0017060823890031225,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

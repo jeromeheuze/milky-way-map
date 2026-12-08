@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-87938",
+ "name": "GJ 4040",
+ "aliases": [],
+ "cross_references": [
+  "hip:87938",
+  "gl:4040"
+ ],
+ "position_pc": {
+  "value": [
+   -0.09084,
+   -9.680261,
+   10.232975
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 45.944,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.79,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.56,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0033235330357747747,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

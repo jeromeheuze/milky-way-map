@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3713",
+ "name": "GJ 3713",
+ "aliases": [],
+ "cross_references": [
+  "gl:3713"
+ ],
+ "position_pc": {
+  "value": [
+   -14.611612,
+   -0.77801,
+   16.724882
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 72.479,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.91,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0029484923138943663,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

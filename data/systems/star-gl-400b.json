@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-400b",
+ "name": "Gl 400B",
+ "aliases": [],
+ "cross_references": [
+  "gl:400b"
+ ],
+ "position_pc": {
+  "value": [
+   -10.460251,
+   3.532722,
+   8.786221
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 46.022,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.2,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.0022866516029195184,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

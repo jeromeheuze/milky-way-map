@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-93871",
+ "name": "HIP 93871",
+ "aliases": [],
+ "cross_references": [
+  "hip:93871",
+  "hd:178126"
+ ],
+ "position_pc": {
+  "value": [
+   7.081173,
+   -23.515508,
+   3.283736
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 80.812,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.23,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.056,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.10864256236170652,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

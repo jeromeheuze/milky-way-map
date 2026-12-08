@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-41211",
+ "name": "1 Hydrae",
+ "aliases": [],
+ "cross_references": [
+  "hip:41211",
+  "hd:70958",
+  "gl:306"
+ ],
+ "position_pc": {
+  "value": [
+   -15.666609,
+   21.448174,
+   -1.741453
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 86.813,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.61,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.478,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 3.518843888209582,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

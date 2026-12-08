@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-38423",
+ "name": "Gl 292A",
+ "aliases": [],
+ "cross_references": [
+  "hip:38423",
+  "hd:64379",
+  "gl:292a"
+ ],
+ "position_pc": {
+  "value": [
+   -6.940256,
+   13.016933,
+   -10.216518
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 58.525,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.01,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.47,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F3/F5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.7797132677592873,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-113602",
+ "name": "GJ 4308A",
+ "aliases": [],
+ "cross_references": [
+  "hip:113602",
+  "gl:4308a"
+ ],
+ "position_pc": {
+  "value": [
+   18.231383,
+   -4.837652,
+   -8.379448
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 67.318,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.56,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.526,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M1",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.008822669282177155,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

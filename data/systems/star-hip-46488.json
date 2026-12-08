@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-46488",
+ "name": "Gl 347A",
+ "aliases": [],
+ "cross_references": [
+  "hip:46488",
+  "gl:347a"
+ ],
+ "position_pc": {
+  "value": [
+   -12.729171,
+   9.865865,
+   -2.083385
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 52.965,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.1,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.512,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.003320473357975065,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

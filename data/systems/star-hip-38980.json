@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-38980",
+ "name": "GJ 9247",
+ "aliases": [],
+ "cross_references": [
+  "hip:38980",
+  "hd:65721",
+  "gl:9247"
+ ],
+ "position_pc": {
+  "value": [
+   -12.167955,
+   21.372745,
+   -17.18544
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 97.857,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.95,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.739,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G6V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.5180837850719927,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

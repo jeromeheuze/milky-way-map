@@ -1,0 +1,40 @@
+{
+ "id": "star:hip-101317",
+ "name": "HIP 101317",
+ "aliases": [],
+ "cross_references": [
+  "hip:101317",
+  "hd:195266"
+ ],
+ "position_pc": {
+  "value": [
+   12.577328,
+   -16.076919,
+   -22.434099
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 98.925,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.96,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "K5/M0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.08309980410444316,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

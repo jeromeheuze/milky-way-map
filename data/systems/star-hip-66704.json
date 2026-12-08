@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-66704",
+ "name": "Gl 521.2A",
+ "aliases": [],
+ "cross_references": [
+  "hip:66704",
+  "hd:119124",
+  "gl:521.2a"
+ ],
+ "position_pc": {
+  "value": [
+   -14.584318,
+   -6.830801,
+   19.550086
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 82.613,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.31,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.537,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F7.7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.671860357204466,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

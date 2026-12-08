@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-12709",
+ "name": "Gl 106",
+ "aliases": [],
+ "cross_references": [
+  "hip:12709",
+  "hd:16909",
+  "gl:106"
+ ],
+ "position_pc": {
+  "value": [
+   13.472383,
+   11.644308,
+   6.281109
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 61.585,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.23,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.074,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.15848931924611134,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -4,20 +4,27 @@ A map of the stars within 100 light years, their known planets and our solar sys
 
 Every value is tagged `measured` or `estimated` and names its source. (`generated` is reserved for invented content; there is none yet.) Missing values stay `null`.
 
-**Early work.** This repository holds code only. No astronomy data is included: you build it on your own machine from the original sources.
+**Early work.** The built data is in `data/` (sources downloaded 2026-12-06), so you can use it without building anything. See [its license](data/LICENSE.md) and [credits](data/CREDITS.md).
 
 ## Build and view
 
 Python 3.11 or newer, no extra packages.
 
+To view the included data:
+
 ```
-python -m pipeline all
 python -m http.server 8020 --bind 127.0.0.1
 ```
 
 Then open http://127.0.0.1:8020/demo/
 
-The first command downloads about 14 MB. The viewer loads three.js from jsDelivr, so it needs a connection.
+To rebuild it from the original sources (downloads about 14 MB):
+
+```
+python -m pipeline all
+```
+
+The viewer loads three.js from jsDelivr, so it needs a connection.
 
 ## What it does
 
@@ -46,15 +53,16 @@ node --test demo/*.test.mjs
 | `pipeline/` | Fetch and build scripts |
 | `demo/` | Web viewer |
 | `schema/` | JSON Schema for a system file (not yet checked automatically) |
-| `raw/`, `data/` | Created by the pipeline, not in git |
-| `id-registry.json` | Created by the pipeline to keep IDs stable on your machine; not in git yet |
+| `data/` | Built data: `index.json`, one file per star in `systems/`, a build report |
+| `id-registry.json` | Keeps IDs stable across rebuilds |
+| `raw/` | Downloads made by the pipeline, not in git |
 
 ## Data sources and their terms
 
-The MIT license in `LICENSE` covers the code only. The data you build keeps its sources' terms.
+The MIT license in `LICENSE` covers the code only. The data keeps its sources' terms, set out in [data/LICENSE.md](data/LICENSE.md). This includes `id-registry.json`, which is built from the same catalogues.
 
 - **[HYG 4.4](https://codeberg.org/astronexus/hyg)**, David Nash: CC BY-SA 4.0. Credit it, and share adapted data the same way.
-- **[NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/docs/acknowledge.html)**: asks for its acknowledgement and a citation. Permission to redistribute has been asked and not yet answered.
+- **[NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/docs/acknowledge.html)**: its acknowledgement is all it requires to use the data in this dataset. The acknowledgement and citation are in [data/CREDITS.md](data/CREDITS.md).
 - **[JPL Horizons](https://ssd-api.jpl.nasa.gov/doc/horizons.html)**: credit NASA/JPL.
 
 Gaia data is not used. It is licensed for non-commercial use.

@@ -1,0 +1,36 @@
+{
+ "id": "star:hip-97241",
+ "name": "GJ 4122",
+ "aliases": [],
+ "cross_references": [
+  "hip:97241",
+  "gl:4122"
+ ],
+ "position_pc": {
+  "value": [
+   4.324957,
+   -8.69075,
+   6.157469
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 37.494,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.61,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.006564475019516991,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

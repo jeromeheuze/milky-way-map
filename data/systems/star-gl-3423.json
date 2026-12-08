@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3423",
+ "name": "GJ 3423",
+ "aliases": [],
+ "cross_references": [
+  "gl:3423"
+ ],
+ "position_pc": {
+  "value": [
+   -2.993213,
+   10.545314,
+   7.590383
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 43.487,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.17,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0008356030182312,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

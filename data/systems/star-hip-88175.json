@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-88175",
+ "name": "Zeta Serpentis",
+ "aliases": [
+  "57 Serpentis"
+ ],
+ "cross_references": [
+  "hip:88175",
+  "hd:164259",
+  "gl:699.2"
+ ],
+ "position_pc": {
+  "value": [
+   0.049583,
+   -23.502332,
+   -1.515823
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 76.815,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.62,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.39,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 6.854882264526615,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

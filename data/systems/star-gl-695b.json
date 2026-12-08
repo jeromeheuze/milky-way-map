@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-695b",
+ "name": "Gl 695B",
+ "aliases": [],
+ "cross_references": [
+  "gl:695b"
+ ],
+ "position_pc": {
+  "value": [
+   -0.440255,
+   -7.42238,
+   3.906295
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 27.396,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.35,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.49,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M3   J",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.004450409766495373,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

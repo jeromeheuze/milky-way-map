@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-52296",
+ "name": "GJ 1135",
+ "aliases": [],
+ "cross_references": [
+  "hip:52296",
+  "gl:1135"
+ ],
+ "position_pc": {
+  "value": [
+   -12.299822,
+   4.406673,
+   -9.808145
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 53.285,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.97,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.464,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.023900115514847258,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

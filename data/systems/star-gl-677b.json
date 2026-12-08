@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-677b",
+ "name": "Gl 677B",
+ "aliases": [],
+ "cross_references": [
+  "gl:677b"
+ ],
+ "position_pc": {
+  "value": [
+   -2.7421,
+   -20.365742,
+   11.574321
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 76.924,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.93,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.051665424256694965,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

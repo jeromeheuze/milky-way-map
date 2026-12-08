@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-87784",
+ "name": "HIP 87784",
+ "aliases": [],
+ "cross_references": [
+  "hip:87784"
+ ],
+ "position_pc": {
+  "value": [
+   -0.143751,
+   -8.070415,
+   -22.828096
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 78.973,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.97,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.015,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.020892961308540365,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-71904",
+ "name": "GJ 9490A",
+ "aliases": [],
+ "cross_references": [
+  "hip:71904",
+  "gl:9490a"
+ ],
+ "position_pc": {
+  "value": [
+   -18.043278,
+   -15.4701,
+   8.418083
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 82.238,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.08,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.34,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.05142804319487921,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

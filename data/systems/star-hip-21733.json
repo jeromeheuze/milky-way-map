@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-21733",
+ "name": "HIP 21733",
+ "aliases": [],
+ "cross_references": [
+  "hip:21733"
+ ],
+ "position_pc": {
+  "value": [
+   8.752562,
+   24.054493,
+   -15.426306
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 97.476,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.04,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "Kp",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.02984008115930217,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

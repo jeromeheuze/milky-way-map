@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-45383",
+ "name": "Gl 339A",
+ "aliases": [],
+ "cross_references": [
+  "hip:45383",
+  "hd:79555",
+  "gl:339a"
+ ],
+ "position_pc": {
+  "value": [
+   -13.456982,
+   11.812435,
+   1.391277
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 58.577,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.91,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.035,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.192663745952408,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

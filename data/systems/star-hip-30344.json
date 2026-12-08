@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-30344",
+ "name": "HIP 30344",
+ "aliases": [],
+ "cross_references": [
+  "hip:30344",
+  "hd:44821"
+ ],
+ "position_pc": {
+  "value": [
+   -2.667836,
+   26.539408,
+   -12.18718
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 95.647,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.37,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.663,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0/1V (+G)",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.8441118555927685,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

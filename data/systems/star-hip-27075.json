@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-27075",
+ "name": "HIP 27075",
+ "aliases": [],
+ "cross_references": [
+  "hip:27075",
+  "hd:38382"
+ ],
+ "position_pc": {
+  "value": [
+   1.623586,
+   23.928324,
+   -8.789271
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 83.309,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.34,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.58,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F8/G0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.6534840121711512,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

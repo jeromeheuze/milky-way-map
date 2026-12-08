@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-818-1c",
+ "name": "Gl 818.1C",
+ "aliases": [],
+ "cross_references": [
+  "gl:818.1c"
+ ],
+ "position_pc": {
+  "value": [
+   3.988268,
+   -3.673326,
+   -17.931764
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 61.101,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.5,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.0012167462039791297,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

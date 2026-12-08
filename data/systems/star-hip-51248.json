@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-51248",
+ "name": "Gl 392A",
+ "aliases": [],
+ "cross_references": [
+  "hip:51248",
+  "hd:90508",
+  "gl:392a"
+ ],
+ "position_pc": {
+  "value": [
+   -13.896453,
+   5.894065,
+   17.233427
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 74.721,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.42,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.61,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G1V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.23594743344451,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

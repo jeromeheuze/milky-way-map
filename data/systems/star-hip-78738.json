@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-78738",
+ "name": "GJ 9541A",
+ "aliases": [],
+ "cross_references": [
+  "hip:78738",
+  "hd:144087",
+  "gl:9541a"
+ ],
+ "position_pc": {
+  "value": [
+   -11.961101,
+   -21.674656,
+   -5.013889
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 82.384,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.44,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.75,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G8V comp",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.587218865971303,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

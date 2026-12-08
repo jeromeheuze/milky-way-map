@@ -1,0 +1,48 @@
+{
+ "id": "star:hip-99572",
+ "name": "Xi 2 Capricorni",
+ "aliases": [
+  "Xi Capricorni",
+  "2 Capricorni"
+ ],
+ "cross_references": [
+  "hip:99572",
+  "hd:191862",
+  "gl:4139"
+ ],
+ "position_pc": {
+  "value": [
+   14.765323,
+   -22.643225,
+   -6.051042
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 90.348,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.84,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.476,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 3.0817684166115114,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

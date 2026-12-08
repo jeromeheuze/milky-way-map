@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-74555",
+ "name": "GJ 1190",
+ "aliases": [],
+ "cross_references": [
+  "hip:74555",
+  "gl:1190"
+ ],
+ "position_pc": {
+  "value": [
+   -17.849865,
+   -20.174548,
+   -1.788244
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 88.055,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.84,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.117,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K4V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.07358681396510444,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

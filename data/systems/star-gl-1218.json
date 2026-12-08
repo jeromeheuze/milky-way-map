@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-1218",
+ "name": "GJ 1218",
+ "aliases": [],
+ "cross_references": [
+  "gl:1218"
+ ],
+ "position_pc": {
+  "value": [
+   -0.820535,
+   -5.871614,
+   -11.368941
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 41.815,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.68,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.48,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0012133888504649761,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

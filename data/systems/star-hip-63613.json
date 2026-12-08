@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-63613",
+ "name": "Delta Muscae",
+ "aliases": [],
+ "cross_references": [
+  "hip:63613",
+  "hd:112985"
+ ],
+ "position_pc": {
+  "value": [
+   -8.497455,
+   -2.367379,
+   -26.438289
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 90.902,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 3.61,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.19,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2III",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 24.344451836922016,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

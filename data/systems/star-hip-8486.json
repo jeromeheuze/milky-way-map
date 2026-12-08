@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-8486",
+ "name": "GJ 9061B",
+ "aliases": [],
+ "cross_references": [
+  "hip:8486",
+  "hd:11131",
+  "gl:9061b"
+ ],
+ "position_pc": {
+  "value": [
+   19.692779,
+   10.184806,
+   -4.190606
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 73.591,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.72,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.654,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.9094943385552948,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

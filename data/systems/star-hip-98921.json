@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-98921",
+ "name": "GJ 1249",
+ "aliases": [],
+ "cross_references": [
+  "hip:98921",
+  "hd:190771",
+  "gl:1249"
+ ],
+ "position_pc": {
+  "value": [
+   7.639772,
+   -12.569782,
+   11.691332
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 61.284,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.18,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.654,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.0375284158180118,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-108028",
+ "name": "HIP 108028",
+ "aliases": [],
+ "cross_references": [
+  "hip:108028",
+  "hd:208038"
+ ],
+ "position_pc": {
+  "value": [
+   18.304915,
+   -11.317574,
+   8.231242
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 75.151,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.18,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.937,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.247286267818702,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

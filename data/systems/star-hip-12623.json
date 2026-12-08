@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-12623",
+ "name": "12 Persei",
+ "aliases": [],
+ "cross_references": [
+  "hip:12623",
+  "hd:16739",
+  "gl:105.6"
+ ],
+ "position_pc": {
+  "value": [
+   14.037312,
+   12.015355,
+   15.611278
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 78.896,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.91,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.582,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F9V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 5.536049950434,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-23783",
+ "name": "9 Aurigae A",
+ "aliases": [
+  "9 Aurigae"
+ ],
+ "cross_references": [
+  "hip:23783",
+  "hd:32537",
+  "gl:187.2a"
+ ],
+ "position_pc": {
+  "value": [
+   3.765141,
+   15.889624,
+   20.601167
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 85.74,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.98,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.343,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 6.1319696971568245,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,46 @@
+{
+ "id": "star:hip-11783",
+ "name": "Sigma Ceti",
+ "aliases": [
+  "76 Ceti"
+ ],
+ "cross_references": [
+  "hip:11783",
+  "hd:15798"
+ ],
+ "position_pc": {
+  "value": [
+   20.289578,
+   15.864382,
+   -7.019183
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 87.068,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.74,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.454,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 7.884969177453771,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-43852",
+ "name": "HIP 43852",
+ "aliases": [],
+ "cross_references": [
+  "hip:43852",
+  "hd:76218"
+ ],
+ "position_pc": {
+  "value": [
+   -14.582514,
+   15.110122,
+   15.366931
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 84.87,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.69,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.771,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.4952220800885215,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-89449",
+ "name": "Gl 708",
+ "aliases": [],
+ "cross_references": [
+  "hip:89449",
+  "hd:348282",
+  "gl:708"
+ ],
+ "position_pc": {
+  "value": [
+   1.858508,
+   -27.788874,
+   9.318798
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 95.788,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.06,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.323,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M1",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.07105587633694731,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

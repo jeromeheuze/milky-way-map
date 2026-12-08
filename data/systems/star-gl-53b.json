@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-53b",
+ "name": "Gl 53B",
+ "aliases": [],
+ "cross_references": [
+  "gl:53b"
+ ],
+ "position_pc": {
+  "value": [
+   4.149624,
+   1.273905,
+   6.180949
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 24.634,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.0019787913352337363,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

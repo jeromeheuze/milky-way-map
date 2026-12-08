@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-85295",
+ "name": "Gl 673",
+ "aliases": [],
+ "cross_references": [
+  "hip:85295",
+  "hd:157881",
+  "gl:673"
+ ],
+ "position_pc": {
+  "value": [
+   -1.145591,
+   -7.609413,
+   0.283705
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 25.116,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.54,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.359,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.04979663541644856,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

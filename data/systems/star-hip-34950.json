@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-34950",
+ "name": "HIP 34950",
+ "aliases": [],
+ "cross_references": [
+  "hip:34950",
+  "hd:55458"
+ ],
+ "position_pc": {
+  "value": [
+   -7.078709,
+   21.191311,
+   10.423801
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 80.413,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.4,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.827,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K1V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.23120647901755928,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

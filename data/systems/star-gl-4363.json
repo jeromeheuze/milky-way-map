@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-4363",
+ "name": "GJ 4363",
+ "aliases": [],
+ "cross_references": [
+  "gl:4363"
+ ],
+ "position_pc": {
+  "value": [
+   20.924183,
+   -0.981973,
+   3.729342
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 69.395,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.57,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "dM4  :",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0014723125024327178,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

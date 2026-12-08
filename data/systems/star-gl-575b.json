@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-575b",
+ "name": "Gl 575B",
+ "aliases": [],
+ "cross_references": [
+  "gl:575b"
+ ],
+ "position_pc": {
+  "value": [
+   -5.975127,
+   -6.175778,
+   9.428438
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 41.607,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.96,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "dG2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.5855985598492877,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

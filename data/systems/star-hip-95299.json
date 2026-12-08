@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-95299",
+ "name": "HIP 95299",
+ "aliases": [],
+ "cross_references": [
+  "hip:95299",
+  "hd:182085"
+ ],
+ "position_pc": {
+  "value": [
+   10.16892,
+   -26.743716,
+   -3.303092
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 93.939,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.66,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.094,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0988097953941127,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-44955",
+ "name": "Gl 336",
+ "aliases": [],
+ "cross_references": [
+  "hip:44955",
+  "gl:336"
+ ],
+ "position_pc": {
+  "value": [
+   -12.635562,
+   11.628138,
+   11.074668
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 66.644,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.96,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.38,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.03773983525365857,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

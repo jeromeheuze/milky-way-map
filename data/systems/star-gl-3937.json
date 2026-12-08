@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-3937",
+ "name": "GJ 3937",
+ "aliases": [],
+ "cross_references": [
+  "gl:3937"
+ ],
+ "position_pc": {
+  "value": [
+   -7.957852,
+   -14.40496,
+   -1.8113
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 53.999,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 15.51,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.89,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "dM4.5-5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0001492794409579,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

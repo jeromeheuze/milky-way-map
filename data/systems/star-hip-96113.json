@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-96113",
+ "name": "GJ 1239",
+ "aliases": [],
+ "cross_references": [
+  "hip:96113",
+  "hd:183783",
+  "gl:1239"
+ ],
+ "position_pc": {
+  "value": [
+   6.721452,
+   -15.738338,
+   -12.185224
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 68.52,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.69,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.088,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K3/K4V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.1284694899831192,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

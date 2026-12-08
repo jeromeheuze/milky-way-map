@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-473",
+ "name": "Gl 4A",
+ "aliases": [],
+ "cross_references": [
+  "hip:473",
+  "hd:38",
+  "gl:4a"
+ ],
+ "position_pc": {
+  "value": [
+   7.878784,
+   0.195428,
+   8.107843
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 36.879,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.2,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.41,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.05845208403588553,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

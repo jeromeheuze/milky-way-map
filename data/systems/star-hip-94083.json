@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-94083",
+ "name": "59 Draconis",
+ "aliases": [],
+ "cross_references": [
+  "hip:94083",
+  "hd:180777",
+  "gl:748.1"
+ ],
+ "position_pc": {
+  "value": [
+   1.885917,
+   -6.058273,
+   26.552421
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 89.041,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.11,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.308,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "A9V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 5.866782664019767,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

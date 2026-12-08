@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-55119",
+ "name": "GJ 1145",
+ "aliases": [],
+ "cross_references": [
+  "hip:55119",
+  "gl:1145"
+ ],
+ "position_pc": {
+  "value": [
+   -15.375814,
+   2.910494,
+   -8.255428
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 57.707,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.78,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.383,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.03338873767251227,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-118310",
+ "name": "HIP 118310",
+ "aliases": [],
+ "cross_references": [
+  "hip:118310",
+  "hd:224660"
+ ],
+ "position_pc": {
+  "value": [
+   24.918283,
+   -0.022134,
+   2.911423
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 81.825,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.85,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.187,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.1580520015284257,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

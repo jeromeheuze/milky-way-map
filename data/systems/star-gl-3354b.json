@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3354b",
+ "name": "GJ 3354B",
+ "aliases": [],
+ "cross_references": [
+  "gl:3354b"
+ ],
+ "position_pc": {
+  "value": [
+   2.162422,
+   19.169045,
+   3.512477
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 63.952,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.62,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M3.5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0011934383792107956,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

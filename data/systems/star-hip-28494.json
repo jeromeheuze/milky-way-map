@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-28494",
+ "name": "HIP 28494",
+ "aliases": [],
+ "cross_references": [
+  "hip:28494",
+  "hd:250268"
+ ],
+ "position_pc": {
+  "value": [
+   -0.111733,
+   28.467271,
+   10.939614
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 99.468,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.02,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.23,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K8",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.07950601750844191,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

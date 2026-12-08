@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-109857",
+ "name": "Epsilon Cephei",
+ "aliases": [
+  "23 Cephei"
+ ],
+ "cross_references": [
+  "hip:109857",
+  "hd:211336",
+  "gl:4266"
+ ],
+ "position_pc": {
+  "value": [
+   12.783283,
+   -6.301488,
+   21.982833
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 85.448,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.18,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.278,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F0IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 12.717448862880675,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

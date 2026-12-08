@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-17265",
+ "name": "HIP 17265",
+ "aliases": [],
+ "cross_references": [
+  "hip:17265",
+  "hd:23065"
+ ],
+ "position_pc": {
+  "value": [
+   16.941435,
+   24.619143,
+   -5.645674
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 99.196,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.25,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.751,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.4036453929676049,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

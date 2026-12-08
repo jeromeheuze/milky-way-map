@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-60910",
+ "name": "Gl 469",
+ "aliases": [],
+ "cross_references": [
+  "hip:60910",
+  "gl:469"
+ ],
+ "position_pc": {
+  "value": [
+   -12.937629,
+   -1.643566,
+   1.931752
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 43.0,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.99,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.668,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.002421029046736175,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

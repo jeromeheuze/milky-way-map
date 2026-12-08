@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-61379",
+ "name": "HIP 61379",
+ "aliases": [],
+ "cross_references": [
+  "hip:61379",
+  "hd:109409"
+ ],
+ "position_pc": {
+  "value": [
+   -19.909271,
+   -3.038241,
+   -19.911191
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 92.369,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.76,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.683,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G4IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 3.470563540079875,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

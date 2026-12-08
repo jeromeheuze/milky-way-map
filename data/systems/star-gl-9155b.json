@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-9155b",
+ "name": "GJ 9155B",
+ "aliases": [],
+ "cross_references": [
+  "gl:9155b"
+ ],
+ "position_pc": {
+  "value": [
+   5.516438,
+   12.419925,
+   -20.983445
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 81.539,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.3,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "G6 V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.6546361740672749,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

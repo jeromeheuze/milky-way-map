@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-7235",
+ "name": "Gl 59A",
+ "aliases": [],
+ "cross_references": [
+  "hip:7235",
+  "hd:9540",
+  "gl:59a"
+ ],
+ "position_pc": {
+  "value": [
+   15.960311,
+   6.878837,
+   -7.802662
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 62.137,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.97,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.766,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.5152286445817562,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

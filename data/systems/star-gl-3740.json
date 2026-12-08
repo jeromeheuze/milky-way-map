@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3740",
+ "name": "GJ 3740",
+ "aliases": [],
+ "cross_references": [
+  "gl:3740"
+ ],
+ "position_pc": {
+  "value": [
+   -5.434998,
+   -1.013449,
+   -16.64999
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 57.221,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.5,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "k-m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.001067578945099493,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

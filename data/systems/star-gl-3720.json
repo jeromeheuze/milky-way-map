@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-3720",
+ "name": "GJ 3720",
+ "aliases": [],
+ "cross_references": [
+  "gl:3720"
+ ],
+ "position_pc": {
+  "value": [
+   -13.31097,
+   -1.091512,
+   7.636268
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 50.178,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 16.32,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.98,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 6.10942024906e-05,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

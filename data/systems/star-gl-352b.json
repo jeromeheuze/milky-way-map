@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-352b",
+ "name": "Gl 352B",
+ "aliases": [],
+ "cross_references": [
+  "gl:352b"
+ ],
+ "position_pc": {
+  "value": [
+   -8.160985,
+   6.187518,
+   -2.456396
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 34.35,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.8,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.004625940047661603,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

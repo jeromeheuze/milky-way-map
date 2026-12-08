@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-25716",
+ "name": "GJ 2043A",
+ "aliases": [],
+ "cross_references": [
+  "hip:25716",
+  "gl:2043a"
+ ],
+ "position_pc": {
+  "value": [
+   2.209188,
+   16.475002,
+   4.633973
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 56.283,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.55,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.5,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2V:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.01563147642640953,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

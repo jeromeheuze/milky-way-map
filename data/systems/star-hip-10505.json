@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-10505",
+ "name": "HIP 10505",
+ "aliases": [],
+ "cross_references": [
+  "hip:10505",
+  "hd:13825"
+ ],
+ "position_pc": {
+  "value": [
+   20.428374,
+   13.702325,
+   11.091688
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 88.008,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.8,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.69,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G8IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.2078138351067802,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-68337",
+ "name": "Gl 535",
+ "aliases": [],
+ "cross_references": [
+  "hip:68337",
+  "hd:122120",
+  "gl:535"
+ ],
+ "position_pc": {
+  "value": [
+   -19.823617,
+   -11.367268,
+   9.638635
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 80.892,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.05,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.16,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.1284694899831192,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

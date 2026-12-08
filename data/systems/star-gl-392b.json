@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-392b",
+ "name": "Gl 392B",
+ "aliases": [],
+ "cross_references": [
+  "gl:392b"
+ ],
+ "position_pc": {
+  "value": [
+   -14.288972,
+   6.060337,
+   17.721021
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 76.833,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.5,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.004835039205916215,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-22907",
+ "name": "GJ 2037",
+ "aliases": [],
+ "cross_references": [
+  "hip:22907",
+  "hd:31560",
+  "gl:2037"
+ ],
+ "position_pc": {
+  "value": [
+   4.349849,
+   15.09475,
+   -8.551994
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 58.336,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.13,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.072,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K3/K4V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.15602708686930608,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

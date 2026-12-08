@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-822-1c",
+ "name": "Gl 822.1C",
+ "aliases": [],
+ "cross_references": [
+  "gl:822.1c"
+ ],
+ "position_pc": {
+  "value": [
+   12.380631,
+   -10.878635,
+   12.885753
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 68.234,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.53,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M3",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.006042268220498804,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

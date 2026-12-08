@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-60303",
+ "name": "Gl 462",
+ "aliases": [],
+ "cross_references": [
+  "hip:60303",
+  "hd:107596",
+  "gl:462"
+ ],
+ "position_pc": {
+  "value": [
+   -11.702644,
+   -1.121747,
+   10.635254
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 51.705,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.36,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.354,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.03948207780378825,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

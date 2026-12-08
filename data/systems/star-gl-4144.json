@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-4144",
+ "name": "GJ 4144",
+ "aliases": [],
+ "cross_references": [
+  "gl:4144"
+ ],
+ "position_pc": {
+  "value": [
+   12.594825,
+   -18.044957,
+   3.09453
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 72.479,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.92,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0029214603738773317,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

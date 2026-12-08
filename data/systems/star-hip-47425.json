@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-47425",
+ "name": "Gl 358",
+ "aliases": [],
+ "cross_references": [
+  "hip:47425",
+  "gl:358"
+ ],
+ "position_pc": {
+  "value": [
+   -5.843427,
+   4.100249,
+   -6.220166
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 30.877,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.72,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.521,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.00402161044334213,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

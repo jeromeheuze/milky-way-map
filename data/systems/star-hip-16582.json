@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-16582",
+ "name": "HIP 16582",
+ "aliases": [],
+ "cross_references": [
+  "hip:16582",
+  "hd:22094"
+ ],
+ "position_pc": {
+  "value": [
+   12.737715,
+   17.135288,
+   -0.948244
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 69.706,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.7,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.997,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.13170431381998404,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

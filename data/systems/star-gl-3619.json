@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3619",
+ "name": "GJ 3619",
+ "aliases": [],
+ "cross_references": [
+  "gl:3619"
+ ],
+ "position_pc": {
+  "value": [
+   -21.741033,
+   7.267137,
+   3.917707
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 75.85,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.55,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0017914306484060245,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-4189a",
+ "name": "GJ 4189A",
+ "aliases": [],
+ "cross_references": [
+  "gl:4189a"
+ ],
+ "position_pc": {
+  "value": [
+   14.464529,
+   -12.421118,
+   7.279273
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 66.563,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.47,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M3",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.003729065399621527,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

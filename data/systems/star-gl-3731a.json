@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3731a",
+ "name": "GJ 3731A",
+ "aliases": [],
+ "cross_references": [
+  "gl:3731a"
+ ],
+ "position_pc": {
+  "value": [
+   -16.450057,
+   -2.159175,
+   -1.585076
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 54.36,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M3.5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0015261597656254615,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

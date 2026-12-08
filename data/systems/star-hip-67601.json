@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-67601",
+ "name": "HIP 67601",
+ "aliases": [],
+ "cross_references": [
+  "hip:67601",
+  "hd:120491"
+ ],
+ "position_pc": {
+  "value": [
+   -13.783801,
+   -7.259539,
+   -21.234934
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 85.899,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.53,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.112,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.09315367652385743,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

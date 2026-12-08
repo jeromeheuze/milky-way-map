@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-113860",
+ "name": "Pi Piscis Austrini",
+ "aliases": [],
+ "cross_references": [
+  "hip:113860",
+  "hd:217792",
+  "gl:886.2"
+ ],
+ "position_pc": {
+  "value": [
+   23.442366,
+   -5.899524,
+   -16.769254
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 95.957,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.12,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.305,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "A9V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 6.748387308707568,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

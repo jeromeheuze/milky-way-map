@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-22121",
+ "name": "HIP 22121",
+ "aliases": [],
+ "cross_references": [
+  "hip:22121",
+  "hd:30440"
+ ],
+ "position_pc": {
+  "value": [
+   6.727722,
+   20.005899,
+   -20.309508
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 95.535,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.89,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.955,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.20777820975042652,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

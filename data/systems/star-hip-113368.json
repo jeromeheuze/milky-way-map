@@ -1,0 +1,48 @@
+{
+ "id": "star:hip-113368",
+ "name": "Fomalhaut",
+ "aliases": [
+  "Alpha Piscis Austrini",
+  "24 Piscis Austrini"
+ ],
+ "cross_references": [
+  "hip:113368",
+  "hd:216956",
+  "gl:881"
+ ],
+ "position_pc": {
+  "value": [
+   6.450517,
+   -1.799476,
+   -3.807757
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 25.126,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 1.17,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.145,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "A3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 17.587333541355722,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-568b",
+ "name": "Gl 568B",
+ "aliases": [],
+ "cross_references": [
+  "gl:568b"
+ ],
+ "position_pc": {
+  "value": [
+   -6.800458,
+   -6.446013,
+   4.085082
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 33.339,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.7,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.0007571815097147,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

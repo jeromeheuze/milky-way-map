@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-37494",
+ "name": "GJ 3460",
+ "aliases": [],
+ "cross_references": [
+  "hip:37494",
+  "gl:3460"
+ ],
+ "position_pc": {
+  "value": [
+   -7.563796,
+   15.902059,
+   20.416519
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 87.936,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.73,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.19,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K4",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.08120822162499834,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

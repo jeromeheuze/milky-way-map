@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-897",
+ "name": "GJ 3011",
+ "aliases": [],
+ "cross_references": [
+  "hip:897",
+  "gl:3011"
+ ],
+ "position_pc": {
+  "value": [
+   25.383037,
+   1.227767,
+   -2.574146
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 83.309,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.86,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.418,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.025727642953467786,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

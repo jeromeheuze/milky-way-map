@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-67773",
+ "name": "HIP 67773",
+ "aliases": [],
+ "cross_references": [
+  "hip:67773",
+  "hd:121131"
+ ],
+ "position_pc": {
+  "value": [
+   -22.632734,
+   -12.172253,
+   13.553082
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 94.758,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.37,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.815,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K1V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.32991343378886423,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

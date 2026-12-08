@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-111978",
+ "name": "Gl 869",
+ "aliases": [],
+ "cross_references": [
+  "hip:111978",
+  "hd:214759",
+  "gl:869"
+ ],
+ "position_pc": {
+  "value": [
+   21.999532,
+   -7.907363,
+   -14.602221
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 89.9,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.41,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.789,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G8/K0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.719117735782509,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

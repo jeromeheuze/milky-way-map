@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-451b",
+ "name": "Gl 451B",
+ "aliases": [],
+ "cross_references": [
+  "gl:451b"
+ ],
+ "position_pc": {
+  "value": [
+   -7.239693,
+   0.221836,
+   5.602057
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 29.865,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.0011577105741152687,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

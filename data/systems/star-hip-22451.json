@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-22451",
+ "name": "GJ 3317",
+ "aliases": [],
+ "cross_references": [
+  "hip:22451",
+  "hd:30876",
+  "gl:3317"
+ ],
+ "position_pc": {
+  "value": [
+   4.373274,
+   13.84333,
+   -10.206091
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 57.88,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.49,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.901,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.27694912668096816,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-104432",
+ "name": "Gl 821",
+ "aliases": [],
+ "cross_references": [
+  "hip:104432",
+  "gl:821"
+ ],
+ "position_pc": {
+  "value": [
+   8.705568,
+   -8.02691,
+   -2.79973
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 39.688,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.87,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.49,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M3",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.005786287388179515,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

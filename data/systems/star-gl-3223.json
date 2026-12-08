@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-3223",
+ "name": "GJ 3223",
+ "aliases": [],
+ "cross_references": [
+  "gl:3223"
+ ],
+ "position_pc": {
+  "value": [
+   10.08065,
+   12.580265,
+   -0.511931
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 52.606,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 16.12,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.8,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "DZ9",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 8.07606861329e-05,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-29810",
+ "name": "HIP 29810",
+ "aliases": [],
+ "cross_references": [
+  "hip:29810",
+  "hd:254229"
+ ],
+ "position_pc": {
+  "value": [
+   -1.466502,
+   20.138508,
+   9.504164
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 72.786,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.35,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.106,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.07892234847899726,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

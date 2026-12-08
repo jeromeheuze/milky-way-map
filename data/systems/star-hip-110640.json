@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-110640",
+ "name": "Gl 857.1A",
+ "aliases": [],
+ "cross_references": [
+  "hip:110640",
+  "gl:857.1a"
+ ],
+ "position_pc": {
+  "value": [
+   18.237239,
+   -8.047483,
+   8.277724
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 70.399,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.83,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.18,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.11923396878859661,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

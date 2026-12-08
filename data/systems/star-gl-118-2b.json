@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-118-2b",
+ "name": "Gl 118.2B",
+ "aliases": [],
+ "cross_references": [
+  "gl:118.2b"
+ ],
+ "position_pc": {
+  "value": [
+   14.702758,
+   14.154131,
+   10.342151
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 74.618,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.8,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.4,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "dM0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.05480245321768502,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

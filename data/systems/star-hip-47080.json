@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-47080",
+ "name": "11 Leonis Minoris A",
+ "aliases": [
+  "11 Leonis Minoris"
+ ],
+ "cross_references": [
+  "hip:47080",
+  "hd:82885",
+  "gl:356a"
+ ],
+ "position_pc": {
+  "value": [
+   -7.450851,
+   5.430348,
+   6.651975
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 37.08,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.4,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.77,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G8IV-V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.7791121911130922,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

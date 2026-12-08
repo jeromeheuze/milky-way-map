@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-4360",
+ "name": "GJ 4360",
+ "aliases": [],
+ "cross_references": [
+  "gl:4360"
+ ],
+ "position_pc": {
+  "value": [
+   8.635281,
+   -0.545965,
+   -2.509168
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 29.383,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 14.5,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0001119953522385,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

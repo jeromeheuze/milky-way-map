@@ -1,0 +1,48 @@
+{
+ "id": "star:hip-57632",
+ "name": "Denebola",
+ "aliases": [
+  "Beta Leonis",
+  "94 Leonis"
+ ],
+ "cross_references": [
+  "hip:57632",
+  "hd:102647",
+  "gl:448"
+ ],
+ "position_pc": {
+  "value": [
+   -10.633926,
+   0.508011,
+   2.767546
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 35.877,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 2.14,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.09,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "A3Vvar",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 14.682499678319866,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,35 @@
+{
+ "id": "star:hip-82725",
+ "name": "HIP 82725",
+ "aliases": [],
+ "cross_references": [
+  "hip:82725"
+ ],
+ "position_pc": {
+  "value": [
+   -0.541199,
+   -1.843027,
+   -3.674755
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 13.524,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.72,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.000307043565073,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

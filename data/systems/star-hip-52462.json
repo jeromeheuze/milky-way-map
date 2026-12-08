@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-52462",
+ "name": "GJ 3615",
+ "aliases": [],
+ "cross_references": [
+  "hip:52462",
+  "hd:92945",
+  "gl:3615"
+ ],
+ "position_pc": {
+  "value": [
+   -17.671612,
+   6.130469,
+   -10.395677
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 69.796,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.72,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.873,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K1V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.32568668220166985,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

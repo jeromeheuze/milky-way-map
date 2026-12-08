@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-44458",
+ "name": "HIP 44458",
+ "aliases": [],
+ "cross_references": [
+  "hip:44458",
+  "hd:77407"
+ ],
+ "position_pc": {
+  "value": [
+   -17.300337,
+   16.786964,
+   18.726233
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 99.559,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.04,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.609,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.2393672048206805,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

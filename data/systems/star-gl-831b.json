@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-831b",
+ "name": "Gl 831B",
+ "aliases": [],
+ "cross_references": [
+  "gl:831b"
+ ],
+ "position_pc": {
+  "value": [
+   6.290861,
+   -4.770042,
+   -1.362317
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 26.13,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 14.9,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 6.13196969716e-05,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-109176",
+ "name": "Iota Pegasi",
+ "aliases": [
+  "24 Pegasi"
+ ],
+ "cross_references": [
+  "hip:109176",
+  "hd:210027",
+  "gl:848"
+ ],
+ "position_pc": {
+  "value": [
+   9.335368,
+   -5.015491,
+   5.019565
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 38.245,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 3.77,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.435,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 3.7187758332493557,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

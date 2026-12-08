@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-747b",
+ "name": "Gl 747B",
+ "aliases": [],
+ "cross_references": [
+  "gl:747b"
+ ],
+ "position_pc": {
+  "value": [
+   2.002064,
+   -6.577939,
+   4.387778
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 26.603,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.16,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M5   K",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0007928663748785,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

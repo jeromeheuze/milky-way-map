@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-69965",
+ "name": "Gl 542.1A",
+ "aliases": [],
+ "cross_references": [
+  "hip:69965",
+  "hd:125276",
+  "gl:542.1a"
+ ],
+ "position_pc": {
+  "value": [
+   -13.33829,
+   -9.254387,
+   -7.853378
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 58.82,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.87,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.518,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F7Vw",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.2705741052085415,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

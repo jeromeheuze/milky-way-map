@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-60c",
+ "name": "Gl 60C",
+ "aliases": [],
+ "cross_references": [
+  "gl:60c"
+ ],
+ "position_pc": {
+  "value": [
+   18.760586,
+   8.2564,
+   -11.790665
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 77.124,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.4,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M2 V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.03369767985844033,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

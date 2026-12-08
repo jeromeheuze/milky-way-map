@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-50808",
+ "name": "Gl 389A",
+ "aliases": [],
+ "cross_references": [
+  "hip:50808",
+  "gl:389a"
+ ],
+ "position_pc": {
+  "value": [
+   -9.013244,
+   4.088115,
+   -17.265209
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 64.907,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.52,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.44,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.021359938601897947,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

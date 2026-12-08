@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-52341",
+ "name": "GJ 1136A",
+ "aliases": [],
+ "cross_references": [
+  "hip:52341",
+  "gl:1136a"
+ ],
+ "position_pc": {
+  "value": [
+   -12.239524,
+   4.342422,
+   -9.65675
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 52.784,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.19,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.46,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.01914255925021086,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

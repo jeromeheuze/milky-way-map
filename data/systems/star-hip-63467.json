@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-63467",
+ "name": "Gl 493",
+ "aliases": [],
+ "cross_references": [
+  "hip:63467",
+  "hd:112943",
+  "gl:493"
+ ],
+ "position_pc": {
+  "value": [
+   -25.45593,
+   -6.854628,
+   -1.245437
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 86.08,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.78,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.185,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.07426770437146972,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-4967",
+ "name": "HIP 4967",
+ "aliases": [],
+ "cross_references": [
+  "hip:4967"
+ ],
+ "position_pc": {
+  "value": [
+   21.743924,
+   6.200971,
+   19.557216
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 97.506,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.89,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.137,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.03429256732975598,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

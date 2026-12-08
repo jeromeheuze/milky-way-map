@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-27323",
+ "name": "GJ 1084",
+ "aliases": [],
+ "cross_references": [
+  "hip:27323",
+  "gl:1084"
+ ],
+ "position_pc": {
+  "value": [
+   0.761129,
+   13.725101,
+   -15.550982
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 67.695,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.74,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.377,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.04768699981017778,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

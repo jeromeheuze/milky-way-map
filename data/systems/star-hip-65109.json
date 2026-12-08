@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-65109",
+ "name": "Kulou",
+ "aliases": [
+  "Iota Centauri"
+ ],
+ "cross_references": [
+  "hip:65109",
+  "hd:115892",
+  "gl:508.1"
+ ],
+ "position_pc": {
+  "value": [
+   -13.562569,
+   -4.976416,
+   -10.773082
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 58.778,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 2.75,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.068,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "A2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 22.469841036401558,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

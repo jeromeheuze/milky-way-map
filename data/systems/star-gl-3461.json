@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3461",
+ "name": "GJ 3461",
+ "aliases": [],
+ "cross_references": [
+  "gl:3461"
+ ],
+ "position_pc": {
+  "value": [
+   -8.925039,
+   18.735465,
+   1.83097
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 67.949,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.71,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0031160183031054608,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

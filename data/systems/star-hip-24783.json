@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-24783",
+ "name": "Gl 199A",
+ "aliases": [],
+ "cross_references": [
+  "hip:24783",
+  "hd:34751",
+  "gl:199a"
+ ],
+ "position_pc": {
+  "value": [
+   3.312207,
+   18.219798,
+   -7.254962
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 64.868,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.35,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.298,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K4V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.06269024974761647,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

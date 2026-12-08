@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-107143",
+ "name": "Gl 836.3",
+ "aliases": [],
+ "cross_references": [
+  "hip:107143",
+  "hd:206276",
+  "gl:836.3"
+ ],
+ "position_pc": {
+  "value": [
+   16.6387,
+   -11.417357,
+   -17.618957
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 87.371,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.82,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.054,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.1853531623414811,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-855-1b",
+ "name": "Gl 855.1B",
+ "aliases": [],
+ "cross_references": [
+  "gl:855.1b"
+ ],
+ "position_pc": {
+  "value": [
+   8.056444,
+   -3.559517,
+   -27.52693
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 94.265,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.1,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 2.642408757321946,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

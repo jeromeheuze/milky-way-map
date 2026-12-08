@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-62523",
+ "name": "Gl 486.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:62523",
+  "hd:111395",
+  "gl:486.1"
+ ],
+ "position_pc": {
+  "value": [
+   -15.018549,
+   -3.246037,
+   7.112877
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 55.224,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.29,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.703,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.761377432456151,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

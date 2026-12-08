@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-26801",
+ "name": "Gl 212",
+ "aliases": [],
+ "cross_references": [
+  "hip:26801",
+  "hd:233153",
+  "gl:212"
+ ],
+ "position_pc": {
+  "value": [
+   0.596305,
+   7.376012,
+   9.996908
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 40.567,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.78,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.473,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M1",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.016504409856522788,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

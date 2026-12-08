@@ -1,0 +1,40 @@
+{
+ "id": "star:hip-46087",
+ "name": "GJ 3555",
+ "aliases": [],
+ "cross_references": [
+  "hip:46087",
+  "gl:3555"
+ ],
+ "position_pc": {
+  "value": [
+   -21.103045,
+   17.107774,
+   0.065512
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 88.605,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.484,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.014723125024327186,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

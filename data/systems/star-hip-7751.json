@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-7751",
+ "name": "p Eri",
+ "aliases": [],
+ "cross_references": [
+  "hip:7751",
+  "hd:10361",
+  "gl:66a"
+ ],
+ "position_pc": {
+  "value": [
+   4.110128,
+   1.912046,
+   -6.7701
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 26.571,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.8,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.86,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2 V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.27669416454115103,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

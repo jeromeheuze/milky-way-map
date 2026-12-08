@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-108092",
+ "name": "Gl 839",
+ "aliases": [],
+ "cross_references": [
+  "hip:108092",
+  "gl:839"
+ ],
+ "position_pc": {
+  "value": [
+   14.761789,
+   -9.04751,
+   15.468929
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 75.727,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.3,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.333,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.03561229809427618,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

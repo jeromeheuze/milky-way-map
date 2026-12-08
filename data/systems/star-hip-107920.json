@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-107920",
+ "name": "Gl 838.3A",
+ "aliases": [],
+ "cross_references": [
+  "hip:107920",
+  "hd:207966",
+  "gl:838.3a"
+ ],
+ "position_pc": {
+  "value": [
+   18.380722,
+   -11.498693,
+   19.758672
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 95.675,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.85,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.798,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.5430002130657378,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3282a",
+ "name": "GJ 3282A",
+ "aliases": [],
+ "cross_references": [
+  "gl:3282a"
+ ],
+ "position_pc": {
+  "value": [
+   9.471788,
+   21.588435,
+   3.334211
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 77.656,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.63,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0043812698202249254,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

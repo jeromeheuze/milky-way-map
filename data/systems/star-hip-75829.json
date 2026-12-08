@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-75829",
+ "name": "HIP 75829",
+ "aliases": [],
+ "cross_references": [
+  "hip:75829",
+  "hd:139813"
+ ],
+ "position_pc": {
+  "value": [
+   -2.180347,
+   -2.82596,
+   21.216194
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 70.171,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.3,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.803,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.484841738708446,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

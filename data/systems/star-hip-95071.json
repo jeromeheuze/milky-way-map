@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-95071",
+ "name": "Gl 754.1A",
+ "aliases": [],
+ "cross_references": [
+  "hip:95071",
+  "gl:754.1a"
+ ],
+ "position_pc": {
+  "value": [
+   3.738113,
+   -10.189776,
+   -1.461065
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 35.72,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.28,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.07,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "DAw...",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.001278792262935846,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-3894",
+ "name": "GJ 3894",
+ "aliases": [],
+ "cross_references": [
+  "gl:3894"
+ ],
+ "position_pc": {
+  "value": [
+   -9.690432,
+   -10.748226,
+   -2.61432
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 47.964,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 14.26,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.66,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M4",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0003722202530178,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

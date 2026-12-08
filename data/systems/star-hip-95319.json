@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-95319",
+ "name": "Gl 758",
+ "aliases": [],
+ "cross_references": [
+  "hip:95319",
+  "hd:182488",
+  "gl:758"
+ ],
+ "position_pc": {
+  "value": [
+   4.701552,
+   -12.31749,
+   8.63477
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 51.404,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.37,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.804,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G8V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.6126324544438647,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

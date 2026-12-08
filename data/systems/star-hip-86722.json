@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-86722",
+ "name": "Gl 692.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:86722",
+  "hd:161198",
+  "gl:692.1"
+ ],
+ "position_pc": {
+  "value": [
+   -1.536715,
+   -21.002248,
+   8.341523
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 73.875,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.51,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.752,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.4425883723626262,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

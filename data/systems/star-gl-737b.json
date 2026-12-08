@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-737b",
+ "name": "Gl 737B",
+ "aliases": [],
+ "cross_references": [
+  "gl:737b"
+ ],
+ "position_pc": {
+  "value": [
+   1.754893,
+   -6.84529,
+   -10.474033
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 41.212,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "K5 V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.01390592875465443,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

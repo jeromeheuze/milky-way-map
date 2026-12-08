@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-80229",
+ "name": "Gl 618.4",
+ "aliases": [],
+ "cross_references": [
+  "hip:80229",
+  "gl:618.4"
+ ],
+ "position_pc": {
+  "value": [
+   -6.515392,
+   -14.410309,
+   -17.973452
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 78.084,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.82,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.45,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M3",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.009341142557364793,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

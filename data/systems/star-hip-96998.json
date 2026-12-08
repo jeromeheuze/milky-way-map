@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-96998",
+ "name": "GJ 4119",
+ "aliases": [],
+ "cross_references": [
+  "hip:96998",
+  "gl:4119"
+ ],
+ "position_pc": {
+  "value": [
+   8.342665,
+   -17.319517,
+   -19.278822
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 88.798,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.03,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.347,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M1",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.06280583588133173,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-19076",
+ "name": "39 Tauri",
+ "aliases": [],
+ "cross_references": [
+  "hip:19076",
+  "hd:25680",
+  "gl:160"
+ ],
+ "position_pc": {
+  "value": [
+   7.532952,
+   13.778856,
+   6.347496
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 55.243,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.9,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.62,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.0904355455436587,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

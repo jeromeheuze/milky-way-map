@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-44263",
+ "name": "Ross 687",
+ "aliases": [],
+ "cross_references": [
+  "hip:44263",
+  "gl:333.2b"
+ ],
+ "position_pc": {
+  "value": [
+   -14.80023,
+   14.692285,
+   1.913156
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 68.305,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.37,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.455,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M4",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.004305266104917101,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

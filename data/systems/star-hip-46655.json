@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-46655",
+ "name": "GJ 1125",
+ "aliases": [],
+ "cross_references": [
+  "hip:46655",
+  "gl:1125"
+ ],
+ "position_pc": {
+  "value": [
+   -7.686867,
+   5.858842,
+   0.05443
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 31.525,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.71,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.588,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K:...",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0016842245750827022,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-107022",
+ "name": "HIP 107022",
+ "aliases": [],
+ "cross_references": [
+  "hip:107022",
+  "hd:205536"
+ ],
+ "position_pc": {
+  "value": [
+   4.957241,
+   -3.455125,
+   -21.176373
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 71.825,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.07,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.755,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G8V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.6274801619978517,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

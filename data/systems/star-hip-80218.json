@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-80218",
+ "name": "HIP 80218",
+ "aliases": [],
+ "cross_references": [
+  "hip:80218",
+  "hd:147512"
+ ],
+ "position_pc": {
+  "value": [
+   -11.342511,
+   -25.046639,
+   -2.042883
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 89.925,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.34,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.718,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.7670081876935096,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

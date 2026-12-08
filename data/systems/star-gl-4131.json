@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-4131",
+ "name": "GJ 4131",
+ "aliases": [],
+ "cross_references": [
+  "gl:4131"
+ ],
+ "position_pc": {
+  "value": [
+   8.771293,
+   -14.58169,
+   -10.508984
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 65.231,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 14.5,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0005520774392808,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

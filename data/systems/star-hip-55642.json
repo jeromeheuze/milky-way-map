@@ -1,0 +1,46 @@
+{
+ "id": "star:hip-55642",
+ "name": "Iota Leonis",
+ "aliases": [
+  "78 Leonis"
+ ],
+ "cross_references": [
+  "hip:55642",
+  "hd:99028"
+ ],
+ "position_pc": {
+  "value": [
+   -22.987695,
+   3.648687,
+   4.326252
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 77.215,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.423,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F2IV SB",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 12.257446320498055,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-49544",
+ "name": "Gl 378.2",
+ "aliases": [],
+ "cross_references": [
+  "hip:49544",
+  "gl:378.2"
+ ],
+ "position_pc": {
+  "value": [
+   -19.842076,
+   10.667368,
+   1.1666
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 73.575,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.95,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.347,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0464301407281803,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

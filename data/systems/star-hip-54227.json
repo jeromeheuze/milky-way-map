@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-54227",
+ "name": "GJ 3643",
+ "aliases": [],
+ "cross_references": [
+  "hip:54227",
+  "gl:3643"
+ ],
+ "position_pc": {
+  "value": [
+   -18.793974,
+   4.536412,
+   3.491211
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 64.078,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.37,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.572,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.003787913037851565,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-40438",
+ "name": "HIP 40438",
+ "aliases": [],
+ "cross_references": [
+  "hip:40438",
+  "hd:69655"
+ ],
+ "position_pc": {
+  "value": [
+   -9.136284,
+   13.619289,
+   -21.036513
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 86.998,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.63,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.579,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G1V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.3803842646028845,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

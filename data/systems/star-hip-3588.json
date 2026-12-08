@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-3588",
+ "name": "Gl 32A",
+ "aliases": [],
+ "cross_references": [
+  "hip:3588",
+  "hd:4378",
+  "gl:32a"
+ ],
+ "position_pc": {
+  "value": [
+   11.537178,
+   2.33703,
+   -10.565376
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 51.591,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.89,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.251,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5V comp SB",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.15219486509036517,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

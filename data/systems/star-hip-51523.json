@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-51523",
+ "name": "Gl 397.2",
+ "aliases": [],
+ "cross_references": [
+  "hip:51523",
+  "hd:91324",
+  "gl:397.2"
+ ],
+ "position_pc": {
+  "value": [
+   -11.954013,
+   4.868385,
+   -17.581178
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 71.136,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.89,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.5,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F6V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 4.583529174381887,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

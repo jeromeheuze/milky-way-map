@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-103096",
+ "name": "Gl 809",
+ "aliases": [],
+ "cross_references": [
+  "hip:103096",
+  "hd:199305",
+  "gl:809"
+ ],
+ "position_pc": {
+  "value": [
+   2.259284,
+   -2.394775,
+   6.232392
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 22.99,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.55,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.483,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.016458869432193036,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

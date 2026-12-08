@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-60605",
+ "name": "HIP 60605",
+ "aliases": [],
+ "cross_references": [
+  "hip:60605",
+  "hd:108153"
+ ],
+ "position_pc": {
+  "value": [
+   -24.200731,
+   -2.683376,
+   15.134877
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 93.508,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.73,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.897,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.23056851369472864,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

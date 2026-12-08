@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-47981",
+ "name": "Gl 366",
+ "aliases": [],
+ "cross_references": [
+  "hip:47981",
+  "gl:366"
+ ],
+ "position_pc": {
+  "value": [
+   -3.268155,
+   2.146611,
+   15.733874
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 52.879,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.64,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.382,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.012694044019618036,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

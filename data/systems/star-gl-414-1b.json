@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-414-1b",
+ "name": "Gl 414.1B",
+ "aliases": [],
+ "cross_references": [
+  "gl:414.1b"
+ ],
+ "position_pc": {
+  "value": [
+   -12.031945,
+   2.594136,
+   11.646756
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 55.271,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.82,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.54,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M3",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.004677351412871977,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

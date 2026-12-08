@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-99137",
+ "name": "HIP 99137",
+ "aliases": [],
+ "cross_references": [
+  "hip:99137",
+  "hd:190422"
+ ],
+ "position_pc": {
+  "value": [
+   7.098135,
+   -11.405312,
+   -19.196747
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 76.419,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.26,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.53,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F8V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.4983042106226594,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

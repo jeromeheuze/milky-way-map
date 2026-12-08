@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-3757",
+ "name": "HIP 3757",
+ "aliases": [],
+ "cross_references": [
+  "hip:3757"
+ ],
+ "position_pc": {
+  "value": [
+   23.152354,
+   4.944657,
+   -2.127669
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 77.527,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.05,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.506,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.007447319739059889,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

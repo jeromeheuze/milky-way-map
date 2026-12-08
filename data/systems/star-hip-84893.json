@@ -1,0 +1,49 @@
+{
+ "id": "star:hip-84893",
+ "name": "Xi Ophiuchi A",
+ "aliases": [
+  "40 Ophiuchi A",
+  "Xi Ophiuchi",
+  "40 Ophiuchi"
+ ],
+ "cross_references": [
+  "hip:84893",
+  "hd:156897",
+  "gl:670a"
+ ],
+ "position_pc": {
+  "value": [
+   -2.741337,
+   -15.956245,
+   -6.251407
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 56.605,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.39,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.394,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F2/F3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 4.600446663934779,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

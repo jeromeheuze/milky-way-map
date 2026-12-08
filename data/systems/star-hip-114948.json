@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-114948",
+ "name": "GJ 1282",
+ "aliases": [],
+ "cross_references": [
+  "hip:114948",
+  "hd:219482",
+  "gl:1282"
+ ],
+ "position_pc": {
+  "value": [
+   9.472157,
+   -1.799996,
+   -18.134254
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 66.986,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.64,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.521,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.037980386287056,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

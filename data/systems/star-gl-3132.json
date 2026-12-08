@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3132",
+ "name": "GJ 3132",
+ "aliases": [],
+ "cross_references": [
+  "gl:3132"
+ ],
+ "position_pc": {
+  "value": [
+   18.601606,
+   11.227608,
+   -0.713828
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 70.903,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.9,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0011334438229710323,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

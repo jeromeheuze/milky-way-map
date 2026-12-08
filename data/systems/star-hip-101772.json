@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-101772",
+ "name": "Alpha Indi",
+ "aliases": [],
+ "cross_references": [
+  "hip:101772",
+  "hd:196171",
+  "gl:794.1"
+ ],
+ "position_pc": {
+  "value": [
+   12.976855,
+   -15.802893,
+   -22.152943
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 98.329,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 3.11,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.998,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0III",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 45.12321133443373,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

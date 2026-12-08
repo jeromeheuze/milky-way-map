@@ -1,0 +1,50 @@
+{
+ "id": "star:hip-81693",
+ "name": "Tianji",
+ "aliases": [
+  "Zeta Herculis A",
+  "40 Herculis A",
+  "Zeta Herculis",
+  "40 Herculis"
+ ],
+ "cross_references": [
+  "hip:81693",
+  "hd:150680",
+  "gl:635a"
+ ],
+ "position_pc": {
+  "value": [
+   -3.073152,
+   -8.593139,
+   5.615032
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 34.95,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 2.81,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.65,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F9IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 7.516228940182053,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

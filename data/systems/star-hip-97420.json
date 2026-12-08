@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-97420",
+ "name": "HIP 97420",
+ "aliases": [],
+ "cross_references": [
+  "hip:97420",
+  "hd:187237"
+ ],
+ "position_pc": {
+  "value": [
+   10.532129,
+   -20.66719,
+   12.265907
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 85.583,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.87,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.66,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G2III",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.0715193052376057,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

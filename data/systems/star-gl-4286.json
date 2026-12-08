@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-4286",
+ "name": "GJ 4286",
+ "aliases": [],
+ "cross_references": [
+  "gl:4286"
+ ],
+ "position_pc": {
+  "value": [
+   19.773689,
+   -7.477623,
+   -0.231579
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 68.955,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.5,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.02456970827636836,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

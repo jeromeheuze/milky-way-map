@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-47839",
+ "name": "HIP 47839",
+ "aliases": [],
+ "cross_references": [
+  "hip:47839",
+  "hd:84627"
+ ],
+ "position_pc": {
+  "value": [
+   -13.45254,
+   8.983521,
+   -18.930278
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 81.214,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.92,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.53,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F8/G0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.36677523159949493,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

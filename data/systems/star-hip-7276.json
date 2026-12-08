@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-7276",
+ "name": "HIP 7276",
+ "aliases": [],
+ "cross_references": [
+  "hip:7276",
+  "hd:9562"
+ ],
+ "position_pc": {
+  "value": [
+   26.879068,
+   11.647482,
+   -3.610024
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 96.268,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.75,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.639,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G2IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 3.8018939632056115,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

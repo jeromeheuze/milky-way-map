@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-40375",
+ "name": "GJ 3488",
+ "aliases": [],
+ "cross_references": [
+  "hip:40375",
+  "hd:68834",
+  "gl:3488"
+ ],
+ "position_pc": {
+  "value": [
+   -10.168774,
+   15.276507,
+   4.244467
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 61.434,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.79,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.186,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.09418895965228409,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

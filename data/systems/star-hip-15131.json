@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-15131",
+ "name": "Gl 132",
+ "aliases": [],
+ "cross_references": [
+  "hip:15131",
+  "hd:20407",
+  "gl:132"
+ ],
+ "position_pc": {
+  "value": [
+   11.140358,
+   12.715058,
+   -17.301971
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 78.896,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.75,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.586,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.0167168004663756,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

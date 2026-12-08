@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-11000",
+ "name": "GJ 3155",
+ "aliases": [],
+ "cross_references": [
+  "hip:11000",
+  "hd:14635",
+  "gl:3155"
+ ],
+ "position_pc": {
+  "value": [
+   21.292612,
+   15.151497,
+   -3.15299
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 85.853,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.07,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.079,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.14216739313080032,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

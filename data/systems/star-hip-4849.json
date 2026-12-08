@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-4849",
+ "name": "GJ 3071",
+ "aliases": [],
+ "cross_references": [
+  "hip:4849",
+  "hd:6101",
+  "gl:3071"
+ ],
+ "position_pc": {
+  "value": [
+   20.283329,
+   5.664117,
+   1.865213
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 68.955,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.16,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.008,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.21203131167398492,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

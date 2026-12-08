@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-51928",
+ "name": "HIP 51928",
+ "aliases": [],
+ "cross_references": [
+  "hip:51928"
+ ],
+ "position_pc": {
+  "value": [
+   -20.733267,
+   7.909624,
+   -12.02568
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 82.321,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.98,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.464,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.008953647655495929,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

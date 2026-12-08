@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-108156",
+ "name": "Gl 840",
+ "aliases": [],
+ "cross_references": [
+  "hip:108156",
+  "hd:208313",
+  "gl:840"
+ ],
+ "position_pc": {
+  "value": [
+   14.406602,
+   -8.763599,
+   10.671933
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 65.088,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.73,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.911,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.2805433637951711,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

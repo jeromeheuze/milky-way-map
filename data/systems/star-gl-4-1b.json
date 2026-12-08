@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-4-1b",
+ "name": "Gl 4.1B",
+ "aliases": [],
+ "cross_references": [
+  "gl:4.1b"
+ ],
+ "position_pc": {
+  "value": [
+   10.612845,
+   0.289466,
+   17.282686
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 66.158,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.2,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.78,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "dG8",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.4724980276801949,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

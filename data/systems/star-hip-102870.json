@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-102870",
+ "name": "GJ 4167",
+ "aliases": [],
+ "cross_references": [
+  "hip:102870",
+  "gl:4167"
+ ],
+ "position_pc": {
+  "value": [
+   9.159242,
+   -9.947414,
+   17.878946
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 73.113,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.69,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.16,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.05823713479437508,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

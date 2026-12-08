@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3778",
+ "name": "GJ 3778",
+ "aliases": [],
+ "cross_references": [
+  "gl:3778"
+ ],
+ "position_pc": {
+  "value": [
+   -21.256243,
+   -7.904057,
+   1.492719
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 74.127,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.9,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.007819878403894953,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

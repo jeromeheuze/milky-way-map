@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-42940",
+ "name": "Gl 321",
+ "aliases": [],
+ "cross_references": [
+  "hip:42940",
+  "hd:74377",
+  "gl:321"
+ ],
+ "position_pc": {
+  "value": [
+   -13.113285,
+   14.930048,
+   17.687078
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 86.767,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.52,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.94,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.24099054286865948,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

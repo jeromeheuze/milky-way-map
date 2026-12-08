@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-2005",
+ "name": "GJ 2005",
+ "aliases": [],
+ "cross_references": [
+  "gl:2005"
+ ],
+ "position_pc": {
+  "value": [
+   6.651693,
+   0.719714,
+   -3.430758
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 24.56,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 15.42,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M5.5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 3.35428530833e-05,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

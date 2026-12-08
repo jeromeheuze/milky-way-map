@@ -1,0 +1,40 @@
+{
+ "id": "star:hip-99438",
+ "name": "GJ 2147",
+ "aliases": [],
+ "cross_references": [
+  "hip:99438",
+  "gl:2147"
+ ],
+ "position_pc": {
+  "value": [
+   7.649307,
+   -11.898178,
+   -8.238654
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 53.39,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.18,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.07,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.003133285724315586,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

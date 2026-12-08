@@ -1,0 +1,48 @@
+{
+ "id": "star:hip-15457",
+ "name": "Kappa 1 Ceti",
+ "aliases": [
+  "Kappa Ceti",
+  "96 Ceti"
+ ],
+ "cross_references": [
+  "hip:15457",
+  "hd:20630",
+  "gl:137"
+ ],
+ "position_pc": {
+  "value": [
+   5.88441,
+   6.973226,
+   0.537318
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 29.81,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.84,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.681,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5Vvar",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.843334757764275,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

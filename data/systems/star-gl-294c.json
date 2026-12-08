@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-294c",
+ "name": "Gl 294C",
+ "aliases": [],
+ "cross_references": [
+  "gl:294c"
+ ],
+ "position_pc": {
+  "value": [
+   -3.948324,
+   6.984045,
+   -14.064317
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 52.81,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.5,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.0009086570489581,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

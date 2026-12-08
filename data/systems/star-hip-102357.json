@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-102357",
+ "name": "Gl 804",
+ "aliases": [],
+ "cross_references": [
+  "hip:102357",
+  "hd:352860",
+  "gl:804"
+ ],
+ "position_pc": {
+  "value": [
+   13.042414,
+   -14.955314,
+   7.124435
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 68.766,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.29,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.457,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.029648313895243406,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

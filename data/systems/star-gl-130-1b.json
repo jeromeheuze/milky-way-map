@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-130-1b",
+ "name": "Gl 130.1B",
+ "aliases": [],
+ "cross_references": [
+  "gl:130.1b"
+ ],
+ "position_pc": {
+  "value": [
+   4.652856,
+   5.362845,
+   11.437412
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 43.903,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.2,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.005223961889991197,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

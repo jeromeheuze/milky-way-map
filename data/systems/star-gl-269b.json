@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-269b",
+ "name": "Gl 269B",
+ "aliases": [],
+ "cross_references": [
+  "gl:269b"
+ ],
+ "position_pc": {
+  "value": [
+   -3.343222,
+   9.508888,
+   -10.800525
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 48.184,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.9,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "K4 V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.13146192882160845,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

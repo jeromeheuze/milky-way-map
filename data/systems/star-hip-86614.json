@@ -1,0 +1,52 @@
+{
+ "id": "star:hip-86614",
+ "name": "Dziban",
+ "aliases": [
+  "Psi 1 Draconis A",
+  "Psi Draconis A",
+  "31 Draconis A",
+  "Psi 1 Draconis",
+  "Psi Draconis",
+  "31 Draconis"
+ ],
+ "cross_references": [
+  "hip:86614",
+  "hd:162003",
+  "gl:694.1a"
+ ],
+ "position_pc": {
+  "value": [
+   -0.551088,
+   -6.978598,
+   21.736754
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 74.482,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.57,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.434,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F5IV-V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 6.748387308707568,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

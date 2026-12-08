@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-105766",
+ "name": "GJ 4194",
+ "aliases": [],
+ "cross_references": [
+  "hip:105766",
+  "hd:204521",
+  "gl:4194"
+ ],
+ "position_pc": {
+  "value": [
+   6.888672,
+   -5.514922,
+   24.888028
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 86.125,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.26,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.619,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.7578792209160491,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

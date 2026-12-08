@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-8543",
+ "name": "HIP 8543",
+ "aliases": [],
+ "cross_references": [
+  "hip:8543",
+  "hd:11130"
+ ],
+ "position_pc": {
+  "value": [
+   19.775766,
+   10.30902,
+   12.599384
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 83.544,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.06,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.758,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K1V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.34103582265334925,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

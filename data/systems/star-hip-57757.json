@@ -1,0 +1,48 @@
+{
+ "id": "star:hip-57757",
+ "name": "Zavijava",
+ "aliases": [
+  "Beta Virginis",
+  "5 Virginis"
+ ],
+ "cross_references": [
+  "hip:57757",
+  "hd:102870",
+  "gl:449"
+ ],
+ "position_pc": {
+  "value": [
+   -10.914853,
+   0.443379,
+   0.336562
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 35.646,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 3.59,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.518,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F8V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 3.8124135110429895,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

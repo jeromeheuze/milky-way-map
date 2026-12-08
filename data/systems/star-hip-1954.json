@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-1954",
+ "name": "HIP 1954",
+ "aliases": [],
+ "cross_references": [
+  "hip:1954",
+  "hd:2071"
+ ],
+ "position_pc": {
+  "value": [
+   15.920389,
+   1.723121,
+   -22.027569
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 88.822,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.27,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.681,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G8IV+...",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.7979946872679765,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

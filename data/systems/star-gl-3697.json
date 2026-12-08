@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3697",
+ "name": "GJ 3697",
+ "aliases": [],
+ "cross_references": [
+  "gl:3697"
+ ],
+ "position_pc": {
+  "value": [
+   -17.50873,
+   0.076128,
+   16.134771
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 77.656,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.07,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0073383766733353725,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

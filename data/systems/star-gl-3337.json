@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3337",
+ "name": "GJ 3337",
+ "aliases": [],
+ "cross_references": [
+  "gl:3337"
+ ],
+ "position_pc": {
+  "value": [
+   4.679396,
+   21.534862,
+   7.428676
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 75.85,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 14.2,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0009844643639804,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,49 @@
+{
+ "id": "star:hip-79822",
+ "name": "Eta Ursae Minoris A",
+ "aliases": [
+  "21 Ursae Minoris A",
+  "Eta Ursae Minoris",
+  "21 Ursae Minoris"
+ ],
+ "cross_references": [
+  "hip:79822",
+  "hd:148048",
+  "gl:3950a"
+ ],
+ "position_pc": {
+  "value": [
+   -3.16421,
+   -6.597182,
+   28.821068
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 96.984,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.95,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.393,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 8.061205638638908,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

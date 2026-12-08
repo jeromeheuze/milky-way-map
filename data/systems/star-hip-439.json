@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-439",
+ "name": "Gl 1",
+ "aliases": [],
+ "cross_references": [
+  "hip:439",
+  "hd:225213",
+  "gl:1"
+ ],
+ "position_pc": {
+  "value": [
+   3.448844,
+   0.081384,
+   -2.633508
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 14.155,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.56,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.462,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0061773185859152,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

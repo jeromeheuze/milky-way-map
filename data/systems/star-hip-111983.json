@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-111983",
+ "name": "HIP 111983",
+ "aliases": [],
+ "cross_references": [
+  "hip:111983",
+  "hd:214731"
+ ],
+ "position_pc": {
+  "value": [
+   14.650966,
+   -5.261799,
+   -16.234445
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 73.359,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.14,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.044,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.09727472237769645,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-104059",
+ "name": "Gl 817",
+ "aliases": [],
+ "cross_references": [
+  "hip:104059",
+  "gl:817"
+ ],
+ "position_pc": {
+  "value": [
+   13.240389,
+   -12.687134,
+   -5.592005
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 62.53,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.45,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.443,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M3",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.008417827076608113,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

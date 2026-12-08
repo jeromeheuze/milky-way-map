@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-102186",
+ "name": "Gl 798",
+ "aliases": [],
+ "cross_references": [
+  "hip:102186",
+  "hd:196877",
+  "gl:798"
+ ],
+ "position_pc": {
+  "value": [
+   4.788986,
+   -5.591699,
+   -9.663966
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 39.625,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.83,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.324,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.03777461093882189,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

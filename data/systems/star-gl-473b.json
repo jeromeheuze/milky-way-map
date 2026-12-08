@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-473b",
+ "name": "Gl 473B",
+ "aliases": [],
+ "cross_references": [
+  "gl:473b"
+ ],
+ "position_pc": {
+  "value": [
+   -4.208555,
+   -0.615564,
+   0.675238
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 14.046,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.3,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M7",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 7.73392578049e-05,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

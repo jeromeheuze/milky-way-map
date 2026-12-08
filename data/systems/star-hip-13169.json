@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-13169",
+ "name": "HIP 13169",
+ "aliases": [],
+ "cross_references": [
+  "hip:13169",
+  "hd:17379"
+ ],
+ "position_pc": {
+  "value": [
+   13.066196,
+   11.9035,
+   23.475657
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 95.844,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.29,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.845,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.3634126160642229,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

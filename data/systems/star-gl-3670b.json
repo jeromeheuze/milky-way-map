@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-3670b",
+ "name": "GJ 3670B",
+ "aliases": [],
+ "cross_references": [
+  "gl:3670b"
+ ],
+ "position_pc": {
+  "value": [
+   -23.447846,
+   2.905246,
+   6.050968
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 79.55,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.22,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.14,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K6 IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.10626738654024645,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

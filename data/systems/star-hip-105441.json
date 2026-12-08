@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-105441",
+ "name": "HIP 105441",
+ "aliases": [],
+ "cross_references": [
+  "hip:105441",
+  "hd:202746"
+ ],
+ "position_pc": {
+  "value": [
+   9.109668,
+   -7.549021,
+   -27.758905
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 98.418,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.97,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.01,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2V(p)",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.2047387276341639,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

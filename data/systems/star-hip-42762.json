@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-42762",
+ "name": "Gl 319B",
+ "aliases": [],
+ "cross_references": [
+  "hip:42762",
+  "gl:319b"
+ ],
+ "position_pc": {
+  "value": [
+   -9.607013,
+   11.162238,
+   2.47852
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 48.709,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.83,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.55,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0036008082917348273,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-82396",
+ "name": "Larawag",
+ "aliases": [
+  "Epsilon Scorpii",
+  "26 Scorpii"
+ ],
+ "cross_references": [
+  "hip:82396",
+  "hd:151680"
+ ],
+ "position_pc": {
+  "value": [
+   -4.842163,
+   -15.39568,
+   -11.006616
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 63.715,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 2.29,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.144,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2IIIb",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 40.3273792976113,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

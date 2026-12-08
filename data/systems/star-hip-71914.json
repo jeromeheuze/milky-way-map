@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-71914",
+ "name": "GJ 9490B",
+ "aliases": [],
+ "cross_references": [
+  "hip:71914",
+  "gl:9490b"
+ ],
+ "position_pc": {
+  "value": [
+   -15.437601,
+   -13.250424,
+   7.196241
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 70.383,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.1,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.29,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.09289663867799362,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-39896",
+ "name": "GJ 1108A",
+ "aliases": [],
+ "cross_references": [
+  "hip:39896",
+  "gl:1108a"
+ ],
+ "position_pc": {
+  "value": [
+   -9.535293,
+   15.121293,
+   11.52946
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 69.38,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.9,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.4,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0.5V:e",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.04321156544702992,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

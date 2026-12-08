@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-505b",
+ "name": "Gl 505B",
+ "aliases": [],
+ "cross_references": [
+  "gl:505b"
+ ],
+ "position_pc": {
+  "value": [
+   -10.138082,
+   -3.533019,
+   3.285603
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 36.618,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M1 V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.01586353605478501,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

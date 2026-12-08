@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-117410",
+ "name": "Gl 907.1A",
+ "aliases": [],
+ "cross_references": [
+  "hip:117410",
+  "gl:907.1a"
+ ],
+ "position_pc": {
+  "value": [
+   27.444353,
+   -1.386884,
+   -6.337777
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 91.979,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.59,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.244,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K8",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.10101828705448322,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-82389",
+ "name": "Gl 640",
+ "aliases": [],
+ "cross_references": [
+  "hip:82389",
+  "hd:151995",
+  "gl:640"
+ ],
+ "position_pc": {
+  "value": [
+   -7.746599,
+   -24.602039,
+   8.831071
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 88.919,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.85,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.02,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.18672393883829483,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

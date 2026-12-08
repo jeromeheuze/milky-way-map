@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-91489",
+ "name": "HIP 91489",
+ "aliases": [],
+ "cross_references": [
+  "hip:91489"
+ ],
+ "position_pc": {
+  "value": [
+   3.910556,
+   -22.443983,
+   13.240997
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 85.944,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.85,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.678,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.02764394371220333,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

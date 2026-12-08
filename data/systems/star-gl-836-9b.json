@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-836-9b",
+ "name": "Gl 836.9B",
+ "aliases": [],
+ "cross_references": [
+  "gl:836.9b"
+ ],
+ "position_pc": {
+  "value": [
+   8.491519,
+   -5.588361,
+   -16.082575
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 62.054,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "K7 V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.045582695154019436,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

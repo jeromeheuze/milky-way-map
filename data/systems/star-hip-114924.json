@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-114924",
+ "name": "GJ 4324",
+ "aliases": [],
+ "cross_references": [
+  "hip:114924",
+  "hd:219623",
+  "gl:4324"
+ ],
+ "position_pc": {
+  "value": [
+   12.06018,
+   -2.305781,
+   16.421224
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 66.876,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.58,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.556,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.1458531598843704,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-42173",
+ "name": "Gl 310.1B",
+ "aliases": [],
+ "cross_references": [
+  "hip:42173",
+  "hd:72946",
+  "gl:310.1b"
+ ],
+ "position_pc": {
+  "value": [
+   -16.390351,
+   20.266688,
+   3.02632
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 85.583,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.25,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.71,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.7550922276654335,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

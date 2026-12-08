@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-65877",
+ "name": "Gl 515",
+ "aliases": [],
+ "cross_references": [
+  "hip:65877",
+  "gl:515"
+ ],
+ "position_pc": {
+  "value": [
+   -15.86784,
+   -6.591122,
+   -2.590866
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 56.674,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.31,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.026,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "DA",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.003133285724315586,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

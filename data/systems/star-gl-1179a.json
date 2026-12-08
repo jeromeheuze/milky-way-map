@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-1179a",
+ "name": "GJ 1179A",
+ "aliases": [],
+ "cross_references": [
+  "gl:1179a"
+ ],
+ "position_pc": {
+  "value": [
+   -9.784265,
+   -4.997088,
+   4.802811
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 39.107,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 15.32,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.96,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "dM4  :",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 9.32395137541e-05,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

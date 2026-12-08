@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-2021",
+ "name": "Beta Hydri",
+ "aliases": [],
+ "cross_references": [
+  "hip:2021",
+  "hd:2151",
+  "gl:19"
+ ],
+ "position_pc": {
+  "value": [
+   1.635267,
+   0.184517,
+   -7.275205
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 24.327,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 2.82,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.618,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G2IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 3.6074473386419155,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

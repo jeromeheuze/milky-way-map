@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-3969",
+ "name": "GJ 3969",
+ "aliases": [],
+ "cross_references": [
+  "gl:3969"
+ ],
+ "position_pc": {
+  "value": [
+   -7.745072,
+   -21.800842,
+   -2.359949
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 75.85,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.06,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.5,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "g-k",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.007066429004252072,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

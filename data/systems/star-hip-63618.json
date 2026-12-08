@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-63618",
+ "name": "HIP 63618",
+ "aliases": [],
+ "cross_references": [
+  "hip:63618",
+  "hd:113194"
+ ],
+ "position_pc": {
+  "value": [
+   -15.310937,
+   -4.270922,
+   -8.024884
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 58.076,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.35,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.216,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K4V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.12624087614670473,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

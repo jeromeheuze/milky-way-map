@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-116819",
+ "name": "HIP 116819",
+ "aliases": [],
+ "cross_references": [
+  "hip:116819",
+  "hd:222422"
+ ],
+ "position_pc": {
+  "value": [
+   25.534085,
+   -2.163133,
+   -8.818028
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 88.389,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.59,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.731,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.5888436553555888,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

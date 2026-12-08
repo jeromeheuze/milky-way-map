@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-32322",
+ "name": "Gl 243",
+ "aliases": [],
+ "cross_references": [
+  "hip:32322",
+  "hd:48938",
+  "gl:243"
+ ],
+ "position_pc": {
+  "value": [
+   -4.688864,
+   23.644824,
+   -12.463857
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 88.509,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.43,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.55,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.7186996953977376,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

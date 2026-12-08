@@ -1,0 +1,40 @@
+{
+ "id": "star:hip-14165",
+ "name": "Gl 121.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:14165",
+  "gl:121.1"
+ ],
+ "position_pc": {
+  "value": [
+   13.001051,
+   13.303406,
+   -6.10368
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 63.852,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.77,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.501,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.006540335094488948,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

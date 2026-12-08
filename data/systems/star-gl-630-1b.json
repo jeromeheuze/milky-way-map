@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-630-1b",
+ "name": "Gl 630.1B",
+ "aliases": [],
+ "cross_references": [
+  "gl:630.1b"
+ ],
+ "position_pc": {
+  "value": [
+   -2.868675,
+   -7.315549,
+   12.177632
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 47.269,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 15.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.49,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "DQ8",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0001829784734295,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

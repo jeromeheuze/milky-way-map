@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-28796",
+ "name": "HIP 28796",
+ "aliases": [],
+ "cross_references": [
+  "hip:28796",
+  "hd:41824"
+ ],
+ "position_pc": {
+  "value": [
+   -0.414784,
+   19.892749,
+   -22.456599
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 97.857,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.712,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G6V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.7963873990638901,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

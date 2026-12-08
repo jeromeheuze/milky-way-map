@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-98130",
+ "name": "GJ 1246",
+ "aliases": [],
+ "cross_references": [
+  "hip:98130",
+  "hd:188474",
+  "gl:1246"
+ ],
+ "position_pc": {
+  "value": [
+   7.924295,
+   -14.205466,
+   -9.903749
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 62.113,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.42,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.025,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K3/K4V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.13539418114050739,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

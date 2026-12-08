@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-38931",
+ "name": "Gl 293.1A",
+ "aliases": [],
+ "cross_references": [
+  "hip:38931",
+  "hd:65277",
+  "gl:293.1a"
+ ],
+ "position_pc": {
+  "value": [
+   -8.767945,
+   15.503112,
+   -0.253184
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 58.097,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.05,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.065,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.16657123280688088,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

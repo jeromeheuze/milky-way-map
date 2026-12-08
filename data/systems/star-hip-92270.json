@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-92270",
+ "name": "HIP 92270",
+ "aliases": [],
+ "cross_references": [
+  "hip:92270",
+  "hd:174160"
+ ],
+ "position_pc": {
+  "value": [
+   5.512254,
+   -25.781855,
+   11.471699
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 93.777,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.19,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.492,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F8V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.405470304988094,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

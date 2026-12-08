@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-43534",
+ "name": "Gl 322",
+ "aliases": [],
+ "cross_references": [
+  "hip:43534",
+  "gl:322"
+ ],
+ "position_pc": {
+  "value": [
+   -4.564474,
+   4.894553,
+   15.125179
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 53.946,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.26,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.319,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.04711942694202757,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-4246",
+ "name": "GJ 4246",
+ "aliases": [],
+ "cross_references": [
+  "gl:4246"
+ ],
+ "position_pc": {
+  "value": [
+   14.636069,
+   -8.504291,
+   15.16551
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 74.127,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.76,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.003541604004264614,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

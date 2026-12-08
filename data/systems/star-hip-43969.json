@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-43969",
+ "name": "HIP 43969",
+ "aliases": [],
+ "cross_references": [
+  "hip:43969"
+ ],
+ "position_pc": {
+  "value": [
+   -18.617191,
+   19.071652,
+   -9.482169
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 92.265,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.55,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.447,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.016718603572044653,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-646b",
+ "name": "Gl 646B",
+ "aliases": [],
+ "cross_references": [
+  "gl:646b"
+ ],
+ "position_pc": {
+  "value": [
+   -3.883799,
+   -14.219952,
+   -12.177955
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 62.363,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.4,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.022019122114844754,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

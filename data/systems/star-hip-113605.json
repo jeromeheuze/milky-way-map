@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-113605",
+ "name": "GJ 4309B",
+ "aliases": [],
+ "cross_references": [
+  "hip:113605",
+  "gl:4309b"
+ ],
+ "position_pc": {
+  "value": [
+   17.800345,
+   -4.718856,
+   -8.187284
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 65.731,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.51,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.008105876824647371,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-71957",
+ "name": "Mu Virginis",
+ "aliases": [
+  "107 Virginis"
+ ],
+ "cross_references": [
+  "hip:71957",
+  "hd:129502",
+  "gl:9491"
+ ],
+ "position_pc": {
+  "value": [
+   -13.771311,
+   -11.872446,
+   -1.801463
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 59.594,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 3.87,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.385,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F2III",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 8.233794052101345,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

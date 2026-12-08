@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-42074",
+ "name": "GJ 3507",
+ "aliases": [],
+ "cross_references": [
+  "hip:42074",
+  "hd:72760",
+  "gl:3507"
+ ],
+ "position_pc": {
+  "value": [
+   -13.195196,
+   16.51049,
+   -0.267849
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 68.94,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.32,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.791,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.4591980128368683,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

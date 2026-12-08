@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-116491",
+ "name": "GJ 4347",
+ "aliases": [],
+ "cross_references": [
+  "hip:116491",
+  "gl:4347"
+ ],
+ "position_pc": {
+  "value": [
+   15.149365,
+   -1.57191,
+   -17.268587
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 75.099,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.09,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.37,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.04250108331760469,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

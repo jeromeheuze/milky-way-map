@@ -1,0 +1,46 @@
+{
+ "id": "star:hip-27628",
+ "name": "Wazn",
+ "aliases": [
+  "Beta Columbae"
+ ],
+ "cross_references": [
+  "hip:27628",
+  "hd:39425"
+ ],
+ "position_pc": {
+  "value": [
+   0.855327,
+   21.672805,
+   -15.624858
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 87.184,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 3.12,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.146,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K1.5III",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 35.15604405282981,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-100b",
+ "name": "Gl 100B",
+ "aliases": [],
+ "cross_references": [
+  "gl:100b"
+ ],
+ "position_pc": {
+  "value": [
+   14.140011,
+   10.75595,
+   -6.458773
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 61.655,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.4,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.008574326166361796,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

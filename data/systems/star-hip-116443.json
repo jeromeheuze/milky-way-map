@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-116443",
+ "name": "GJ 4346",
+ "aliases": [],
+ "cross_references": [
+  "hip:116443",
+  "gl:4346"
+ ],
+ "position_pc": {
+  "value": [
+   19.971896,
+   -2.121934,
+   18.063513
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 88.103,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.17,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.372,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.021637147217791055,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

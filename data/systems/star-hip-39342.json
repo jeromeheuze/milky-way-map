@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-39342",
+ "name": "GJ 3476",
+ "aliases": [],
+ "cross_references": [
+  "hip:39342",
+  "hd:67199",
+  "gl:3476"
+ ],
+ "position_pc": {
+  "value": [
+   -3.584807,
+   6.054352,
+   -15.818785
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 56.467,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.18,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.872,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K1V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.3505903839326127,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

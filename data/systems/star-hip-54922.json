@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-54922",
+ "name": "GJ 1143A",
+ "aliases": [],
+ "cross_references": [
+  "hip:54922",
+  "hd:97782",
+  "gl:1143a"
+ ],
+ "position_pc": {
+  "value": [
+   -20.787284,
+   4.15344,
+   -9.043936
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 75.169,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.02,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.108,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K4V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.11407750129221204,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,50 @@
+{
+ "id": "star:hip-37279",
+ "name": "Procyon",
+ "aliases": [
+  "Alpha Canis Minoris A",
+  "10 Canis Minoris A",
+  "Alpha Canis Minoris",
+  "10 Canis Minoris"
+ ],
+ "cross_references": [
+  "hip:37279",
+  "hd:61421",
+  "gl:280a"
+ ],
+ "position_pc": {
+  "value": [
+   -1.469312,
+   3.17617,
+   0.320024
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 11.462,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 0.4,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.432,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F5IV-V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 7.4404636619191935,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

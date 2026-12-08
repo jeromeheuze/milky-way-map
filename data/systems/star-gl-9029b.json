@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-9029b",
+ "name": "GJ 9029B",
+ "aliases": [],
+ "cross_references": [
+  "gl:9029b"
+ ],
+ "position_pc": {
+  "value": [
+   19.213836,
+   4.04025,
+   -14.771249
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 80.137,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 15.5,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0003317416496945,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

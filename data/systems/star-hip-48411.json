@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-48411",
+ "name": "Gl 371",
+ "aliases": [],
+ "cross_references": [
+  "hip:48411",
+  "hd:85488",
+  "gl:371"
+ ],
+ "position_pc": {
+  "value": [
+   -17.341891,
+   10.816501,
+   1.150513
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 66.767,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.86,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.23,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.10432778814599651,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

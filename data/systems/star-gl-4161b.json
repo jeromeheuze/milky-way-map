@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-4161b",
+ "name": "GJ 4161B",
+ "aliases": [],
+ "cross_references": [
+  "gl:4161b"
+ ],
+ "position_pc": {
+  "value": [
+   12.496309,
+   -14.311114,
+   2.976227
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 62.722,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.54,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0031045595881283557,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

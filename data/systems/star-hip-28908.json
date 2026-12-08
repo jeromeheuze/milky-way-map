@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-28908",
+ "name": "Gl 226.3",
+ "aliases": [],
+ "cross_references": [
+  "hip:28908",
+  "hd:41330",
+  "gl:226.3"
+ ],
+ "position_pc": {
+  "value": [
+   -0.559736,
+   20.8802,
+   14.837391
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 83.566,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.12,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.037980386287056,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

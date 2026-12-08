@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-74235",
+ "name": "Gl 579.2A",
+ "aliases": [],
+ "cross_references": [
+  "hip:74235",
+  "hd:134439",
+  "gl:579.2a"
+ ],
+ "position_pc": {
+  "value": [
+   -18.688503,
+   -20.43393,
+   -8.139165
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 94.129,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.07,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.77,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0/K1V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.17076544728138734,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

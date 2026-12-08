@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3381",
+ "name": "GJ 3381",
+ "aliases": [],
+ "cross_references": [
+  "gl:3381"
+ ],
+ "position_pc": {
+  "value": [
+   -0.227904,
+   14.923773,
+   16.463756
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 72.479,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.94,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M3.5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0011418261895482223,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

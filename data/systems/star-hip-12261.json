@@ -1,0 +1,35 @@
+{
+ "id": "star:hip-12261",
+ "name": "HIP 12261",
+ "aliases": [],
+ "cross_references": [
+  "hip:12261"
+ ],
+ "position_pc": {
+  "value": [
+   6.010741,
+   4.94958,
+   -12.833073
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 48.958,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.36,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.002232543861616742,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

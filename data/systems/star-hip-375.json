@@ -1,0 +1,35 @@
+{
+ "id": "star:hip-375",
+ "name": "HIP 375",
+ "aliases": [],
+ "cross_references": [
+  "hip:375"
+ ],
+ "position_pc": {
+  "value": [
+   23.934179,
+   0.487833,
+   16.312653
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 94.483,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.08,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.17060823890031235,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

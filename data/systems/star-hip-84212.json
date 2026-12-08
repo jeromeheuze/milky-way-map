@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-84212",
+ "name": "Gl 660.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:84212",
+  "gl:660.1"
+ ],
+ "position_pc": {
+  "value": [
+   -4.060809,
+   -19.461136,
+   -1.783142
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 65.101,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.61,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.49,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.007877710195856797,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

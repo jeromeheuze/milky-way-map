@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-3829",
+ "name": "Van Maanen's Star",
+ "aliases": [],
+ "cross_references": [
+  "hip:3829",
+  "gl:35"
+ ],
+ "position_pc": {
+  "value": [
+   4.146957,
+   0.903519,
+   0.400348
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 13.903,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.37,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.554,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "DG",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0001783199772233,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-491b",
+ "name": "Gl 491B",
+ "aliases": [],
+ "cross_references": [
+  "gl:491b"
+ ],
+ "position_pc": {
+  "value": [
+   -20.016972,
+   -5.27252,
+   -3.58807
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 68.52,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.5,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.0038441471175957743,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

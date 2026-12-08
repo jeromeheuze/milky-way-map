@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-43650",
+ "name": "HIP 43650",
+ "aliases": [],
+ "cross_references": [
+  "hip:43650"
+ ],
+ "position_pc": {
+  "value": [
+   -12.524406,
+   13.257222,
+   -20.545647
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 89.603,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.28,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.45,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.008046370017397997,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

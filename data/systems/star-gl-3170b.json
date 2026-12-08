@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3170b",
+ "name": "GJ 3170B",
+ "aliases": [],
+ "cross_references": [
+  "gl:3170b"
+ ],
+ "position_pc": {
+  "value": [
+   16.016844,
+   13.061448,
+   12.951493
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 79.55,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.9,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M3.5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0014269212315793625,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

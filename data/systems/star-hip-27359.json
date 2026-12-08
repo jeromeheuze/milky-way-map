@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-27359",
+ "name": "Gl 218",
+ "aliases": [],
+ "cross_references": [
+  "hip:27359",
+  "gl:218"
+ ],
+ "position_pc": {
+  "value": [
+   0.650756,
+   12.09044,
+   -8.903463
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 49.017,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.72,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.476,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.010139113857366778,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

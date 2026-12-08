@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-301b",
+ "name": "Gl 301B",
+ "aliases": [],
+ "cross_references": [
+  "gl:301b"
+ ],
+ "position_pc": {
+  "value": [
+   -11.528541,
+   17.558771,
+   -5.204319
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 70.581,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.7,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.021399321324559434,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

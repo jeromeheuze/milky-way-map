@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-66906",
+ "name": "GJ 3801",
+ "aliases": [],
+ "cross_references": [
+  "hip:66906",
+  "gl:3801"
+ ],
+ "position_pc": {
+  "value": [
+   -6.990214,
+   -3.361201,
+   5.093044
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 30.264,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.03,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 2.4,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0011566447741656449,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

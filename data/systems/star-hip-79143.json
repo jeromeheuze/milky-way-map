@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-79143",
+ "name": "Gl 611.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:79143",
+  "hd:144009",
+  "gl:611.1"
+ ],
+ "position_pc": {
+  "value": [
+   -3.885942,
+   -7.40354,
+   -24.379433
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 84.061,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.23,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.714,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G8V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.741993327789943,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

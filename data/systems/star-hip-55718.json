@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-55718",
+ "name": "GJ 3662",
+ "aliases": [],
+ "cross_references": [
+  "hip:55718",
+  "gl:3662"
+ ],
+ "position_pc": {
+  "value": [
+   -17.444468,
+   2.685244,
+   14.811899
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 75.151,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.23,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.36,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.03742829122408053,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

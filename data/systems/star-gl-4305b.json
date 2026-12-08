@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-4305b",
+ "name": "GJ 4305B",
+ "aliases": [],
+ "cross_references": [
+  "gl:4305b"
+ ],
+ "position_pc": {
+  "value": [
+   21.251849,
+   -6.100611,
+   2.228819
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 72.479,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 15.7,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "DB",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0002257355711021,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

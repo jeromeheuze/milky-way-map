@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-113701",
+ "name": "HIP 113701",
+ "aliases": [],
+ "cross_references": [
+  "hip:113701",
+  "hd:217487"
+ ],
+ "position_pc": {
+  "value": [
+   18.392328,
+   -4.782133,
+   -23.864072
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 99.499,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.17,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.827,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K1V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.4373206651696448,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

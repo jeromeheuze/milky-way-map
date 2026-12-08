@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-74537",
+ "name": "Gl 580A",
+ "aliases": [],
+ "cross_references": [
+  "hip:74537",
+  "hd:135204",
+  "gl:580a"
+ ],
+ "position_pc": {
+  "value": [
+   -11.71425,
+   -13.222898,
+   -0.416737
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 57.635,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.58,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.763,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.6344537957757139,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

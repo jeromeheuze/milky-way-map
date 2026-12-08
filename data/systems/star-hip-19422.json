@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-19422",
+ "name": "Gl 161",
+ "aliases": [],
+ "cross_references": [
+  "hip:19422",
+  "hd:25665",
+  "gl:161"
+ ],
+ "position_pc": {
+  "value": [
+   3.036887,
+   5.808041,
+   17.568376
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 61.158,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.7,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.952,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.254683025258504,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

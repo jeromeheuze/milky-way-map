@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-54966",
+ "name": "Gl 421B",
+ "aliases": [],
+ "cross_references": [
+  "hip:54966",
+  "gl:421b"
+ ],
+ "position_pc": {
+  "value": [
+   -13.297719,
+   2.624087,
+   -4.441978
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 46.521,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.97,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.34,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.018213776371047784,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

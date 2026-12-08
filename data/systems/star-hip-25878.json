@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-25878",
+ "name": "Gl 205",
+ "aliases": [],
+ "cross_references": [
+  "hip:25878",
+  "hd:36395",
+  "gl:205"
+ ],
+ "position_pc": {
+  "value": [
+   0.701301,
+   5.601801,
+   -0.362827
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 18.451,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.97,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.474,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M1V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.018080065521100055,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

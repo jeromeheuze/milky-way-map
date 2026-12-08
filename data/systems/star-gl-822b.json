@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-822b",
+ "name": "Gl 822B",
+ "aliases": [],
+ "cross_references": [
+  "gl:822b"
+ ],
+ "position_pc": {
+  "value": [
+   13.656251,
+   -12.030763,
+   3.21111
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 60.277,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.4,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "F7 V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.058732876733526,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

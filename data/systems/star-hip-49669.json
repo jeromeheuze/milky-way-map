@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-49669",
+ "name": "Regulus",
+ "aliases": [
+  "Alpha Leonis",
+  "32 Leonis"
+ ],
+ "cross_references": [
+  "hip:49669",
+  "hd:87901"
+ ],
+ "position_pc": {
+  "value": [
+   -21.018857,
+   11.132218,
+   5.041397
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 79.299,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 1.36,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": -0.087,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "B7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 147.09570767969763,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

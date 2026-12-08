@@ -1,0 +1,48 @@
+{
+ "id": "star:hip-69701",
+ "name": "Syrma",
+ "aliases": [
+  "Iota Virginis",
+  "99 Virginis"
+ ],
+ "cross_references": [
+  "hip:69701",
+  "hd:124850",
+  "gl:9473"
+ ],
+ "position_pc": {
+  "value": [
+   -18.333625,
+   -12.367873,
+   -2.324624
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 72.527,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.07,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.511,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 10.139113857366794,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

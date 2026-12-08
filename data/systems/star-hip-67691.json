@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-67691",
+ "name": "Gl 532",
+ "aliases": [],
+ "cross_references": [
+  "hip:67691",
+  "hd:234078",
+  "gl:532"
+ ],
+ "position_pc": {
+  "value": [
+   -8.069732,
+   -4.290756,
+   10.873144
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 46.329,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.82,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.317,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.05209547473285551,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

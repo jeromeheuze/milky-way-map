@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-7078",
+ "name": "38 Cassiopeiae",
+ "aliases": [],
+ "cross_references": [
+  "hip:7078",
+  "hd:9021"
+ ],
+ "position_pc": {
+  "value": [
+   9.019863,
+   3.792957,
+   27.275089
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 94.511,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.82,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.489,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F6V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 3.4355794789987457,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

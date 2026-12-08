@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-66147",
+ "name": "GJ 2102",
+ "aliases": [],
+ "cross_references": [
+  "hip:66147",
+  "hd:117936",
+  "gl:2102"
+ ],
+ "position_pc": {
+  "value": [
+   -17.306819,
+   -7.48395,
+   2.847194
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 62.196,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.98,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.026,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.20361042011319685,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

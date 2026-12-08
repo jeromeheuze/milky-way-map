@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-36210",
+ "name": "Gl 275",
+ "aliases": [],
+ "cross_references": [
+  "hip:36210",
+  "hd:59468",
+  "gl:275"
+ ],
+ "position_pc": {
+  "value": [
+   -5.266275,
+   13.129322,
+   -17.722189
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 73.958,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.72,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.694,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5IV-V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.9187556016660621,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

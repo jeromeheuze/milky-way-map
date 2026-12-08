@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-89042",
+ "name": "Iota Pavonis",
+ "aliases": [],
+ "cross_references": [
+  "hip:89042",
+  "hd:165499",
+  "gl:705.1"
+ ],
+ "position_pc": {
+  "value": [
+   0.37635,
+   -8.259198,
+   -15.550848
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 57.442,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.47,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.592,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.7522658618857085,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

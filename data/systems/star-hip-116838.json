@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-116838",
+ "name": "Gl 904.1A",
+ "aliases": [],
+ "cross_references": [
+  "hip:116838",
+  "hd:222474",
+  "gl:904.1a"
+ ],
+ "position_pc": {
+  "value": [
+   24.309493,
+   -2.035192,
+   9.055714
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 84.87,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.27,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.113,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.2902685610499053,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

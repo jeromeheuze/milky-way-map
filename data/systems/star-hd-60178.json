@@ -1,0 +1,45 @@
+{
+ "id": "star:hd-60178",
+ "name": "Castor B",
+ "aliases": [
+  "Alpha Geminorum B",
+  "66 Geminorum B",
+  "Alpha Geminorum",
+  "66 Geminorum"
+ ],
+ "cross_references": [
+  "hd:60178",
+  "gl:278b"
+ ],
+ "position_pc": {
+  "value": [
+   -5.383676,
+   12.292323,
+   8.349873
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 51.55,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 2.85,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "A m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 15.761589049638374,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-63882",
+ "name": "GJ 3760",
+ "aliases": [],
+ "cross_references": [
+  "hip:63882",
+  "gl:3760"
+ ],
+ "position_pc": {
+  "value": [
+   -18.885635,
+   -5.54921,
+   14.906519
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 80.533,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.74,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.637,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M4",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.010695473105661607,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

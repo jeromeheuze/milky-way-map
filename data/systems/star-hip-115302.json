@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-115302",
+ "name": "HIP 115302",
+ "aliases": [],
+ "cross_references": [
+  "hip:115302"
+ ],
+ "position_pc": {
+  "value": [
+   27.63849,
+   -4.725909,
+   -0.781177
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 91.488,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.76,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.429,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.013551894123510357,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

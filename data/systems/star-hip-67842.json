@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-67842",
+ "name": "Gl 534.2",
+ "aliases": [],
+ "cross_references": [
+  "hip:67842",
+  "gl:534.2"
+ ],
+ "position_pc": {
+  "value": [
+   -4.105339,
+   -2.22405,
+   23.693128
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 78.763,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.63,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.421,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.028418424680635903,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

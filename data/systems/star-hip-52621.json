@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-52621",
+ "name": "Gl 401A",
+ "aliases": [],
+ "cross_references": [
+  "hip:52621",
+  "gl:401a"
+ ],
+ "position_pc": {
+  "value": [
+   -17.929874,
+   6.029521,
+   -6.555745
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 65.297,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.03,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.428,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.013514500541175587,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

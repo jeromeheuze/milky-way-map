@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-90945",
+ "name": "HIP 90945",
+ "aliases": [],
+ "cross_references": [
+  "hip:90945",
+  "hd:170573"
+ ],
+ "position_pc": {
+  "value": [
+   1.549083,
+   -10.656126,
+   -14.965143
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 60.132,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.5,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.115,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K4Vp...",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.11781484060029254,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

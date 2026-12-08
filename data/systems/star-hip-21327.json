@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-21327",
+ "name": "GJ 3300",
+ "aliases": [],
+ "cross_references": [
+  "hip:21327",
+  "hd:29231",
+  "gl:3300"
+ ],
+ "position_pc": {
+  "value": [
+   8.307634,
+   21.26455,
+   -16.379515
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 91.643,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.61,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.776,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G8V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.6211550208324418,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

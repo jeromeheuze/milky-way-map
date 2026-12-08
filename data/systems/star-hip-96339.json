@@ -1,0 +1,40 @@
+{
+ "id": "star:hip-96339",
+ "name": "GJ 4114A",
+ "aliases": [],
+ "cross_references": [
+  "hip:96339",
+  "gl:4114a"
+ ],
+ "position_pc": {
+  "value": [
+   10.949305,
+   -24.853395,
+   4.039832
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 89.554,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.38,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.46,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.04625940047661603,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

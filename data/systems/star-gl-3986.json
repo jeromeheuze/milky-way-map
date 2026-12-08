@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3986",
+ "name": "GJ 3986",
+ "aliases": [],
+ "cross_references": [
+  "gl:3986"
+ ],
+ "position_pc": {
+  "value": [
+   -1.27378,
+   -4.552978,
+   21.713453
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 72.479,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.67,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.003677900704223862,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

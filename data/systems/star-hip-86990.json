@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-86990",
+ "name": "Gl 693",
+ "aliases": [],
+ "cross_references": [
+  "hip:86990",
+  "gl:693"
+ ],
+ "position_pc": {
+  "value": [
+   -0.184376,
+   -3.142875,
+   -4.907535
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 19.02,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.75,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.66,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0014845676750522715,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

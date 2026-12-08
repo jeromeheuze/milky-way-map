@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-29322",
+ "name": "GJ 9206",
+ "aliases": [],
+ "cross_references": [
+  "hip:29322",
+  "gl:9206"
+ ],
+ "position_pc": {
+  "value": [
+   -0.566975,
+   11.806029,
+   -25.586809
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 91.927,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.29,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.42,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.021086281499332896,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

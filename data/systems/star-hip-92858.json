@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-92858",
+ "name": "GJ 4087",
+ "aliases": [],
+ "cross_references": [
+  "hip:92858",
+  "hd:175073",
+  "gl:4087"
+ ],
+ "position_pc": {
+  "value": [
+   4.59029,
+   -18.648474,
+   -14.735723
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 78.953,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.98,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.857,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K1V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.328095293113119,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

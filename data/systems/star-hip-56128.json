@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-56128",
+ "name": "HIP 56128",
+ "aliases": [],
+ "cross_references": [
+  "hip:56128"
+ ],
+ "position_pc": {
+  "value": [
+   -24.526318,
+   3.195128,
+   -16.999148
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 97.886,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.88,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.74,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.08757900363063681,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

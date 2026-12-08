@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-153c",
+ "name": "Gl 153C",
+ "aliases": [],
+ "cross_references": [
+  "gl:153c"
+ ],
+ "position_pc": {
+  "value": [
+   3.441911,
+   5.300085,
+   16.192691
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 56.693,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.006031148196178165,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

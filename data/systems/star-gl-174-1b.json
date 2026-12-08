@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-174-1b",
+ "name": "Gl 174.1B",
+ "aliases": [],
+ "cross_references": [
+  "gl:174.1b"
+ ],
+ "position_pc": {
+  "value": [
+   5.093689,
+   14.102115,
+   -13.435712
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 65.665,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.5,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.0035318316979195664,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

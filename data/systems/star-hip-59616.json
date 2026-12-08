@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-59616",
+ "name": "HIP 59616",
+ "aliases": [],
+ "cross_references": [
+  "hip:59616"
+ ],
+ "position_pc": {
+  "value": [
+   -21.020992,
+   -1.244143,
+   -10.235788
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 76.365,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.46,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.491,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.012439416235583077,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

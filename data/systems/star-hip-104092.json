@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-104092",
+ "name": "Gl 818",
+ "aliases": [],
+ "cross_references": [
+  "hip:104092",
+  "hd:200779",
+  "gl:818"
+ ],
+ "position_pc": {
+  "value": [
+   10.809072,
+   -10.317732,
+   1.853111
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 49.113,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.27,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.119,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.09718517029401685,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

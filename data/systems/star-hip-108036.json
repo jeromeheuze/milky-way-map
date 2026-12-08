@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-108036",
+ "name": "Mu Capricorni",
+ "aliases": [
+  "51 Capricorni"
+ ],
+ "cross_references": [
+  "hip:108036",
+  "hd:207958",
+  "gl:838.5"
+ ],
+ "position_pc": {
+  "value": [
+   22.021087,
+   -13.587736,
+   -6.236952
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 86.813,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.08,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.378,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F3IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 5.733238386538408,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

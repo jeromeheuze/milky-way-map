@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-51547",
+ "name": "Gl 397.1A",
+ "aliases": [],
+ "cross_references": [
+  "hip:51547",
+  "gl:397.1a"
+ ],
+ "position_pc": {
+  "value": [
+   -9.012315,
+   3.654007,
+   15.041529
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 58.419,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.63,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.361,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.03930067413418526,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

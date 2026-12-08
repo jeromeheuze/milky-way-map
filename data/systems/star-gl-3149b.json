@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3149b",
+ "name": "GJ 3149B",
+ "aliases": [],
+ "cross_references": [
+  "gl:3149b"
+ ],
+ "position_pc": {
+  "value": [
+   8.064134,
+   5.469104,
+   -5.847226
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 37.063,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M4",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0007099046158553,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

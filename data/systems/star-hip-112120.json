@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-112120",
+ "name": "GJ 1271",
+ "aliases": [],
+ "cross_references": [
+  "hip:112120",
+  "gl:1271"
+ ],
+ "position_pc": {
+  "value": [
+   18.919741,
+   -6.639883,
+   6.387246
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 68.636,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.78,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.501,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M3",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.007488589075216439,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

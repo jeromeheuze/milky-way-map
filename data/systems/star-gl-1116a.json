@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-1116a",
+ "name": "GJ 1116A",
+ "aliases": [],
+ "cross_references": [
+  "gl:1116a"
+ ],
+ "position_pc": {
+  "value": [
+   -3.450811,
+   3.503886,
+   1.766979
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 17.049,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 14.06,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.84,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 5.65457540688e-05,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

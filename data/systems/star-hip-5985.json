@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-5985",
+ "name": "40 Ceti",
+ "aliases": [],
+ "cross_references": [
+  "hip:5985",
+  "hd:7727"
+ ],
+ "position_pc": {
+  "value": [
+   28.185489,
+   9.840528,
+   -1.188182
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 97.447,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.52,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.563,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F8",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.917785364482653,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

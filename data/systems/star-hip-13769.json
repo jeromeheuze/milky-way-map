@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-13769",
+ "name": "Gl 120.1C",
+ "aliases": [],
+ "cross_references": [
+  "hip:13769",
+  "hd:18445",
+  "gl:120.1c"
+ ],
+ "position_pc": {
+  "value": [
+   16.915907,
+   16.510396,
+   -11.009949
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 85.047,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.84,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.96,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.4329123745028261,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-596-1b",
+ "name": "Gl 596.1B",
+ "aliases": [],
+ "cross_references": [
+  "gl:596.1b"
+ ],
+ "position_pc": {
+  "value": [
+   -8.194576,
+   -12.152574,
+   0.643307
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 47.852,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.0029702978440178628,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-96895",
+ "name": "16 Cygni A",
+ "aliases": [
+  "16 Cygni"
+ ],
+ "cross_references": [
+  "hip:96895",
+  "hd:186408",
+  "gl:765.1a"
+ ],
+ "position_pc": {
+  "value": [
+   5.75948,
+   -12.100007,
+   16.270979
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 68.751,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.99,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.643,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.5545331940607845,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

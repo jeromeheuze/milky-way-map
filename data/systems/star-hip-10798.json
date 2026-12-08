@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-10798",
+ "name": "Gl 95",
+ "aliases": [],
+ "cross_references": [
+  "hip:10798",
+  "hd:14412",
+  "gl:95"
+ ],
+ "position_pc": {
+  "value": [
+   9.361391,
+   6.492719,
+   -5.543174
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 41.322,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.33,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.724,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G8V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.4107712125533876,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-76315",
+ "name": "HIP 76315",
+ "aliases": [],
+ "cross_references": [
+  "hip:76315",
+  "hd:139477"
+ ],
+ "position_pc": {
+  "value": [
+   -5.622655,
+   -7.691821,
+   16.560593
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 62.315,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.39,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.063,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.14008769839545832,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

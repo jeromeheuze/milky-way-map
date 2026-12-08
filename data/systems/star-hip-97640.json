@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-97640",
+ "name": "HIP 97640",
+ "aliases": [],
+ "cross_references": [
+  "hip:97640",
+  "hd:226099"
+ ],
+ "position_pc": {
+  "value": [
+   10.81351,
+   -20.622454,
+   16.274501
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 92.658,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.787,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.4434044016334412,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

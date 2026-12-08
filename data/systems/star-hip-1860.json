@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-1860",
+ "name": "GJ 1010A",
+ "aliases": [],
+ "cross_references": [
+  "hip:1860",
+  "gl:1010a"
+ ],
+ "position_pc": {
+  "value": [
+   4.240884,
+   0.436015,
+   18.748497
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 62.71,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.31,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.462,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.009638290236239695,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-60074",
+ "name": "HIP 60074",
+ "aliases": [],
+ "cross_references": [
+  "hip:60074",
+  "hd:107146"
+ ],
+ "position_pc": {
+  "value": [
+   -26.228737,
+   -2.191927,
+   7.820527
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 89.554,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.04,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.604,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.0027669229965872,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

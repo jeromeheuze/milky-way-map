@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-81520",
+ "name": "HIP 81520",
+ "aliases": [],
+ "cross_references": [
+  "hip:81520",
+  "hd:149612"
+ ],
+ "position_pc": {
+  "value": [
+   -4.084865,
+   -11.082789,
+   -19.093472
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 73.228,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.01,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.616,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.6892868607318448,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

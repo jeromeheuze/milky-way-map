@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-62145",
+ "name": "Gl 483",
+ "aliases": [],
+ "cross_references": [
+  "hip:62145",
+  "hd:110833",
+  "gl:483"
+ ],
+ "position_pc": {
+  "value": [
+   -9.039804,
+   -1.767085,
+   11.687872
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 48.535,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.01,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.936,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.3028307694265777,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-3362",
+ "name": "Gl 29.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:3362",
+  "gl:29.1"
+ ],
+ "position_pc": {
+  "value": [
+   18.631359,
+   3.520785,
+   13.549196
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 76.009,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.37,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.46,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M1Ve+...",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0336356635748362,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

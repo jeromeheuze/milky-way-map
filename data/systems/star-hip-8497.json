@@ -1,0 +1,49 @@
+{
+ "id": "star:hip-8497",
+ "name": "Chi Ceti A",
+ "aliases": [
+  "53 Ceti A",
+  "Chi Ceti",
+  "53 Ceti"
+ ],
+ "cross_references": [
+  "hip:8497",
+  "hd:11171",
+  "gl:9061a"
+ ],
+ "position_pc": {
+  "value": [
+   20.228295,
+   10.483677,
+   -4.299405
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 75.622,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.66,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.333,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F3III",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 6.4032432446894685,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

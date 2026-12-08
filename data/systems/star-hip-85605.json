@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-85605",
+ "name": "HIP 85605",
+ "aliases": [],
+ "cross_references": [
+  "hip:85605"
+ ],
+ "position_pc": {
+  "value": [
+   -0.818464,
+   -6.134956,
+   2.840756
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 22.212,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.39,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.101,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.001123052347541083,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

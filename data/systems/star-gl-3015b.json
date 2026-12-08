@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3015b",
+ "name": "GJ 3015B",
+ "aliases": [],
+ "cross_references": [
+  "gl:3015b"
+ ],
+ "position_pc": {
+  "value": [
+   2.654243,
+   0.159466,
+   16.176313
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 53.468,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 17.4,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.56566529703e-05,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

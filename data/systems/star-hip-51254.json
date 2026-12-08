@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-51254",
+ "name": "HIP 51254",
+ "aliases": [],
+ "cross_references": [
+  "hip:51254",
+  "hd:90663"
+ ],
+ "position_pc": {
+  "value": [
+   -23.051561,
+   9.764152,
+   2.956407
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 82.217,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.53,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.92,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.21438776659735057,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

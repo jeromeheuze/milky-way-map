@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-13258",
+ "name": "Gl 114",
+ "aliases": [],
+ "cross_references": [
+  "hip:13258",
+  "hd:17660",
+  "gl:114"
+ ],
+ "position_pc": {
+  "value": [
+   16.094129,
+   14.827182,
+   6.155124
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 74.143,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.87,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.194,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.12740896859191111,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

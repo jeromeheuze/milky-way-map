@@ -1,0 +1,51 @@
+{
+ "id": "star:hip-107310",
+ "name": "Mu 1 Cygni A",
+ "aliases": [
+  "Mu Cygni A",
+  "78 Cygni A",
+  "Mu 1 Cygni",
+  "Mu Cygni",
+  "78 Cygni"
+ ],
+ "cross_references": [
+  "hip:107310",
+  "hd:206826",
+  "gl:836.6a"
+ ],
+ "position_pc": {
+  "value": [
+   16.170769,
+   -10.892651,
+   10.693308
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 72.527,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.49,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.512,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F6V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 6.8865229634427605,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

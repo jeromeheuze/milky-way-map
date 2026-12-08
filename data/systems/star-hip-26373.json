@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-26373",
+ "name": "HIP 26373",
+ "aliases": [],
+ "cross_references": [
+  "hip:26373",
+  "hd:37572"
+ ],
+ "position_pc": {
+  "value": [
+   1.688527,
+   16.730384,
+   -18.652236
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 81.908,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.95,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.845,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.36274380147645785,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

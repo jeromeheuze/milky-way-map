@@ -1,0 +1,49 @@
+{
+ "id": "star:hip-36366",
+ "name": "Rho Geminorum A",
+ "aliases": [
+  "62 Geminorum A",
+  "Rho Geminorum",
+  "62 Geminorum"
+ ],
+ "cross_references": [
+  "hip:36366",
+  "hd:58946",
+  "gl:274a"
+ ],
+ "position_pc": {
+  "value": [
+   -5.815731,
+   14.195743,
+   9.506008
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 58.862,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.16,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.32,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F0V...",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 6.148936385126262,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

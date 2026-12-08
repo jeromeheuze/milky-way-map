@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-4907",
+ "name": "HIP 4907",
+ "aliases": [],
+ "cross_references": [
+  "hip:4907",
+  "hd:5996"
+ ],
+ "position_pc": {
+  "value": [
+   8.703894,
+   2.452854,
+   23.839545
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 83.161,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.67,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.756,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.48394944930166245,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

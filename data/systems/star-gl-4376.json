@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-4376",
+ "name": "GJ 4376",
+ "aliases": [],
+ "cross_references": [
+  "gl:4376"
+ ],
+ "position_pc": {
+  "value": [
+   24.934594,
+   -0.49774,
+   -1.737326
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 81.539,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.95,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.001432187899273541,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

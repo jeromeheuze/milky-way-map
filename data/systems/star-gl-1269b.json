@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-1269b",
+ "name": "GJ 1269B",
+ "aliases": [],
+ "cross_references": [
+  "gl:1269b"
+ ],
+ "position_pc": {
+  "value": [
+   14.512292,
+   -6.150574,
+   3.421761
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 52.606,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.1,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.02066331517564482,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

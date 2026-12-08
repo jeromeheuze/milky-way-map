@@ -1,0 +1,50 @@
+{
+ "id": "star:hip-32349",
+ "name": "Sirius",
+ "aliases": [
+  "Alpha Canis Majoris A",
+  "9 Canis Majoris A",
+  "Alpha Canis Majoris",
+  "9 Canis Majoris"
+ ],
+ "cross_references": [
+  "hip:32349",
+  "hd:48915",
+  "gl:244a"
+ ],
+ "position_pc": {
+  "value": [
+   -0.494323,
+   2.476731,
+   -0.758485
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 8.601,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": -1.44,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.009,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "A0m...",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 22.824433121735034,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

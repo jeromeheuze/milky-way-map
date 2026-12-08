@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-4022",
+ "name": "Gl 40A",
+ "aliases": [],
+ "cross_references": [
+  "hip:4022",
+  "hd:4967",
+  "gl:40a"
+ ],
+ "position_pc": {
+  "value": [
+   14.038591,
+   3.213138,
+   -6.086459
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 50.994,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.95,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.29,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.05597576014951096,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

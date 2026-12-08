@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-12929",
+ "name": "Gl 112.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:12929",
+  "hd:17230",
+  "gl:112.1"
+ ],
+ "position_pc": {
+  "value": [
+   11.725605,
+   10.400234,
+   3.267271
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 52.218,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.59,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.269,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.08180879579457473,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

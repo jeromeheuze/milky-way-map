@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-104587",
+ "name": "GJ 4183",
+ "aliases": [],
+ "cross_references": [
+  "hip:104587",
+  "hd:201924",
+  "gl:4183"
+ ],
+ "position_pc": {
+  "value": [
+   15.798015,
+   -14.327162,
+   21.66923
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 99.166,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.83,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.78,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G8IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.5942921586155724,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

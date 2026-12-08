@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-9231b",
+ "name": "GJ 9231B",
+ "aliases": [],
+ "cross_references": [
+  "gl:9231b"
+ ],
+ "position_pc": {
+  "value": [
+   -6.964027,
+   19.641369,
+   6.189297
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 70.903,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.041152857843551,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

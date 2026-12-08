@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-6917",
+ "name": "Gl 58.2",
+ "aliases": [],
+ "cross_references": [
+  "hip:6917",
+  "hd:8997",
+  "gl:58.2"
+ ],
+ "position_pc": {
+  "value": [
+   20.405682,
+   8.356668,
+   8.785299
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 77.417,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.74,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.966,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.393368880673202,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

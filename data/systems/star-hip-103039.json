@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-103039",
+ "name": "HIP 103039",
+ "aliases": [],
+ "cross_references": [
+  "hip:103039"
+ ],
+ "position_pc": {
+  "value": [
+   3.736291,
+   -3.987443,
+   -1.667998
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 18.634,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.41,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.653,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.0007755324957586,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

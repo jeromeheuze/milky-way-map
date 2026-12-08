@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-4081",
+ "name": "GJ 4081",
+ "aliases": [],
+ "cross_references": [
+  "gl:4081"
+ ],
+ "position_pc": {
+  "value": [
+   2.243312,
+   -9.711599,
+   -17.808623
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 66.563,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.4,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0015834341239145762,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-25953",
+ "name": "Gl 206",
+ "aliases": [],
+ "cross_references": [
+  "hip:25953",
+  "gl:206"
+ ],
+ "position_pc": {
+  "value": [
+   1.523068,
+   12.514663,
+   2.182323
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 41.729,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.55,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.637,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M4Ve",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0034197944251370834,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

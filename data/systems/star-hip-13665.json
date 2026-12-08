@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-13665",
+ "name": "GJ 3188",
+ "aliases": [],
+ "cross_references": [
+  "hip:13665",
+  "hd:17948",
+  "gl:3188"
+ ],
+ "position_pc": {
+  "value": [
+   9.163556,
+   8.845178,
+   23.477607
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 87.114,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.59,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.445,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F4V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 3.6074473386419155,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

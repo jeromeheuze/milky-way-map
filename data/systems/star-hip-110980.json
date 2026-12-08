@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-110980",
+ "name": "HIP 110980",
+ "aliases": [],
+ "cross_references": [
+  "hip:110980"
+ ],
+ "position_pc": {
+  "value": [
+   19.654155,
+   -8.231817,
+   0.618788
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 69.528,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.51,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.431,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.024751413180743125,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

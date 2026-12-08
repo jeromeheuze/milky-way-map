@@ -1,0 +1,40 @@
+{
+ "id": "star:hip-6626",
+ "name": "GJ 1038",
+ "aliases": [],
+ "cross_references": [
+  "hip:6626",
+  "gl:1038"
+ ],
+ "position_pc": {
+  "value": [
+   19.686306,
+   7.658571,
+   -13.639889
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 82.011,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.8,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.42,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.06619116119411206,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

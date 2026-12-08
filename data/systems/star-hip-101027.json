@@ -1,0 +1,49 @@
+{
+ "id": "star:hip-101027",
+ "name": "Rho Capricorni A",
+ "aliases": [
+  "11 Capricorni A",
+  "Rho Capricorni",
+  "11 Capricorni"
+ ],
+ "cross_references": [
+  "hip:101027",
+  "hd:194943",
+  "gl:791.1a"
+ ],
+ "position_pc": {
+  "value": [
+   17.427785,
+   -22.947733,
+   -9.2592
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 98.715,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.77,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.386,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 9.8627948563121,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

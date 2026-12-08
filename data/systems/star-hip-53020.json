@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-53020",
+ "name": "Gl 402",
+ "aliases": [],
+ "cross_references": [
+  "hip:53020",
+  "gl:402"
+ ],
+ "position_pc": {
+  "value": [
+   -6.409634,
+   1.9943,
+   0.801412
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 22.049,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.64,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.679,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M4:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0008790225168309,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

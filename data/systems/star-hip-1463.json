@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-1463",
+ "name": "Gl 16",
+ "aliases": [],
+ "cross_references": [
+  "hip:1463",
+  "gl:16"
+ ],
+ "position_pc": {
+  "value": [
+   16.027761,
+   1.280869,
+   2.89385
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 53.285,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.88,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.479,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.010337130523505834,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

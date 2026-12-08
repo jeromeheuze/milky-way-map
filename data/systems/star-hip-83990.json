@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-83990",
+ "name": "Gl 656",
+ "aliases": [],
+ "cross_references": [
+  "hip:83990",
+  "hd:154577",
+  "gl:656"
+ ],
+ "position_pc": {
+  "value": [
+   -1.436698,
+   -6.503692,
+   -11.88283
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 44.429,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.38,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.889,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.1804679146556722,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

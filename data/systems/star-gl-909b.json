@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-909b",
+ "name": "Gl 909B",
+ "aliases": [],
+ "cross_references": [
+  "gl:909b"
+ ],
+ "position_pc": {
+  "value": [
+   2.692069,
+   -0.089412,
+   10.448184
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 35.192,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.7,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0021183611352485,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-107711",
+ "name": "GJ 4224A",
+ "aliases": [],
+ "cross_references": [
+  "hip:107711",
+  "gl:4224a"
+ ],
+ "position_pc": {
+  "value": [
+   12.876807,
+   -8.266936,
+   -13.566282
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 66.699,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.52,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.57,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M6",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.008978421709097255,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

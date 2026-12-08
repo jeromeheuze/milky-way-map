@@ -1,0 +1,42 @@
+{
+ "id": "star:hd-177475",
+ "name": "Gamma Coronae Australis B",
+ "aliases": [
+  "Gamma Coronae Australis"
+ ],
+ "cross_references": [
+  "hd:177475",
+  "gl:743.1b"
+ ],
+ "position_pc": {
+  "value": [
+   4.078969,
+   -13.679989,
+   -10.782412
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 58.357,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "F8 V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.787404520323769,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

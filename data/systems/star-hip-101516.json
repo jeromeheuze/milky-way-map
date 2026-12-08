@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-101516",
+ "name": "Gl 794",
+ "aliases": [],
+ "cross_references": [
+  "hip:101516",
+  "hd:340611",
+  "gl:794"
+ ],
+ "position_pc": {
+  "value": [
+   8.784956,
+   -11.008198,
+   6.586533
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 50.709,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.53,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": -0.097,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "DA",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.005142804319487924,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

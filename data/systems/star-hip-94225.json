@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-94225",
+ "name": "Gl 747.3",
+ "aliases": [],
+ "cross_references": [
+  "hip:94225",
+  "hd:178445",
+  "gl:747.3"
+ ],
+ "position_pc": {
+  "value": [
+   4.258806,
+   -13.330307,
+   -15.090364
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 67.124,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.36,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.318,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.06649668571246753,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

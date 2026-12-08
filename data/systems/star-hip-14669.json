@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-14669",
+ "name": "Gl 125",
+ "aliases": [],
+ "cross_references": [
+  "hip:14669",
+  "gl:125"
+ ],
+ "position_pc": {
+  "value": [
+   7.449241,
+   8.094836,
+   11.285833
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 51.404,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.11,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.473,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.019552396696208865,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

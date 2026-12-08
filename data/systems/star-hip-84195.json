@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-84195",
+ "name": "HIP 84195",
+ "aliases": [],
+ "cross_references": [
+  "hip:84195",
+  "hd:155712"
+ ],
+ "position_pc": {
+  "value": [
+   -4.083811,
+   -19.474668,
+   6.600445
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 68.377,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.95,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.941,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.2528133479834112,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

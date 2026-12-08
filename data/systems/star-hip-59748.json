@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-59748",
+ "name": "Gl 458.2",
+ "aliases": [],
+ "cross_references": [
+  "hip:59748",
+  "gl:458.2"
+ ],
+ "position_pc": {
+  "value": [
+   -16.375455,
+   -1.083879,
+   18.702042
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 81.154,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.55,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.412,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0324788018763537,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

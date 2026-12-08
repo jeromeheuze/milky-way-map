@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-15771",
+ "name": "Gl 140.1B",
+ "aliases": [],
+ "cross_references": [
+  "hip:15771",
+  "gl:140.1b"
+ ],
+ "position_pc": {
+  "value": [
+   7.912869,
+   9.707732,
+   -14.922561
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 63.541,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.24,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.386,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.026497200988789625,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

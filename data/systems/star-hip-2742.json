@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-2742",
+ "name": "HIP 2742",
+ "aliases": [],
+ "cross_references": [
+  "hip:2742",
+  "hd:3141"
+ ],
+ "position_pc": {
+  "value": [
+   20.994646,
+   3.23274,
+   19.598036
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 94.265,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.02,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.87,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.45081670454146006,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-113552",
+ "name": "Gl 883",
+ "aliases": [],
+ "cross_references": [
+  "hip:113552",
+  "gl:883"
+ ],
+ "position_pc": {
+  "value": [
+   24.302054,
+   -6.523759,
+   -5.065273
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 83.716,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.57,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.402,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.03394689053800785,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

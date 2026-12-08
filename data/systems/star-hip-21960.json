@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-21960",
+ "name": "HIP 21960",
+ "aliases": [],
+ "cross_references": [
+  "hip:21960",
+  "hd:30278"
+ ],
+ "position_pc": {
+  "value": [
+   5.208364,
+   14.962284,
+   -22.287689
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 89.187,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.61,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.746,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G8V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.5883015599888822,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-4098",
+ "name": "GJ 4098",
+ "aliases": [],
+ "cross_references": [
+  "gl:4098"
+ ],
+ "position_pc": {
+  "value": [
+   3.073117,
+   -9.975187,
+   6.59302
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 40.266,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.8,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.002530463049461394,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-9085",
+ "name": "Gl 81.3",
+ "aliases": [],
+ "cross_references": [
+  "hip:9085",
+  "hd:12042",
+  "gl:81.3"
+ ],
+ "position_pc": {
+  "value": [
+   14.507368,
+   8.124495,
+   -21.104087
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 87.629,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.1,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.487,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F8V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.2824433121735033,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

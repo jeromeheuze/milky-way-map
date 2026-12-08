@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-23835",
+ "name": "104 Tauri A",
+ "aliases": [
+  "104 Tauri"
+ ],
+ "cross_references": [
+  "hip:23835",
+  "hd:32923",
+  "gl:188a"
+ ],
+ "position_pc": {
+  "value": [
+   3.324007,
+   14.241868,
+   4.934537
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 50.341,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.91,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.657,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G4V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.253201335629483,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

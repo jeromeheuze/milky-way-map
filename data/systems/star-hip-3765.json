@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-3765",
+ "name": "96 G. Psc",
+ "aliases": [],
+ "cross_references": [
+  "hip:3765",
+  "hd:4628",
+  "gl:33"
+ ],
+ "position_pc": {
+  "value": [
+   7.258368,
+   1.555495,
+   0.686093
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 24.315,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.74,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.89,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.24479356661960658,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

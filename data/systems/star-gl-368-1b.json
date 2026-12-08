@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-368-1b",
+ "name": "Gl 368.1B",
+ "aliases": [],
+ "cross_references": [
+  "gl:368.1b"
+ ],
+ "position_pc": {
+  "value": [
+   -13.380689,
+   8.625053,
+   -20.832957
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 85.516,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.009488553267278009,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

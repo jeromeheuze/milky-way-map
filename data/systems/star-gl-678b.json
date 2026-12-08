@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-678b",
+ "name": "Gl 678B",
+ "aliases": [],
+ "cross_references": [
+  "gl:678b"
+ ],
+ "position_pc": {
+  "value": [
+   -2.118168,
+   -16.303767,
+   -0.305548
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 53.644,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.2,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "G8 IV-V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.7798301105232583,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

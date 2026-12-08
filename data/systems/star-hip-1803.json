@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-1803",
+ "name": "9 Ceti",
+ "aliases": [],
+ "cross_references": [
+  "hip:1803",
+  "hd:1835",
+  "gl:17.3"
+ ],
+ "position_pc": {
+  "value": [
+   20.290476,
+   2.030904,
+   -4.412393
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 68.049,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.39,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.659,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.0539014450691597,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

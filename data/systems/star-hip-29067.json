@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-29067",
+ "name": "Gl 226.2",
+ "aliases": [],
+ "cross_references": [
+  "hip:29067",
+  "gl:226.2"
+ ],
+ "position_pc": {
+  "value": [
+   -0.317036,
+   9.169504,
+   22.682452
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 79.803,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.75,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.25,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K8",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.06564475019516991,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

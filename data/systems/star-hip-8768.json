@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-8768",
+ "name": "Gl 79",
+ "aliases": [],
+ "cross_references": [
+  "hip:8768",
+  "hd:11507",
+  "gl:79"
+ ],
+ "position_pc": {
+  "value": [
+   8.965111,
+   4.808034,
+   -4.20026
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 35.896,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.89,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.424,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5/M0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.029322432823031125,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

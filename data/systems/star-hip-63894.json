@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-63894",
+ "name": "Gl 498",
+ "aliases": [],
+ "cross_references": [
+  "hip:63894",
+  "hd:113827",
+  "gl:498"
+ ],
+ "position_pc": {
+  "value": [
+   -13.941173,
+   -4.109069,
+   17.000406
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 72.949,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.26,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.168,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.08613903457724274,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

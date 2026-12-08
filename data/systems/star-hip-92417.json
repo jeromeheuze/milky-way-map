@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-92417",
+ "name": "Gl 730",
+ "aliases": [],
+ "cross_references": [
+  "hip:92417",
+  "gl:730"
+ ],
+ "position_pc": {
+  "value": [
+   4.59184,
+   -20.706514,
+   1.144255
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 69.277,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.73,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.446,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.020063190647905727,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-67308",
+ "name": "GJ 1177A",
+ "aliases": [],
+ "cross_references": [
+  "hip:67308",
+  "hd:120036",
+  "gl:1177a"
+ ],
+ "position_pc": {
+  "value": [
+   -10.904945,
+   -5.538541,
+   -7.770915
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 47.262,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.13,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.322,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5/M1V+K5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.10232929922807536,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

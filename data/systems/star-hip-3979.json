@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-3979",
+ "name": "HIP 3979",
+ "aliases": [],
+ "cross_references": [
+  "hip:3979",
+  "hd:4915"
+ ],
+ "position_pc": {
+  "value": [
+   20.903818,
+   4.747389,
+   -1.890226
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 70.187,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.98,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.663,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.651028498434861,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

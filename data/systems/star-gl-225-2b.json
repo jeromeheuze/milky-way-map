@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-225-2b",
+ "name": "Gl 225.2B",
+ "aliases": [],
+ "cross_references": [
+  "gl:225.2b"
+ ],
+ "position_pc": {
+  "value": [
+   -0.018552,
+   12.824058,
+   -7.714427
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 48.811,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.1,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.0446683592150963,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

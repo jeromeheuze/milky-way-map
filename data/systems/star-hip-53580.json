@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-53580",
+ "name": "Gl 406.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:53580",
+  "gl:406.1"
+ ],
+ "position_pc": {
+  "value": [
+   -7.66316,
+   2.138337,
+   21.388926
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 74.431,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.28,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.352,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.035059038393261265,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

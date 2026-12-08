@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-84862",
+ "name": "72 Herculis",
+ "aliases": [],
+ "cross_references": [
+  "hip:84862",
+  "hd:157214",
+  "gl:672"
+ ],
+ "position_pc": {
+  "value": [
+   -2.064569,
+   -11.909033,
+   7.690492
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 46.727,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.38,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.619,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.2600854590882373,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

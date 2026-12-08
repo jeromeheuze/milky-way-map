@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-114416",
+ "name": "GJ 1280",
+ "aliases": [],
+ "cross_references": [
+  "hip:114416",
+  "hd:218572",
+  "gl:1280"
+ ],
+ "position_pc": {
+  "value": [
+   7.383266,
+   -1.625247,
+   -19.530235
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 68.305,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.7,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.004,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.1264736347471151,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

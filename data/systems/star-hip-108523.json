@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-108523",
+ "name": "GJ 4245",
+ "aliases": [],
+ "cross_references": [
+  "hip:108523",
+  "gl:4245"
+ ],
+ "position_pc": {
+  "value": [
+   17.093544,
+   -9.954844,
+   -21.037481
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 94.183,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.87,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.653,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M4",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.012977767816857807,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-118281",
+ "name": "GJ 4384A",
+ "aliases": [],
+ "cross_references": [
+  "hip:118281",
+  "hd:224635",
+  "gl:4384a"
+ ],
+ "position_pc": {
+  "value": [
+   24.058963,
+   -0.053726,
+   16.059864
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 94.347,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.81,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.539,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F8",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 3.4578010353230573,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

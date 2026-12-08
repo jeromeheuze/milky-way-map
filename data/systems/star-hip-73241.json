@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-73241",
+ "name": "Gl 570.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:73241",
+  "hd:131923",
+  "gl:570.1"
+ ],
+ "position_pc": {
+  "value": [
+   -11.183686,
+   -11.004257,
+   -17.962086
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 77.786,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.34,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.708,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.44145138575821,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

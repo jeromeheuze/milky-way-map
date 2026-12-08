@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-99720",
+ "name": "HIP 99720",
+ "aliases": [],
+ "cross_references": [
+  "hip:99720",
+  "hd:192249"
+ ],
+ "position_pc": {
+  "value": [
+   15.540667,
+   -23.459468,
+   -2.381712
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 92.109,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.52,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.585,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F8",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.10804383723712296,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

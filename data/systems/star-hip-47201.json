@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-47201",
+ "name": "GJ 1127",
+ "aliases": [],
+ "cross_references": [
+  "hip:47201",
+  "gl:1127"
+ ],
+ "position_pc": {
+  "value": [
+   -16.440076,
+   11.814587,
+   8.466241
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 71.573,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.43,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.273,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0V:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.07092510705558537,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

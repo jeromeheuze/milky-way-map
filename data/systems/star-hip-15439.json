@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-15439",
+ "name": "HIP 15439",
+ "aliases": [],
+ "cross_references": [
+  "hip:15439"
+ ],
+ "position_pc": {
+  "value": [
+   10.489778,
+   12.387809,
+   -11.964536
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 65.771,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.84,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.54,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.006504291550788008,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

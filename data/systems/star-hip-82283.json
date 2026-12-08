@@ -1,0 +1,40 @@
+{
+ "id": "star:hip-82283",
+ "name": "GJ 3973",
+ "aliases": [],
+ "cross_references": [
+  "hip:82283",
+  "gl:3973"
+ ],
+ "position_pc": {
+  "value": [
+   -5.365836,
+   -16.704106,
+   -4.944484
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 59.452,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.89,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.468,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.012752637064597295,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

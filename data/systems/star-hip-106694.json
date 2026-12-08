@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-106694",
+ "name": "Gl 834A",
+ "aliases": [],
+ "cross_references": [
+  "hip:106694",
+  "gl:834a"
+ ],
+ "position_pc": {
+  "value": [
+   13.100184,
+   -9.461811,
+   13.300184
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 68.262,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.17,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.433,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0...",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.03262871721430846,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

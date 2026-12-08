@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-561-1b",
+ "name": "Gl 561.1B",
+ "aliases": [],
+ "cross_references": [
+  "gl:561.1b"
+ ],
+ "position_pc": {
+  "value": [
+   -20.5797,
+   -18.209274,
+   -13.074665
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 99.256,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.14,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "dF9",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.1240871934697299,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

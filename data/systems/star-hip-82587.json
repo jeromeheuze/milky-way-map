@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-82587",
+ "name": "53 Herculis",
+ "aliases": [],
+ "cross_references": [
+  "hip:82587",
+  "hd:152598"
+ ],
+ "position_pc": {
+  "value": [
+   -7.160243,
+   -23.778713,
+   15.338404
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 95.2,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.34,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.319,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 5.425003216311501,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3405b",
+ "name": "GJ 3405B",
+ "aliases": [],
+ "cross_references": [
+  "gl:3405b"
+ ],
+ "position_pc": {
+  "value": [
+   -2.857396,
+   15.330291,
+   0.97882
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 50.962,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.33,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0009899197750806,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

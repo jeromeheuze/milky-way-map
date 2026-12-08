@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-80008",
+ "name": "GJ 9557A",
+ "aliases": [],
+ "cross_references": [
+  "hip:80008",
+  "hd:147365",
+  "gl:9557a"
+ ],
+ "position_pc": {
+  "value": [
+   -8.582573,
+   -18.388426,
+   16.852484
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 86.035,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.48,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.41,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F3IV-V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 3.894036338797171,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

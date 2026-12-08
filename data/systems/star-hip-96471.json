@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-96471",
+ "name": "Gl 764.1A",
+ "aliases": [],
+ "cross_references": [
+  "hip:96471",
+  "hd:184860",
+  "gl:764.1a"
+ ],
+ "position_pc": {
+  "value": [
+   11.240924,
+   -25.02368,
+   -5.056307
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 90.978,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.38,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.011,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.30143938842794665,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

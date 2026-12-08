@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-15095",
+ "name": "Gl 131",
+ "aliases": [],
+ "cross_references": [
+  "hip:15095",
+  "hd:20280",
+  "gl:131"
+ ],
+ "position_pc": {
+  "value": [
+   11.330329,
+   12.890659,
+   -8.536727
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 62.518,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.17,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.235,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0687384919590323,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

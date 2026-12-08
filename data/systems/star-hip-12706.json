@@ -1,0 +1,50 @@
+{
+ "id": "star:hip-12706",
+ "name": "Kaffaljidhma",
+ "aliases": [
+  "Gamma Ceti A",
+  "86 Ceti A",
+  "Gamma Ceti",
+  "86 Ceti"
+ ],
+ "cross_references": [
+  "hip:12706",
+  "hd:16970",
+  "gl:106.1a"
+ ],
+ "position_pc": {
+  "value": [
+   18.440324,
+   15.931398,
+   1.377729
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 79.609,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 3.47,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.093,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "A3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 21.242224773886967,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

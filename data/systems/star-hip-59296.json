@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-59296",
+ "name": "Gl 456.1A",
+ "aliases": [],
+ "cross_references": [
+  "hip:59296",
+  "hd:105671",
+  "gl:456.1a"
+ ],
+ "position_pc": {
+  "value": [
+   -13.666537,
+   -0.591697,
+   -14.268867
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 64.471,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.46,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.137,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.14060475241299128,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

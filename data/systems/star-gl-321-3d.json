@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-321-3d",
+ "name": "Gl 321.3D",
+ "aliases": [],
+ "cross_references": [
+  "gl:321.3d"
+ ],
+ "position_pc": {
+  "value": [
+   -9.307446,
+   10.63041,
+   -19.954033
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 79.745,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.5,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.002072048897759003,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

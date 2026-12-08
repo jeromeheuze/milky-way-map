@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-22596",
+ "name": "GJ 9168",
+ "aliases": [],
+ "cross_references": [
+  "hip:22596",
+  "hd:30649",
+  "gl:9168"
+ ],
+ "position_pc": {
+  "value": [
+   6.172784,
+   20.104257,
+   21.652009
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 98.447,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.94,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.586,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G1V-VI",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.3292295883156824,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

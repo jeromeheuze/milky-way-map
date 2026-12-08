@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-36439",
+ "name": "22 Lyncis",
+ "aliases": [],
+ "cross_references": [
+  "hip:36439",
+  "hd:58855",
+  "gl:9234"
+ ],
+ "position_pc": {
+  "value": [
+   -5.008642,
+   12.101997,
+   15.429016
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 66.01,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.35,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.47,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F6V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.5846396357698422,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-10531",
+ "name": "Gl 90",
+ "aliases": [],
+ "cross_references": [
+  "hip:10531",
+  "hd:13579",
+  "gl:90"
+ ],
+ "position_pc": {
+  "value": [
+   5.856981,
+   3.939779,
+   17.187347
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 60.601,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.13,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.92,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.42266861426560276,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

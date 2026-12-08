@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-3770",
+ "name": "GJ 3770",
+ "aliases": [],
+ "cross_references": [
+  "gl:3770"
+ ],
+ "position_pc": {
+  "value": [
+   -9.497656,
+   -3.128759,
+   -10.901162
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 48.248,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 17.05,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.4,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "DC9+",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.88403150313e-05,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

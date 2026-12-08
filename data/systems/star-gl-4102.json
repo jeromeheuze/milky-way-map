@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-4102",
+ "name": "GJ 4102",
+ "aliases": [],
+ "cross_references": [
+  "gl:4102"
+ ],
+ "position_pc": {
+  "value": [
+   0.70374,
+   -1.92993,
+   -15.739513
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 51.771,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.7,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M3.5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.001824735830762581,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-45737",
+ "name": "Gl 340.2",
+ "aliases": [],
+ "cross_references": [
+  "hip:45737",
+  "hd:80367",
+  "gl:340.2"
+ ],
+ "position_pc": {
+  "value": [
+   -21.516415,
+   18.139072,
+   0.440649
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 91.797,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.15,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.86,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.37914034418330617,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

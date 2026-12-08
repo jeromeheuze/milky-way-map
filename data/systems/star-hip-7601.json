@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-7601",
+ "name": "Gl 67.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:7601",
+  "hd:10800",
+  "gl:67.1"
+ ],
+ "position_pc": {
+  "value": [
+   3.047844,
+   1.387795,
+   -27.176786
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 89.309,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.88,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.62,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.902685610499052,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3898",
+ "name": "GJ 3898",
+ "aliases": [],
+ "cross_references": [
+  "gl:3898"
+ ],
+ "position_pc": {
+  "value": [
+   -6.467731,
+   -7.222867,
+   9.944859
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 45.3,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.35,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.000767714953769,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

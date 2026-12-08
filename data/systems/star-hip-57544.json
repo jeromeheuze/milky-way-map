@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-57544",
+ "name": "Gl 445",
+ "aliases": [],
+ "cross_references": [
+  "hip:57544",
+  "gl:445"
+ ],
+ "position_pc": {
+  "value": [
+   -1.047725,
+   0.056332,
+   5.246711
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 17.455,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.8,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.572,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M4",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0011934383792107956,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

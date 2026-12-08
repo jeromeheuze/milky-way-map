@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-4348",
+ "name": "GJ 4348",
+ "aliases": [],
+ "cross_references": [
+  "gl:4348"
+ ],
+ "position_pc": {
+  "value": [
+   12.90064,
+   -1.338052,
+   -14.705405
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 63.952,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.37,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.44,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.0037739835253658574,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-59496",
+ "name": "Gl 457",
+ "aliases": [],
+ "cross_references": [
+  "hip:59496",
+  "hd:238087",
+  "gl:457"
+ ],
+ "position_pc": {
+  "value": [
+   -14.437474,
+   -0.762131,
+   23.991629
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 91.36,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.05,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.277,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0652829844158614,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

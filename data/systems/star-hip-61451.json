@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-61451",
+ "name": "GJ 1161A",
+ "aliases": [],
+ "cross_references": [
+  "hip:61451",
+  "hd:109524",
+  "gl:1161a"
+ ],
+ "position_pc": {
+  "value": [
+   -17.366113,
+   -2.716295,
+   -12.253823
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 69.886,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.84,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.024,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K4V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.29241523778433354,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

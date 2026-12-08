@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3225",
+ "name": "GJ 3225",
+ "aliases": [],
+ "cross_references": [
+  "gl:3225"
+ ],
+ "position_pc": {
+  "value": [
+   9.755489,
+   12.346393,
+   5.49326
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 54.36,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 14.96,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0002509573963703,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

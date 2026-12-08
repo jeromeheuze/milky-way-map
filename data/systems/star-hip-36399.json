@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-36399",
+ "name": "GJ 3443",
+ "aliases": [],
+ "cross_references": [
+  "hip:36399",
+  "hd:59380",
+  "gl:3443"
+ ],
+ "position_pc": {
+  "value": [
+   -10.271744,
+   24.974509,
+   -3.579727
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 88.847,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.86,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.487,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F8V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.926846862378787,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

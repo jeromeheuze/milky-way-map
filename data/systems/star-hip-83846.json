@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-83846",
+ "name": "Gl 654.3",
+ "aliases": [],
+ "cross_references": [
+  "hip:83846",
+  "hd:154590",
+  "gl:654.3"
+ ],
+ "position_pc": {
+  "value": [
+   -4.344072,
+   -18.861894,
+   -17.259801
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 84.584,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.3,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.051,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.2802850927646687,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-66222",
+ "name": "GJ 1172",
+ "aliases": [],
+ "cross_references": [
+  "hip:66222",
+  "gl:1172"
+ ],
+ "position_pc": {
+  "value": [
+   -19.475552,
+   -8.504447,
+   1.735012
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 69.543,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.95,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.385,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0.5V:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.04145720317867258,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

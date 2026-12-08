@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-97295",
+ "name": "17 Cygni A",
+ "aliases": [
+  "17 Cygni"
+ ],
+ "cross_references": [
+  "hip:97295",
+  "hd:187013",
+  "gl:767.1a"
+ ],
+ "position_pc": {
+  "value": [
+   7.908325,
+   -15.787971,
+   11.788652
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 69.248,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.476,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 3.9264493539959964,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

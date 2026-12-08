@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-59750",
+ "name": "HIP 59750",
+ "aliases": [],
+ "cross_references": [
+  "hip:59750",
+  "hd:106516"
+ ],
+ "position_pc": {
+  "value": [
+   -21.942219,
+   -1.455089,
+   -4.001252
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 72.901,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.11,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.47,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.5660297206860476,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

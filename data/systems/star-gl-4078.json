@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-4078",
+ "name": "GJ 4078",
+ "aliases": [],
+ "cross_references": [
+  "gl:4078"
+ ],
+ "position_pc": {
+  "value": [
+   1.283731,
+   -5.841749,
+   -9.363896
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 36.24,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.7,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0008945404837789,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

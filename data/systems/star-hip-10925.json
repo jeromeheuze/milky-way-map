@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-10925",
+ "name": "GJ 3154",
+ "aliases": [],
+ "cross_references": [
+  "hip:10925",
+  "hd:14629",
+  "gl:3154"
+ ],
+ "position_pc": {
+  "value": [
+   16.093842,
+   11.344068,
+   -15.963922
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 82.676,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.67,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.031,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K3/K4V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.19054607179632457,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

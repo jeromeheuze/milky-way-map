@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-9836b",
+ "name": "GJ 9836B",
+ "aliases": [],
+ "cross_references": [
+  "gl:9836b"
+ ],
+ "position_pc": {
+  "value": [
+   24.312365,
+   -1.836058,
+   -6.326016
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 82.155,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.02199885109049248,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

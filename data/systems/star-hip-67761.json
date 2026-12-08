@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-67761",
+ "name": "HIP 67761",
+ "aliases": [],
+ "cross_references": [
+  "hip:67761"
+ ],
+ "position_pc": {
+  "value": [
+   -19.482146,
+   -10.456209,
+   -7.328721
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 75.974,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.79,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.496,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.009086570489581454,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3265",
+ "name": "GJ 3265",
+ "aliases": [],
+ "cross_references": [
+  "gl:3265"
+ ],
+ "position_pc": {
+  "value": [
+   6.89811,
+   13.424658,
+   17.692567
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 75.85,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.45,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M3.5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.001964264645879852,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

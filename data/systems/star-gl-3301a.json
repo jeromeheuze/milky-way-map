@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3301a",
+ "name": "GJ 3301A",
+ "aliases": [],
+ "cross_references": [
+  "gl:3301a"
+ ],
+ "position_pc": {
+  "value": [
+   7.980064,
+   20.767181,
+   6.595384
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 75.674,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.2,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "K",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.015531020752328458,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-49091",
+ "name": "Gl 377",
+ "aliases": [],
+ "cross_references": [
+  "hip:49091",
+  "gl:377"
+ ],
+ "position_pc": {
+  "value": [
+   -12.205047,
+   6.963117,
+   -8.240791
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 53.129,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.43,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.485,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M4",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.006194410750767818,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

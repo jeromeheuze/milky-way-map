@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-2941",
+ "name": "Gl 25A",
+ "aliases": [],
+ "cross_references": [
+  "hip:2941",
+  "hd:3443",
+  "gl:25a"
+ ],
+ "position_pc": {
+  "value": [
+   13.799451,
+   2.268712,
+   -6.452147
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 50.232,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.57,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.715,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K1V+...",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.2223624492787322,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

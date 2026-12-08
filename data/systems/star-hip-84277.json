@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-84277",
+ "name": "GJ 1212",
+ "aliases": [],
+ "cross_references": [
+  "hip:84277",
+  "gl:1212"
+ ],
+ "position_pc": {
+  "value": [
+   -3.718285,
+   -18.144041,
+   -2.741822
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 61.067,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.548,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M1V:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.004839494493016622,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

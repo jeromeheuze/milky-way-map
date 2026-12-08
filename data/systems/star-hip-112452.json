@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-112452",
+ "name": "GJ 4293",
+ "aliases": [],
+ "cross_references": [
+  "hip:112452",
+  "gl:4293"
+ ],
+ "position_pc": {
+  "value": [
+   10.690338,
+   -3.537967,
+   -22.390588
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 81.744,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.51,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.633,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M3",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.013614446824659484,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

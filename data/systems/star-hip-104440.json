@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-104440",
+ "name": "Gl 818.1A",
+ "aliases": [],
+ "cross_references": [
+  "hip:104440",
+  "hd:200525",
+  "gl:818.1a"
+ ],
+ "position_pc": {
+  "value": [
+   4.208227,
+   -3.877326,
+   -18.920359
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 64.471,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.67,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.59,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G3IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.8365383433483453,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-48899",
+ "name": "HIP 48899",
+ "aliases": [],
+ "cross_references": [
+  "hip:48899"
+ ],
+ "position_pc": {
+  "value": [
+   -10.20767,
+   5.982773,
+   27.94766
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 98.985,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.38,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.322,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.05654575406876208,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

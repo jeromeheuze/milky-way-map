@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-1033",
+ "name": "GJ 1033",
+ "aliases": [],
+ "cross_references": [
+  "gl:1033"
+ ],
+ "position_pc": {
+  "value": [
+   14.101712,
+   4.678785,
+   -6.276568
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 52.606,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 14.16,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.58,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.000491133999647,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

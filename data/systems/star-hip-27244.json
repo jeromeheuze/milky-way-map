@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-27244",
+ "name": "HIP 27244",
+ "aliases": [],
+ "cross_references": [
+  "hip:27244",
+  "hd:38973"
+ ],
+ "position_pc": {
+  "value": [
+   0.995675,
+   16.84167,
+   -22.5679
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 91.901,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.63,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.594,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.5402811480716134,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

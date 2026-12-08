@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-4927",
+ "name": "GJ 1026A",
+ "aliases": [],
+ "cross_references": [
+  "hip:4927",
+  "gl:1026a"
+ ],
+ "position_pc": {
+  "value": [
+   14.663841,
+   4.151931,
+   5.576508
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 52.93,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.36,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.59,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.006552393940159816,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

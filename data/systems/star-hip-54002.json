@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-54002",
+ "name": "HIP 54002",
+ "aliases": [],
+ "cross_references": [
+  "hip:54002",
+  "hd:95743"
+ ],
+ "position_pc": {
+  "value": [
+   -27.886628,
+   7.103638,
+   -4.728096
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 95.117,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.03,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.971,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.18096725547887912,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

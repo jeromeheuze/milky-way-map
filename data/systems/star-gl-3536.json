@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3536",
+ "name": "GJ 3536",
+ "aliases": [],
+ "cross_references": [
+  "gl:3536"
+ ],
+ "position_pc": {
+  "value": [
+   -1.965494,
+   1.696378,
+   25.50774
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 83.63,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.92,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.009772372209558101,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

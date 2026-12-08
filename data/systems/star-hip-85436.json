@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-85436",
+ "name": "HIP 85436",
+ "aliases": [],
+ "cross_references": [
+  "hip:85436",
+  "hd:158332"
+ ],
+ "position_pc": {
+  "value": [
+   -3.80478,
+   -26.714018,
+   13.627422
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 98.596,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.69,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.82,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K1IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.6680362046792463,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-21571",
+ "name": "HIP 21571",
+ "aliases": [],
+ "cross_references": [
+  "hip:21571",
+  "hd:29021"
+ ],
+ "position_pc": {
+  "value": [
+   5.195751,
+   13.872736,
+   26.372199
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 98.656,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.76,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.71,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.6269024974761648,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

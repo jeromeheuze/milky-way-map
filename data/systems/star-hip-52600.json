@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-52600",
+ "name": "Gl 400A",
+ "aliases": [],
+ "cross_references": [
+  "hip:52600",
+  "gl:400a"
+ ],
+ "position_pc": {
+  "value": [
+   -10.316481,
+   3.484004,
+   8.665069
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 45.388,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.16,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.416,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.03657631930094519,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

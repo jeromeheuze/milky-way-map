@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-19911",
+ "name": "HIP 19911",
+ "aliases": [],
+ "cross_references": [
+  "hip:19911",
+  "hd:26990"
+ ],
+ "position_pc": {
+  "value": [
+   13.293011,
+   27.337887,
+   3.818368
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 99.926,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.5,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.661,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.817334817978071,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

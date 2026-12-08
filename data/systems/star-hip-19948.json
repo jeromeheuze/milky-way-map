@@ -1,0 +1,40 @@
+{
+ "id": "star:hip-19948",
+ "name": "GJ 2033",
+ "aliases": [],
+ "cross_references": [
+  "hip:19948",
+  "gl:2033"
+ ],
+ "position_pc": {
+  "value": [
+   9.082138,
+   18.765274,
+   -4.643329
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 69.662,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.91,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.512,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.017186996953977372,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

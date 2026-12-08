@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-107070",
+ "name": "HIP 107070",
+ "aliases": [],
+ "cross_references": [
+  "hip:107070",
+  "hd:206374"
+ ],
+ "position_pc": {
+  "value": [
+   19.7718,
+   -13.702992,
+   12.125625
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 87.866,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.45,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.686,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G8V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.6619116119411207,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

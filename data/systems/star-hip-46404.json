@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-46404",
+ "name": "Gl 344A",
+ "aliases": [],
+ "cross_references": [
+  "hip:46404",
+  "hd:81809",
+  "gl:344a"
+ ],
+ "position_pc": {
+  "value": [
+   -23.814305,
+   18.64267,
+   -3.216718
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 99.196,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.38,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.642,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 5.675446054085471,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

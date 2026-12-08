@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-70975",
+ "name": "Gl 553.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:70975",
+  "gl:553.1"
+ ],
+ "position_pc": {
+  "value": [
+   -8.356758,
+   -6.471623,
+   -2.3038
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 35.283,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.92,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.591,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M4",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.001739402139780303,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,48 @@
+{
+ "id": "star:hip-54872",
+ "name": "Zosma",
+ "aliases": [
+  "Delta Leonis",
+  "68 Leonis"
+ ],
+ "cross_references": [
+  "hip:54872",
+  "hd:97603",
+  "gl:419"
+ ],
+ "position_pc": {
+  "value": [
+   -16.442201,
+   3.337108,
+   6.280742
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 58.43,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 2.56,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.128,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "A4V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 26.448436268543603,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

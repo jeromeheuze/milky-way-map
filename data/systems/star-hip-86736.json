@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-86736",
+ "name": "58 Ophiuchi",
+ "aliases": [],
+ "cross_references": [
+  "hip:86736",
+  "hd:160915",
+  "gl:692"
+ ],
+ "position_pc": {
+  "value": [
+   -1.184939,
+   -16.360471,
+   -6.522104
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 57.574,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.86,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.469,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F6/F7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 3.087450475587446,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

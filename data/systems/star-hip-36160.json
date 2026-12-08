@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-36160",
+ "name": "HIP 36160",
+ "aliases": [],
+ "cross_references": [
+  "hip:36160",
+  "hd:59100"
+ ],
+ "position_pc": {
+  "value": [
+   -9.151497,
+   22.949901,
+   -16.863941
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 97.564,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.17,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.634,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.42033930323654944,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

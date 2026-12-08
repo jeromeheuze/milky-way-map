@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-41824",
+ "name": "GJ 2069A",
+ "aliases": [],
+ "cross_references": [
+  "hip:41824",
+  "gl:2069a"
+ ],
+ "position_pc": {
+  "value": [
+   -6.412664,
+   8.235479,
+   3.674523
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 36.091,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.9,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.85,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M5Ve",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0018535316234148105,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

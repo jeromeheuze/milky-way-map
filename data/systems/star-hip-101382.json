@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-101382",
+ "name": "Gl 793.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:101382",
+  "hd:195987",
+  "gl:793.1"
+ ],
+ "position_pc": {
+  "value": [
+   10.153317,
+   -12.895535,
+   14.725703
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 71.92,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.08,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.796,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G9V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.623447661105006,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

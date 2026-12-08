@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-55915",
+ "name": "GJ 3664",
+ "aliases": [],
+ "cross_references": [
+  "hip:55915",
+  "gl:3664"
+ ],
+ "position_pc": {
+  "value": [
+   -28.512347,
+   4.052473,
+   2.002016
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 94.156,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.65,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.4,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K7",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.03988411869090523,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

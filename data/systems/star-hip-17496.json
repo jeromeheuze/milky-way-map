@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-17496",
+ "name": "GJ 1063",
+ "aliases": [],
+ "cross_references": [
+  "hip:17496",
+  "gl:1063"
+ ],
+ "position_pc": {
+  "value": [
+   12.277382,
+   18.348756,
+   4.660484
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 73.591,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.13,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.179,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K8V:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0988097953941127,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3276",
+ "name": "GJ 3276",
+ "aliases": [],
+ "cross_references": [
+  "gl:3276"
+ ],
+ "position_pc": {
+  "value": [
+   9.491734,
+   20.886147,
+   6.369311
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 77.656,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 17.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 7.82708409591e-05,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

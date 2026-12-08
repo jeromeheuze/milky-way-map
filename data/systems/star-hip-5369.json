@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-5369",
+ "name": "Gl 53.2",
+ "aliases": [],
+ "cross_references": [
+  "hip:5369",
+  "gl:53.2"
+ ],
+ "position_pc": {
+  "value": [
+   25.603088,
+   7.909889,
+   8.316926
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 91.514,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.56,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.256,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K6",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.04092606597300105,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

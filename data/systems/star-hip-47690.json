@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-47690",
+ "name": "Gl 365",
+ "aliases": [],
+ "cross_references": [
+  "hip:47690",
+  "hd:84035",
+  "gl:365"
+ ],
+ "position_pc": {
+  "value": [
+   -11.082604,
+   7.515648,
+   12.35287
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 59.42,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.13,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.133,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.1618825362642106,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

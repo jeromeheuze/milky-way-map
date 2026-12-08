@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3639",
+ "name": "GJ 3639",
+ "aliases": [],
+ "cross_references": [
+  "gl:3639"
+ ],
+ "position_pc": {
+  "value": [
+   -15.24939,
+   3.861259,
+   11.705238
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 63.952,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.67,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0011397248040197474,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

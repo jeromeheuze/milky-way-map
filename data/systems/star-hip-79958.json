@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-79958",
+ "name": "HIP 79958",
+ "aliases": [],
+ "cross_references": [
+  "hip:79958",
+  "hd:146464"
+ ],
+ "position_pc": {
+  "value": [
+   -6.548679,
+   -13.926775,
+   -22.395994
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 88.629,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.25,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.062,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5III",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.12835121968394972,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

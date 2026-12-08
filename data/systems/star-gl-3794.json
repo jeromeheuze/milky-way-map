@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3794",
+ "name": "GJ 3794",
+ "aliases": [],
+ "cross_references": [
+  "gl:3794"
+ ],
+ "position_pc": {
+  "value": [
+   -19.990852,
+   -8.997335,
+   9.290108
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 77.656,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.66,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.004261868054241604,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

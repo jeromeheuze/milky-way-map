@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-36640",
+ "name": "GJ 3449A",
+ "aliases": [],
+ "cross_references": [
+  "hip:36640",
+  "hd:59984",
+  "gl:3449a"
+ ],
+ "position_pc": {
+  "value": [
+   -10.78824,
+   25.385917,
+   -4.310198
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 91.054,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.9,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.54,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.962101936052763,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

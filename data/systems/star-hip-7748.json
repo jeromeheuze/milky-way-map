@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-7748",
+ "name": "HIP 7748",
+ "aliases": [],
+ "cross_references": [
+  "hip:7748"
+ ],
+ "position_pc": {
+  "value": [
+   6.700648,
+   3.116108,
+   25.28579
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 85.921,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.81,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.148,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.07197803728026993,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

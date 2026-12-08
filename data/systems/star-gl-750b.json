@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-750b",
+ "name": "Gl 750B",
+ "aliases": [],
+ "cross_references": [
+  "gl:750b"
+ ],
+ "position_pc": {
+  "value": [
+   3.605054,
+   -10.363874,
+   -11.319962
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 51.42,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.1,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.01975149622060756,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

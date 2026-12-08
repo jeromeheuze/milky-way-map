@@ -1,6 +1,2 @@
 raw/
-# Kept local until the NASA Exoplanet Archive confirms redistribution is allowed.
-data/
-# Holds planet names from the archive, so it waits for the same answer.
-id-registry.json
 __pycache__/

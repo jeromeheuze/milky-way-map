@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-59000",
+ "name": "Gl 455.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:59000",
+  "hd:105065",
+  "gl:455.1"
+ ],
+ "position_pc": {
+  "value": [
+   -20.812267,
+   -0.530839,
+   -7.117904
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 71.762,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.99,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.336,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.04254024629440675,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

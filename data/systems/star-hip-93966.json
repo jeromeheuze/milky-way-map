@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-93966",
+ "name": "Gl 746",
+ "aliases": [],
+ "cross_references": [
+  "hip:93966",
+  "hd:178428",
+  "gl:746"
+ ],
+ "position_pc": {
+  "value": [
+   5.993085,
+   -19.616159,
+   6.213567
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 69.901,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.08,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.705,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.4791083881682072,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

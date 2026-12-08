@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-6414",
+ "name": "HIP 6414",
+ "aliases": [],
+ "cross_references": [
+  "hip:6414"
+ ],
+ "position_pc": {
+  "value": [
+   19.261042,
+   7.23826,
+   -13.47199
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 80.216,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.3,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.295,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.03995765566188052,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

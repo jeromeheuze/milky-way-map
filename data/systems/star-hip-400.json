@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-400",
+ "name": "GJ 3003",
+ "aliases": [],
+ "cross_references": [
+  "hip:400",
+  "hd:225261",
+  "gl:3003"
+ ],
+ "position_pc": {
+  "value": [
+   24.239722,
+   0.522425,
+   10.426465
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 86.08,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.82,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.755,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G9V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.45164790492911183,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

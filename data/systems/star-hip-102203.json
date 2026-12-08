@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-102203",
+ "name": "HIP 102203",
+ "aliases": [],
+ "cross_references": [
+  "hip:102203",
+  "hd:197210"
+ ],
+ "position_pc": {
+  "value": [
+   19.867821,
+   -23.161743,
+   -2.831507
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 99.956,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.61,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.711,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.7392647526562266,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-225-2c",
+ "name": "Gl 225.2C",
+ "aliases": [],
+ "cross_references": [
+  "gl:225.2c"
+ ],
+ "position_pc": {
+  "value": [
+   -0.018559,
+   12.828658,
+   -7.717196
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 48.811,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.3,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "K5 V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0933254300796991,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

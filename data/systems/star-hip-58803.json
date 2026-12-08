@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-58803",
+ "name": "GJ 3701",
+ "aliases": [],
+ "cross_references": [
+  "hip:58803",
+  "hd:104731",
+  "gl:3701"
+ ],
+ "position_pc": {
+  "value": [
+   -18.687552,
+   -0.298421,
+   -17.086639
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 82.592,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.15,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.417,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F6V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 4.866312560731987,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

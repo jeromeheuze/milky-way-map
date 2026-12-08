@@ -1,0 +1,48 @@
+{
+ "id": "star:hip-14879",
+ "name": "Dalim",
+ "aliases": [
+  "Alpha Fornacis A",
+  "Alpha Fornacis"
+ ],
+ "cross_references": [
+  "hip:14879",
+  "hd:20010",
+  "gl:127a"
+ ],
+ "position_pc": {
+  "value": [
+   8.329775,
+   9.25728,
+   -6.899408
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 46.435,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 3.8,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.543,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F8V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 5.330893422367013,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

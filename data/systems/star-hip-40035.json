@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-40035",
+ "name": "18 Puppis A",
+ "aliases": [
+  "18 Puppis"
+ ],
+ "cross_references": [
+  "hip:40035",
+  "hd:68146",
+  "gl:297.2a"
+ ],
+ "position_pc": {
+  "value": [
+   -11.73163,
+   18.297808,
+   -5.338482
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 72.998,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.53,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.488,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.6767018556258897,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

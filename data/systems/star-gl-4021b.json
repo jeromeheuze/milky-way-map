@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-4021b",
+ "name": "GJ 4021B",
+ "aliases": [],
+ "cross_references": [
+  "gl:4021b"
+ ],
+ "position_pc": {
+  "value": [
+   -1.090896,
+   -11.686538,
+   21.380287
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 79.55,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 14.7,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.000682967440808,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

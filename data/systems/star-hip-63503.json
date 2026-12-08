@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-63503",
+ "name": "78 Ursae Majoris",
+ "aliases": [],
+ "cross_references": [
+  "hip:63503",
+  "hd:113139"
+ ],
+ "position_pc": {
+  "value": [
+   -13.601724,
+   -3.690939,
+   21.18558
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 82.991,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.93,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.368,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 6.014506519775483,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

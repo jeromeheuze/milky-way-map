@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-32919",
+ "name": "Gl 249",
+ "aliases": [],
+ "cross_references": [
+  "hip:32919",
+  "hd:49601",
+  "gl:249"
+ ],
+ "position_pc": {
+  "value": [
+   -2.80262,
+   12.25165,
+   13.652328
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 60.523,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.95,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.232,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.07884969177453775,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

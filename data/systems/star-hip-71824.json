@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-71824",
+ "name": "HIP 71824",
+ "aliases": [],
+ "cross_references": [
+  "hip:71824"
+ ],
+ "position_pc": {
+  "value": [
+   -21.029119,
+   -17.889343,
+   3.12755
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 90.624,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.03,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.494,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.010365732567670047,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

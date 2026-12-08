@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-1014",
+ "name": "GJ 1014",
+ "aliases": [],
+ "cross_references": [
+  "gl:1014"
+ ],
+ "position_pc": {
+  "value": [
+   15.176218,
+   2.398174,
+   2.841095
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 50.962,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 15.32,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.89,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.0001583434123915,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

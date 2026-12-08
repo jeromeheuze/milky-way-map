@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-1837",
+ "name": "GJ 2004",
+ "aliases": [],
+ "cross_references": [
+  "hip:1837",
+  "hd:1910",
+  "gl:2004"
+ ],
+ "position_pc": {
+  "value": [
+   18.460733,
+   1.880543,
+   -12.127866
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 72.302,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.74,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.075,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K3/K4V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.13664696807404644,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-4065",
+ "name": "GJ 4065",
+ "aliases": [],
+ "cross_references": [
+  "gl:4065"
+ ],
+ "position_pc": {
+  "value": [
+   1.723552,
+   -10.783775,
+   2.643343
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 36.647,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.46,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M3.5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0011407750129221192,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

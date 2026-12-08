@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-44072",
+ "name": "Gl 330.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:44072",
+  "gl:330.1"
+ ],
+ "position_pc": {
+  "value": [
+   -13.754609,
+   13.919271,
+   7.334652
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 68.162,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.22,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.116,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.07805486914662375,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-29525",
+ "name": "Gl 230",
+ "aliases": [],
+ "cross_references": [
+  "hip:29525",
+  "hd:42807",
+  "gl:230"
+ ],
+ "position_pc": {
+  "value": [
+   -1.016205,
+   17.612983,
+   3.310314
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 58.545,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.43,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.663,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G8V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.7516228940182051,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

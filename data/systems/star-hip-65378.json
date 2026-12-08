@@ -1,0 +1,50 @@
+{
+ "id": "star:hip-65378",
+ "name": "Mizar",
+ "aliases": [
+  "Zeta Ursae Majoris A",
+  "79 Ursae Majoris A",
+  "Zeta Ursae Majoris",
+  "79 Ursae Majoris"
+ ],
+ "cross_references": [
+  "hip:65378",
+  "hd:116656",
+  "gl:3783a"
+ ],
+ "position_pc": {
+  "value": [
+   -14.115808,
+   -5.413302,
+   21.531272
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 85.808,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 2.23,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.057,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "A2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 77.33925780489973,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

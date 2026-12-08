@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3240b",
+ "name": "GJ 3240B",
+ "aliases": [],
+ "cross_references": [
+  "gl:3240b"
+ ],
+ "position_pc": {
+  "value": [
+   12.888954,
+   17.996033,
+   7.130912
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 75.85,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.29,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "g-k",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.00227614539314164,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

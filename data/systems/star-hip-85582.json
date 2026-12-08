@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-85582",
+ "name": "Gl 677A",
+ "aliases": [],
+ "cross_references": [
+  "hip:85582",
+  "gl:677a"
+ ],
+ "position_pc": {
+  "value": [
+   -2.761524,
+   -20.51537,
+   11.660231
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 77.49,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.99,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.143,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.12462351604865134,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-21832",
+ "name": "HIP 21832",
+ "aliases": [],
+ "cross_references": [
+  "hip:21832",
+  "hd:29587"
+ ],
+ "position_pc": {
+  "value": [
+   6.860145,
+   19.266932,
+   18.491602
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 89.925,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.29,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.633,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.8031561699226565,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

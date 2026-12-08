@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-94739",
+ "name": "Gl 750A",
+ "aliases": [],
+ "cross_references": [
+  "hip:94739",
+  "hd:179930",
+  "gl:750a"
+ ],
+ "position_pc": {
+  "value": [
+   3.680929,
+   -10.582772,
+   -11.558006
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 52.504,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.38,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.432,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K9V...",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.03995765566188052,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

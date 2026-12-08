@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-56809",
+ "name": "Gl 433.2A",
+ "aliases": [],
+ "cross_references": [
+  "hip:56809",
+  "hd:101177",
+  "gl:433.2a"
+ ],
+ "position_pc": {
+  "value": [
+   -16.338772,
+   1.519416,
+   16.471486
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 75.833,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.29,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.566,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.4348285182325882,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

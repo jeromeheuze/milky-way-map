@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-3185",
+ "name": "Gl 27.2",
+ "aliases": [],
+ "cross_references": [
+  "hip:3185",
+  "hd:3795",
+  "gl:27.2"
+ ],
+ "position_pc": {
+  "value": [
+   26.014694,
+   4.651118,
+   -11.658473
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 94.21,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.14,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.718,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G3/G5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.5421431362049387,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

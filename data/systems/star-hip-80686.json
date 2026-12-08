@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-80686",
+ "name": "Zeta Trianguli Australis",
+ "aliases": [],
+ "cross_references": [
+  "hip:80686",
+  "hd:147584",
+  "gl:624"
+ ],
+ "position_pc": {
+  "value": [
+   -1.604938,
+   -3.802618,
+   -11.392224
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 39.52,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.9,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.555,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F9V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.4021678337057588,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

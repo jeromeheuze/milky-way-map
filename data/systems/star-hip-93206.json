@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-93206",
+ "name": "Gl 739",
+ "aliases": [],
+ "cross_references": [
+  "hip:93206",
+  "gl:739"
+ ],
+ "position_pc": {
+  "value": [
+   2.393269,
+   -9.070282,
+   -10.519238
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 45.97,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.13,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.446,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M4",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0061094202490557204,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

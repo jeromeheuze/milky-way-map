@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-74234",
+ "name": "Gl 579.2B",
+ "aliases": [],
+ "cross_references": [
+  "hip:74234",
+  "hd:134440",
+  "gl:579.2b"
+ ],
+ "position_pc": {
+  "value": [
+   -18.420289,
+   -20.140316,
+   -8.065516
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 92.816,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.44,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.85,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0V:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.11814082519208875,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3757",
+ "name": "GJ 3757",
+ "aliases": [],
+ "cross_references": [
+  "gl:3757"
+ ],
+ "position_pc": {
+  "value": [
+   -18.419498,
+   -4.883823,
+   2.587283
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 62.722,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 16.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m+",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0001282330582656,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

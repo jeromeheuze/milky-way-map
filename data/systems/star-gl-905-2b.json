@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-905-2b",
+ "name": "Gl 905.2B",
+ "aliases": [],
+ "cross_references": [
+  "gl:905.2b"
+ ],
+ "position_pc": {
+  "value": [
+   13.989421,
+   -0.988114,
+   8.95052
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 54.26,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.9,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.15,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "DA4",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.001667247212551061,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-48659",
+ "name": "HIP 48659",
+ "aliases": [],
+ "cross_references": [
+  "hip:48659"
+ ],
+ "position_pc": {
+  "value": [
+   -8.613627,
+   5.206448,
+   -5.186264
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 36.929,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.04,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.635,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.0017060823890031225,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

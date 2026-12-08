@@ -1,0 +1,49 @@
+{
+ "id": "star:hip-77052",
+ "name": "Psi Serpentis A",
+ "aliases": [
+  "23 Serpentis A",
+  "Psi Serpentis",
+  "23 Serpentis"
+ ],
+ "cross_references": [
+  "hip:77052",
+  "hd:140538",
+  "gl:596.1a"
+ ],
+ "position_pc": {
+  "value": [
+   -8.187523,
+   -12.141967,
+   0.643281
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 47.81,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.86,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.684,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.847227414140596,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-34567",
+ "name": "HIP 34567",
+ "aliases": [],
+ "cross_references": [
+  "hip:34567",
+  "hd:54371"
+ ],
+ "position_pc": {
+  "value": [
+   -6.779706,
+   21.637431,
+   10.926572
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 82.093,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.09,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.7,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G8V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.8046370017397997,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

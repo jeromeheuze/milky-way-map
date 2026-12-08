@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-62406",
+ "name": "Gl 485",
+ "aliases": [],
+ "cross_references": [
+  "hip:62406",
+  "gl:485"
+ ],
+ "position_pc": {
+  "value": [
+   -23.733021,
+   -4.972707,
+   14.693219
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 92.474,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.86,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.274,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K4V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.07965260797837785,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

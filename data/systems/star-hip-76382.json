@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-76382",
+ "name": "Gl 593A",
+ "aliases": [],
+ "cross_references": [
+  "hip:76382",
+  "hd:139341",
+  "gl:593a"
+ ],
+ "position_pc": {
+  "value": [
+   -10.07042,
+   -13.865457,
+   14.278959
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 72.754,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.78,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.906,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.8410077540692327,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

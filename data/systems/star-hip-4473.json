@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-4473",
+ "name": "Gl 45",
+ "aliases": [],
+ "cross_references": [
+  "hip:4473",
+  "hd:5633",
+  "gl:45"
+ ],
+ "position_pc": {
+  "value": [
+   8.869515,
+   2.266133,
+   -17.39647
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 64.116,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.5,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.299,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.05335805618460333,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

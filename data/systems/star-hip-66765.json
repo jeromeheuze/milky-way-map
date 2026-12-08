@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-66765",
+ "name": "GJ 1175",
+ "aliases": [],
+ "cross_references": [
+  "hip:66765",
+  "hd:118972",
+  "gl:1175"
+ ],
+ "position_pc": {
+  "value": [
+   -11.671902,
+   -5.509155,
+   -8.858677
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 51.058,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.92,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.855,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K1V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.3640826637894007,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

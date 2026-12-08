@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-34392",
+ "name": "GJ 3425",
+ "aliases": [],
+ "cross_references": [
+  "hip:34392",
+  "gl:3425"
+ ],
+ "position_pc": {
+  "value": [
+   -1.990042,
+   6.525367,
+   16.23011
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 57.422,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.17,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.499,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.009187556016660617,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

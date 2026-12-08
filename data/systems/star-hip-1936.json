@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-1936",
+ "name": "Gl 18",
+ "aliases": [],
+ "cross_references": [
+  "hip:1936",
+  "hd:2025",
+  "gl:18"
+ ],
+ "position_pc": {
+  "value": [
+   16.142502,
+   1.727432,
+   -8.281533
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 59.442,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.92,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.94,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.19642646458798546,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

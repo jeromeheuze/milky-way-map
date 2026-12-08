@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-33955",
+ "name": "GJ 1094",
+ "aliases": [],
+ "cross_references": [
+  "hip:33955",
+  "hd:52919",
+  "gl:1094"
+ ],
+ "position_pc": {
+  "value": [
+   -4.949176,
+   17.632269,
+   -2.183524
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 60.154,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.38,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.078,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.13170431381998404,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

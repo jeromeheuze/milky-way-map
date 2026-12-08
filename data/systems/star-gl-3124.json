@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3124",
+ "name": "GJ 3124",
+ "aliases": [],
+ "cross_references": [
+  "gl:3124"
+ ],
+ "position_pc": {
+  "value": [
+   17.362246,
+   10.035963,
+   14.927555
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 81.539,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.93,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0014588142602753474,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

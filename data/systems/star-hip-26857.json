@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-26857",
+ "name": "Gl 213",
+ "aliases": [],
+ "cross_references": [
+  "hip:26857",
+  "gl:213"
+ ],
+ "position_pc": {
+  "value": [
+   0.44278,
+   5.674935,
+   1.260815
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 19.012,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.56,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.675,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0007033961712162,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

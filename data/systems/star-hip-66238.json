@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-66238",
+ "name": "GJ 9450",
+ "aliases": [],
+ "cross_references": [
+  "hip:66238",
+  "hd:117939",
+  "gl:9450"
+ ],
+ "position_pc": {
+  "value": [
+   -21.427773,
+   -9.377619,
+   -18.878161
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 98.033,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.29,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.669,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.9549925860214353,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

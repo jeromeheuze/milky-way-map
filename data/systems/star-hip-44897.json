@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-44897",
+ "name": "Gl 334.2",
+ "aliases": [],
+ "cross_references": [
+  "hip:44897",
+  "hd:78366",
+  "gl:334.2"
+ ],
+ "position_pc": {
+  "value": [
+   -11.691924,
+   10.821992,
+   10.69843
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 62.59,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.95,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.585,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F9V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.3365955165464416,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

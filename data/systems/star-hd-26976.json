@@ -1,0 +1,44 @@
+{
+ "id": "star:hd-26976",
+ "name": "Gl 166B",
+ "aliases": [],
+ "cross_references": [
+  "hd:26976",
+  "gl:166b"
+ ],
+ "position_pc": {
+  "value": [
+   2.203473,
+   4.486451,
+   -0.67203
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 16.453,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.52,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.03,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "DA4",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.003448259965526229,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-97767",
+ "name": "GJ 4126",
+ "aliases": [],
+ "cross_references": [
+  "hip:97767",
+  "hd:187923",
+  "gl:4126"
+ ],
+ "position_pc": {
+  "value": [
+   12.245128,
+   -23.015855,
+   5.364946
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 86.813,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.16,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.642,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.1203131167398497,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

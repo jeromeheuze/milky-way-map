@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-60965",
+ "name": "Algorab",
+ "aliases": [
+  "Delta Corvi",
+  "7 Corvi"
+ ],
+ "cross_references": [
+  "hip:60965",
+  "hd:108767"
+ ],
+ "position_pc": {
+  "value": [
+   -25.316094,
+   -3.317674,
+   -7.57057
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 86.859,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 2.94,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": -0.012,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "B9.5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 41.19077848677376,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

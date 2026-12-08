@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-96085",
+ "name": "GJ 1240",
+ "aliases": [],
+ "cross_references": [
+  "hip:96085",
+  "hd:183870",
+  "gl:1240"
+ ],
+ "position_pc": {
+  "value": [
+   6.762238,
+   -15.909264,
+   -3.446377
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 57.493,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.53,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.922,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.26326916742184897,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

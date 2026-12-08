@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-61792",
+ "name": "GJ 2096",
+ "aliases": [],
+ "cross_references": [
+  "hip:61792",
+  "hd:109952",
+  "gl:2096"
+ ],
+ "position_pc": {
+  "value": [
+   -5.468312,
+   -0.960571,
+   -25.773396
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 85.989,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.05,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.154,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.14521116175877413,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

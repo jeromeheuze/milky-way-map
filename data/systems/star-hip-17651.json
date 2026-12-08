@@ -1,0 +1,48 @@
+{
+ "id": "star:hip-17651",
+ "name": "Tau 6 Eridani",
+ "aliases": [
+  "Tau Eridani",
+  "27 Eridani"
+ ],
+ "cross_references": [
+  "hip:17651",
+  "hd:23754",
+  "gl:155"
+ ],
+ "position_pc": {
+  "value": [
+   8.889125,
+   13.538595,
+   -6.958253
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 57.493,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.22,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.434,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F3/F5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 5.551367774352111,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

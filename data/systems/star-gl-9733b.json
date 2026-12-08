@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-9733b",
+ "name": "GJ 9733B",
+ "aliases": [],
+ "cross_references": [
+  "gl:9733b"
+ ],
+ "position_pc": {
+  "value": [
+   10.881885,
+   -9.142213,
+   -19.172564
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 77.841,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.9,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "A7 V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.8621840810727011,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

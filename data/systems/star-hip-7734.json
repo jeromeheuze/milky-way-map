@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-7734",
+ "name": "HIP 7734",
+ "aliases": [],
+ "cross_references": [
+  "hip:7734",
+  "hd:10086"
+ ],
+ "position_pc": {
+  "value": [
+   13.495984,
+   6.264648,
+   15.342117
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 69.706,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.69,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.9111712330429192,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

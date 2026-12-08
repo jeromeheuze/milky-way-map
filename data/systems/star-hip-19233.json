@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-19233",
+ "name": "Gl 162.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:19233",
+  "hd:26491",
+  "gl:162.1"
+ ],
+ "position_pc": {
+  "value": [
+   4.849705,
+   9.05975,
+   -21.278304
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 77.069,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.37,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.636,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.3765753865094157,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

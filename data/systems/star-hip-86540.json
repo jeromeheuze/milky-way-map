@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-86540",
+ "name": "HIP 86540",
+ "aliases": [],
+ "cross_references": [
+  "hip:86540",
+  "hd:161897"
+ ],
+ "position_pc": {
+  "value": [
+   -0.746663,
+   -9.039173,
+   28.627392
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 97.945,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.72,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.7164732823911085,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

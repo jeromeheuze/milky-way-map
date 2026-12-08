@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-77518",
+ "name": "HIP 77518",
+ "aliases": [],
+ "cross_references": [
+  "hip:77518",
+  "hd:329879"
+ ],
+ "position_pc": {
+  "value": [
+   -9.857004,
+   -15.418739,
+   -20.047953
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 88.533,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.15,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.415,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.02224333998485111,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

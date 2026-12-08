@@ -1,0 +1,48 @@
+{
+ "id": "star:hip-71284",
+ "name": "Genghe",
+ "aliases": [
+  "Sigma Boötis",
+  "28 Boötis"
+ ],
+ "cross_references": [
+  "hip:71284",
+  "hd:128167",
+  "gl:557"
+ ],
+ "position_pc": {
+  "value": [
+   -10.732826,
+   -8.589414,
+   7.855332
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 51.64,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.47,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.364,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F3Vwvar",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 3.5579513055974274,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

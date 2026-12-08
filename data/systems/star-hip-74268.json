@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-74268",
+ "name": "HIP 74268",
+ "aliases": [],
+ "cross_references": [
+  "hip:74268",
+  "hd:134331"
+ ],
+ "position_pc": {
+  "value": [
+   -14.811908,
+   -16.262888,
+   -21.042876
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 99.287,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.01,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.619,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.267068224998548,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

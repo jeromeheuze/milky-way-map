@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3123",
+ "name": "GJ 3123",
+ "aliases": [],
+ "cross_references": [
+  "gl:3123"
+ ],
+ "position_pc": {
+  "value": [
+   15.254344,
+   8.810302,
+   16.869066
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 79.55,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.01,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0032389183499687726,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

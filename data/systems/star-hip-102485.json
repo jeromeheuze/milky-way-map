@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-102485",
+ "name": "Psi Capricorni",
+ "aliases": [
+  "16 Capricorni"
+ ],
+ "cross_references": [
+  "hip:102485",
+  "hd:197692",
+  "gl:805"
+ ],
+ "position_pc": {
+  "value": [
+   8.799322,
+   -9.937473,
+   -6.266031
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 47.873,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.13,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.426,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 4.180228289540324,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

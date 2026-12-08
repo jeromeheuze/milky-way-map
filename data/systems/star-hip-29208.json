@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-29208",
+ "name": "HIP 29208",
+ "aliases": [],
+ "cross_references": [
+  "hip:29208",
+  "hd:42182"
+ ],
+ "position_pc": {
+  "value": [
+   -1.199673,
+   28.627654,
+   2.84422
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 93.912,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.45,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.895,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.30088462766457247,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

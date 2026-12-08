@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-92403",
+ "name": "Ross 154",
+ "aliases": [],
+ "cross_references": [
+  "hip:92403",
+  "gl:729"
+ ],
+ "position_pc": {
+  "value": [
+   0.585883,
+   -2.652454,
+   -1.200123
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 9.686,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.37,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.51,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M3.5Ve",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0005465123745199,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-15366",
+ "name": "Gl 134",
+ "aliases": [],
+ "cross_references": [
+  "hip:15366",
+  "hd:275122",
+  "gl:134"
+ ],
+ "position_pc": {
+  "value": [
+   8.424485,
+   9.874675,
+   10.23339
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 53.91,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.29,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.449,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M1",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.018213776371047784,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

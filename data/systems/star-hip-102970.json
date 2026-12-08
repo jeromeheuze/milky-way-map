@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-102970",
+ "name": "GJ 1255-",
+ "aliases": [],
+ "cross_references": [
+  "hip:102970",
+  "hd:199476",
+  "gl:1255-"
+ ],
+ "position_pc": {
+  "value": [
+   5.42392,
+   -5.829224,
+   29.266539
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 98.925,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.81,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.685,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G8V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.602004863684459,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

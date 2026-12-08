@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-61481",
+ "name": "HIP 61481",
+ "aliases": [],
+ "cross_references": [
+  "hip:61481",
+  "hd:109647"
+ ],
+ "position_pc": {
+  "value": [
+   -16.684532,
+   -2.631736,
+   21.024061
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 87.96,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.52,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.95,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.24751413180743126,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

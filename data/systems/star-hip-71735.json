@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-71735",
+ "name": "HIP 71735",
+ "aliases": [],
+ "cross_references": [
+  "hip:71735",
+  "hd:128674"
+ ],
+ "position_pc": {
+  "value": [
+   -11.036101,
+   -9.299109,
+   -22.24772
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 86.491,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.39,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.672,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.6779536449241944,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

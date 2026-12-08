@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-42808",
+ "name": "Gl 320",
+ "aliases": [],
+ "cross_references": [
+  "hip:42808",
+  "hd:74576",
+  "gl:320"
+ ],
+ "position_pc": {
+  "value": [
+   -5.66967,
+   6.562556,
+   -6.993424
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 36.336,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.58,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.917,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.2523480772480574,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

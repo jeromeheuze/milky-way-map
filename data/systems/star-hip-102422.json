@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-102422",
+ "name": "Eta Cephei",
+ "aliases": [
+  "3 Cephei"
+ ],
+ "cross_references": [
+  "hip:102422",
+  "hd:198149",
+  "gl:807"
+ ],
+ "position_pc": {
+  "value": [
+   4.44524,
+   -5.055924,
+   12.575933
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 46.527,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 3.41,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.912,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 7.6630207227391915,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-1386",
+ "name": "GJ 3023",
+ "aliases": [],
+ "cross_references": [
+  "hip:1386",
+  "gl:3023"
+ ],
+ "position_pc": {
+  "value": [
+   20.198863,
+   1.531057,
+   11.313264
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 75.674,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.54,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.505,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.011355336278419368,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

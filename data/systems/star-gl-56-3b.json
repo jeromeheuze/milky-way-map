@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-56-3b",
+ "name": "Gl 56.3B",
+ "aliases": [],
+ "cross_references": [
+  "gl:56.3b"
+ ],
+ "position_pc": {
+  "value": [
+   26.038909,
+   9.305423,
+   -0.421733
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 90.198,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.7,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.41,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.034962300400270166,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

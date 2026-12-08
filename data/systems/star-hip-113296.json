@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-113296",
+ "name": "Gl 880",
+ "aliases": [],
+ "cross_references": [
+  "hip:113296",
+  "hd:216899",
+  "gl:880"
+ ],
+ "position_pc": {
+  "value": [
+   6.31155,
+   -1.792532,
+   1.950162
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 22.326,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.68,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.507,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.013765753865094156,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

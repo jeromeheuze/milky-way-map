@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-593b",
+ "name": "Gl 593B",
+ "aliases": [],
+ "cross_references": [
+  "gl:593b"
+ ],
+ "position_pc": {
+  "value": [
+   -9.847314,
+   -13.55703,
+   13.961611
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 71.136,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.377746109388219,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

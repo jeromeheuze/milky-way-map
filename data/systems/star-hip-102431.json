@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-102431",
+ "name": "GJ 9706",
+ "aliases": [],
+ "cross_references": [
+  "hip:102431",
+  "hd:198084",
+  "gl:9706"
+ ],
+ "position_pc": {
+  "value": [
+   9.664508,
+   -10.986162,
+   23.038483
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 89.017,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.52,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.535,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F8IV-V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 10.092528860766844,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

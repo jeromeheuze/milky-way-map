@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-1026b",
+ "name": "GJ 1026B",
+ "aliases": [],
+ "cross_references": [
+  "gl:1026b"
+ ],
+ "position_pc": {
+  "value": [
+   15.445735,
+   4.373378,
+   5.874326
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 55.753,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.4,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M3.5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.002789972997408261,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-40671",
+ "name": "Gl 301.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:40671",
+  "gl:301.1"
+ ],
+ "position_pc": {
+  "value": [
+   -11.075206,
+   16.087491,
+   11.551092
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 74.009,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.82,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.137,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K4V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.13292295883156824,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

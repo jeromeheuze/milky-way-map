@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-62333",
+ "name": "HIP 62333",
+ "aliases": [],
+ "cross_references": [
+  "hip:62333",
+  "hd:110971"
+ ],
+ "position_pc": {
+  "value": [
+   -15.813773,
+   -3.248531,
+   -25.786129
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 99.226,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.79,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.096,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K3/K4V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.2456970827636838,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

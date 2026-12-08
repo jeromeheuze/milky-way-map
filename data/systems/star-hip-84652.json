@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-84652",
+ "name": "GJ 4001",
+ "aliases": [],
+ "cross_references": [
+  "hip:84652",
+  "gl:4001"
+ ],
+ "position_pc": {
+  "value": [
+   -3.482345,
+   -18.956172,
+   -0.59945
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 62.892,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.59,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.44,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K7",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.018810485289187044,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

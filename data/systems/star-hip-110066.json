@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-110066",
+ "name": "GJ 4270",
+ "aliases": [],
+ "cross_references": [
+  "hip:110066",
+  "hd:211369",
+  "gl:4270"
+ ],
+ "position_pc": {
+  "value": [
+   15.016808,
+   -7.19025,
+   -18.918679
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 82.197,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.4,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.961,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.24143487297141508,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

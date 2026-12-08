@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-15360",
+ "name": "HIP 15360",
+ "aliases": [],
+ "cross_references": [
+  "hip:15360"
+ ],
+ "position_pc": {
+  "value": [
+   12.875359,
+   15.083948,
+   -11.636773
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 74.996,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.01,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.451,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.018163519311765113,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

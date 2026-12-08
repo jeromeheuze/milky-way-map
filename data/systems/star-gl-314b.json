@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-314b",
+ "name": "Gl 314B",
+ "aliases": [],
+ "cross_references": [
+  "gl:314b"
+ ],
+ "position_pc": {
+  "value": [
+   -11.763138,
+   14.126141,
+   -7.674575
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 64.971,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.8,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "K0 V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.6582638416409013,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

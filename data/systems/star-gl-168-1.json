@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-168-1",
+ "name": "Gl 168.1",
+ "aliases": [],
+ "cross_references": [
+  "gl:168.1"
+ ],
+ "position_pc": {
+  "value": [
+   5.568165,
+   12.241568,
+   4.757976
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 46.527,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 15.04,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.0001707654472814,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

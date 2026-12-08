@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-9791",
+ "name": "GJ 9791",
+ "aliases": [],
+ "cross_references": [
+  "gl:9791"
+ ],
+ "position_pc": {
+  "value": [
+   8.956318,
+   -3.324294,
+   -20.851484
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 74.807,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 14.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.001151330474155817,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

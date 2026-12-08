@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-825-4b",
+ "name": "Gl 825.4B",
+ "aliases": [],
+ "cross_references": [
+  "gl:825.4b"
+ ],
+ "position_pc": {
+  "value": [
+   12.842313,
+   -10.79912,
+   -8.312579
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 61.078,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "dG6",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.04413671434634397,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

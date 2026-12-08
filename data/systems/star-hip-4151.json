@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-4151",
+ "name": "Gl 41",
+ "aliases": [],
+ "cross_references": [
+  "hip:4151",
+  "hd:5015",
+  "gl:41"
+ ],
+ "position_pc": {
+  "value": [
+   8.810315,
+   2.077392,
+   16.413746
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 61.135,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.8,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.54,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F8V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 3.677900704223862,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

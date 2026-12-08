@@ -1,0 +1,40 @@
+{
+ "id": "star:hip-10312",
+ "name": "Gl 88",
+ "aliases": [],
+ "cross_references": [
+  "hip:10312",
+  "gl:88"
+ ],
+ "position_pc": {
+  "value": [
+   21.404556,
+   14.013446,
+   -8.158306
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 87.582,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.1,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.455,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.022803420720004162,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

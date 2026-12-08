@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-677",
+ "name": "Alpheratz",
+ "aliases": [
+  "Alpha Andromedae",
+  "21 Andromedae"
+ ],
+ "cross_references": [
+  "hip:677",
+  "hd:358"
+ ],
+ "position_pc": {
+  "value": [
+   25.974572,
+   0.951042,
+   14.461264
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 97.013,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 2.07,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": -0.038,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "B9p",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 114.49855346901883,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

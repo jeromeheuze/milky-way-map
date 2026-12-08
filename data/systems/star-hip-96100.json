@@ -1,0 +1,48 @@
+{
+ "id": "star:hip-96100",
+ "name": "Alsafi",
+ "aliases": [
+  "Sigma Draconis",
+  "61 Draconis"
+ ],
+ "cross_references": [
+  "hip:96100",
+  "hd:185144",
+  "gl:764"
+ ],
+ "position_pc": {
+  "value": [
+   0.784452,
+   -1.840016,
+   5.396152
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 18.769,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.67,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.786,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.39084089579240183,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

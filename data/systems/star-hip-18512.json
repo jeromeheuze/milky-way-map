@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-18512",
+ "name": "Gl 157A",
+ "aliases": [],
+ "cross_references": [
+  "hip:18512",
+  "hd:24916",
+  "gl:157a"
+ ],
+ "position_pc": {
+  "value": [
+   7.909894,
+   13.358713,
+   -0.314208
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 50.646,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.07,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.115,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K4V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.12427964384409144,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3702",
+ "name": "GJ 3702",
+ "aliases": [],
+ "cross_references": [
+  "gl:3702"
+ ],
+ "position_pc": {
+  "value": [
+   -13.521206,
+   -0.233962,
+   -8.790159
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 52.606,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 14.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M4.5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0005691149576288,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

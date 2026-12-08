@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-42916",
+ "name": "Gl 321.2",
+ "aliases": [],
+ "cross_references": [
+  "hip:42916",
+  "hd:74842",
+  "gl:321.2"
+ ],
+ "position_pc": {
+  "value": [
+   -12.243363,
+   13.991697,
+   -17.117055
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 82.425,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.2,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.743,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.7331620890272109,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

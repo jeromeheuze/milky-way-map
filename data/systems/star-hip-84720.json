@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-84720",
+ "name": "Gl 666A",
+ "aliases": [],
+ "cross_references": [
+  "hip:84720",
+  "hd:156274",
+  "gl:666a"
+ ],
+ "position_pc": {
+  "value": [
+   -1.073804,
+   -5.947684,
+   -6.399284
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 28.708,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.47,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.764,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.4377236379347655,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

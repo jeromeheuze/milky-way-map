@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-11759",
+ "name": "HIP 11759",
+ "aliases": [],
+ "cross_references": [
+  "hip:11759",
+  "hd:15767"
+ ],
+ "position_pc": {
+  "value": [
+   21.219567,
+   16.535026,
+   -7.345955
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 90.953,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.67,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.935,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.23056851369472864,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

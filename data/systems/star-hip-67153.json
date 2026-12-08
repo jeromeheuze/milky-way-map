@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-67153",
+ "name": "1 Centauri",
+ "aliases": [],
+ "cross_references": [
+  "hip:67153",
+  "hd:119756",
+  "gl:525.1"
+ ],
+ "position_pc": {
+  "value": [
+   -14.565089,
+   -7.237099,
+   -10.579613
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 63.282,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.23,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.39,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 6.661929002234552,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,40 @@
+{
+ "id": "star:hip-74926",
+ "name": "GJ 9518",
+ "aliases": [],
+ "cross_references": [
+  "hip:74926",
+  "gl:9518"
+ ],
+ "position_pc": {
+  "value": [
+   -15.387736,
+   -18.121998,
+   -8.01302
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 81.825,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.35,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.214,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.03970086781121838,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

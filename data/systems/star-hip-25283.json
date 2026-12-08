@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-25283",
+ "name": "HIP 25283",
+ "aliases": [],
+ "cross_references": [
+  "hip:25283",
+  "hd:35650"
+ ],
+ "position_pc": {
+  "value": [
+   2.159125,
+   13.828481,
+   -11.321489
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 58.714,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.08,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.248,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0658870404334073,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

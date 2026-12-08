@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-85340",
+ "name": "44 Ophiuchi",
+ "aliases": [],
+ "cross_references": [
+  "hip:85340",
+  "hd:157792",
+  "gl:673.1"
+ ],
+ "position_pc": {
+  "value": [
+   -3.40098,
+   -23.010733,
+   -10.441731
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 83.161,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.16,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.283,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "A3IV:m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 12.268741046383399,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

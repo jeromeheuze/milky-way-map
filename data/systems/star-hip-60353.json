@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-60353",
+ "name": "17 Virginis",
+ "aliases": [],
+ "cross_references": [
+  "hip:60353",
+  "hd:107705"
+ ],
+ "position_pc": {
+  "value": [
+   -29.650155,
+   -2.924725,
+   2.766766
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 97.593,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.46,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.567,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F8V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.032357010936221,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

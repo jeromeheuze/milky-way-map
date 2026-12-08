@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-12828",
+ "name": "Mu Ceti",
+ "aliases": [
+  "87 Ceti"
+ ],
+ "cross_references": [
+  "hip:12828",
+  "hd:17094",
+  "gl:9099"
+ ],
+ "position_pc": {
+  "value": [
+   19.080598,
+   16.72475,
+   4.526074
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 84.061,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.27,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.311,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F1III-IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 11.334438229710342,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

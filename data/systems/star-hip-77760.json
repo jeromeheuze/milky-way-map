@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-77760",
+ "name": "Chi Herculis",
+ "aliases": [
+  "1 Herculis"
+ ],
+ "cross_references": [
+  "hip:77760",
+  "hd:142373",
+  "gl:602"
+ ],
+ "position_pc": {
+  "value": [
+   -6.184702,
+   -9.962833,
+   10.727031
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 51.837,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.563,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F9V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 3.179801427691526,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

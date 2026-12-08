@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-13772",
+ "name": "Gl 120.1A",
+ "aliases": [],
+ "cross_references": [
+  "hip:13772",
+  "hd:18455",
+  "gl:120.1a"
+ ],
+ "position_pc": {
+  "value": [
+   14.573986,
+   14.227768,
+   -9.484275
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 73.277,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.33,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.863,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K1/K2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.5142804319487918,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

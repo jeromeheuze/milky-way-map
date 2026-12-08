@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-325b",
+ "name": "Gl 325B",
+ "aliases": [],
+ "cross_references": [
+  "gl:325b"
+ ],
+ "position_pc": {
+  "value": [
+   -2.578797,
+   2.68345,
+   10.68485
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 36.895,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.9,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "K6 V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.030704356507300638,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

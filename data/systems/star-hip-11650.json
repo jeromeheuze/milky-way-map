@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-11650",
+ "name": "Gl 100.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:11650",
+  "gl:100.1"
+ ],
+ "position_pc": {
+  "value": [
+   21.036334,
+   16.182189,
+   2.445294
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 86.929,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.79,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": -0.056,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "DA",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.004738053933388251,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

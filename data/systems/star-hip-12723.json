@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-12723",
+ "name": "HIP 12723",
+ "aliases": [],
+ "cross_references": [
+  "hip:12723",
+  "hd:17155"
+ ],
+ "position_pc": {
+  "value": [
+   14.770008,
+   12.790825,
+   -20.556959
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 92.5,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.04,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.04,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.16966802323464636,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-308b",
+ "name": "Gl 308B",
+ "aliases": [],
+ "cross_references": [
+  "gl:308b"
+ ],
+ "position_pc": {
+  "value": [
+   -9.660455,
+   12.776573,
+   11.222752
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 63.79,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.56,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.007921364541528511,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

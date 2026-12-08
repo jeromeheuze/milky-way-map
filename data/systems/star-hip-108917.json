@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-108917",
+ "name": "Kurhah",
+ "aliases": [
+  "Xi Cephei",
+  "17 Cephei"
+ ],
+ "cross_references": [
+  "hip:108917",
+  "hd:209790"
+ ],
+ "position_pc": {
+  "value": [
+   11.085515,
+   -6.15803,
+   26.739992
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 96.525,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.26,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.379,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "Am",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 15.079953418017894,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

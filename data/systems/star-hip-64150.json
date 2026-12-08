@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-64150",
+ "name": "GJ 9429",
+ "aliases": [],
+ "cross_references": [
+  "hip:64150",
+  "hd:114174",
+  "gl:9429"
+ ],
+ "position_pc": {
+  "value": [
+   -24.857048,
+   -7.700531,
+   2.37155
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 85.225,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.78,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.667,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.1545161169214302,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-18844",
+ "name": "HIP 18844",
+ "aliases": [],
+ "cross_references": [
+  "hip:18844",
+  "hd:25874"
+ ],
+ "position_pc": {
+  "value": [
+   6.095556,
+   10.823331,
+   -22.742447
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 84.518,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.74,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.667,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5IV-V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.1781484060029255,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

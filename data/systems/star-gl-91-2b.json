@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-91-2b",
+ "name": "Gl 91.2B",
+ "aliases": [],
+ "cross_references": [
+  "gl:91.2b"
+ ],
+ "position_pc": {
+  "value": [
+   17.524825,
+   11.794997,
+   -6.961689
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 72.544,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.1,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "K",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.09871883010683961,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

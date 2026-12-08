@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-4127",
+ "name": "GJ 4127",
+ "aliases": [],
+ "cross_references": [
+  "gl:4127"
+ ],
+ "position_pc": {
+  "value": [
+   8.554143,
+   -15.829218,
+   12.200449
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 70.903,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.63,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.009170647491149323,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

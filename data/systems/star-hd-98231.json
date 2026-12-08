@@ -1,0 +1,49 @@
+{
+ "id": "star:hd-98231",
+ "name": "Alula Australis",
+ "aliases": [
+  "Xi Ursae Majoris A",
+  "53 Ursae Majoris A",
+  "Xi Ursae Majoris",
+  "53 Ursae Majoris"
+ ],
+ "cross_references": [
+  "hd:98231",
+  "gl:423a"
+ ],
+ "position_pc": {
+  "value": [
+   -8.73089,
+   1.610966,
+   5.446747
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 33.975,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.33,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.59,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G0 Ve",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.7522658618857085,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-23b",
+ "name": "Gl 23B",
+ "aliases": [],
+ "cross_references": [
+  "gl:23b"
+ ],
+ "position_pc": {
+  "value": [
+   20.75943,
+   3.217402,
+   -1.319115
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 68.65,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.4,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "G1 V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.0626738654024648,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

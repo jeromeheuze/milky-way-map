@@ -1,0 +1,50 @@
+{
+ "id": "star:hip-36850",
+ "name": "Castor",
+ "aliases": [
+  "Alpha Geminorum A",
+  "66 Geminorum A",
+  "Alpha Geminorum",
+  "66 Geminorum"
+ ],
+ "cross_references": [
+  "hip:36850",
+  "hd:60179",
+  "gl:278a"
+ ],
+ "position_pc": {
+  "value": [
+   -5.311938,
+   12.130011,
+   8.238737
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 50.867,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 1.58,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.034,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "A2Vm",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 49.43106869868354,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

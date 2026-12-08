@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-109527",
+ "name": "Gl 850",
+ "aliases": [],
+ "cross_references": [
+  "hip:109527",
+  "hd:210667",
+  "gl:850"
+ ],
+ "position_pc": {
+  "value": [
+   16.423151,
+   -8.440484,
+   13.542343
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 74.687,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.23,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.812,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.5855985598492877,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

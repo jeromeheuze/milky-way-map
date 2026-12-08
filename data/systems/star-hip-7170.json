@@ -1,0 +1,40 @@
+{
+ "id": "star:hip-7170",
+ "name": "GJ 3098",
+ "aliases": [],
+ "cross_references": [
+  "hip:7170",
+  "gl:3098"
+ ],
+ "position_pc": {
+  "value": [
+   15.243902,
+   6.504961,
+   -6.66435
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 58.263,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.16,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.492,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.00954992586021435,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

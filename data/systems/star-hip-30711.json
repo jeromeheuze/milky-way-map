@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-30711",
+ "name": "GJ 9212A",
+ "aliases": [],
+ "cross_references": [
+  "hip:30711",
+  "hd:45588",
+  "gl:9212a"
+ ],
+ "position_pc": {
+  "value": [
+   -3.181316,
+   26.689787,
+   -13.026393
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 97.418,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.05,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.545,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F8/G0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.9539286429602796,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

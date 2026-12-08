@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-71898",
+ "name": "GJ 9492",
+ "aliases": [],
+ "cross_references": [
+  "hip:71898",
+  "gl:9492"
+ ],
+ "position_pc": {
+  "value": [
+   -3.30789,
+   -2.83419,
+   9.809417
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 35.007,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.88,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.615,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M3",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.004462723707622523,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

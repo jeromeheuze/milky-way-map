@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-48447",
+ "name": "GJ 3570",
+ "aliases": [],
+ "cross_references": [
+  "hip:48447",
+  "gl:3570"
+ ],
+ "position_pc": {
+  "value": [
+   -19.296916,
+   11.981773,
+   1.242148
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 74.194,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.57,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.429,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K4",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.02666858664521478,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

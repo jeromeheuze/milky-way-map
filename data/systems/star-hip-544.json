@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-544",
+ "name": "Gl 5",
+ "aliases": [],
+ "cross_references": [
+  "hip:544",
+  "hd:166",
+  "gl:5"
+ ],
+ "position_pc": {
+  "value": [
+   11.948982,
+   0.344882,
+   6.632053
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 44.587,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.07,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.752,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.6075751461057411,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

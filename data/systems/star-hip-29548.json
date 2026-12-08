@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-29548",
+ "name": "GJ 3386",
+ "aliases": [],
+ "cross_references": [
+  "hip:29548",
+  "gl:3386"
+ ],
+ "position_pc": {
+  "value": [
+   -0.6671,
+   11.238489,
+   22.476511
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 81.99,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.67,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.21,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.07461050851930627,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

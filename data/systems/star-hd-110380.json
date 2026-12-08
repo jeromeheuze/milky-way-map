@@ -1,0 +1,44 @@
+{
+ "id": "star:hd-110380",
+ "name": "Gamma Virginis B",
+ "aliases": [
+  "29 Virginis B",
+  "Gamma Virginis",
+  "29 Virginis"
+ ],
+ "cross_references": [
+  "hd:110380",
+  "gl:482b"
+ ],
+ "position_pc": {
+  "value": [
+   -11.630574,
+   -2.137246,
+   -0.299172
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 38.585,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 3.52,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "F0 V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 4.7643098680541565,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

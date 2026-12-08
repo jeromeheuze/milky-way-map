@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-91154",
+ "name": "HIP 91154",
+ "aliases": [],
+ "cross_references": [
+  "hip:91154",
+  "hd:170915"
+ ],
+ "position_pc": {
+  "value": [
+   1.604525,
+   -10.179227,
+   -18.765428
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 69.826,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.34,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.152,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.07331620890272109,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

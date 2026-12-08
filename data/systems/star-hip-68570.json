@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-68570",
+ "name": "GJ 3822",
+ "aliases": [],
+ "cross_references": [
+  "hip:68570",
+  "gl:3822"
+ ],
+ "position_pc": {
+  "value": [
+   -16.609253,
+   -9.815551,
+   4.699383
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 64.765,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.68,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.559,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.018365383433483463,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

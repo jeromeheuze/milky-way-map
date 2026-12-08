@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-127-1b",
+ "name": "Gl 127.1B",
+ "aliases": [],
+ "cross_references": [
+  "gl:127.1b"
+ ],
+ "position_pc": {
+  "value": [
+   2.496467,
+   2.736885,
+   -9.452317
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 33.112,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 14.73,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.62,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.0001151330474156,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

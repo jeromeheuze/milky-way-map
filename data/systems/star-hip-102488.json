@@ -1,0 +1,50 @@
+{
+ "id": "star:hip-102488",
+ "name": "Aljanah",
+ "aliases": [
+  "Epsilon Cygni A",
+  "53 Cygni A",
+  "Epsilon Cygni",
+  "53 Cygni"
+ ],
+ "cross_references": [
+  "hip:102488",
+  "hd:197989",
+  "gl:806.1a"
+ ],
+ "position_pc": {
+  "value": [
+   12.262597,
+   -13.834612,
+   12.455654
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 72.705,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 2.48,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.021,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0III",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 44.09608164506378,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

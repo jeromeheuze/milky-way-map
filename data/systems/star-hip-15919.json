@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-15919",
+ "name": "Gl 141",
+ "aliases": [],
+ "cross_references": [
+  "hip:15919",
+  "hd:21197",
+  "gl:141"
+ ],
+ "position_pc": {
+  "value": [
+   9.592,
+   11.950905,
+   -1.438782
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 50.201,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.86,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.153,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.14804713248976242,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

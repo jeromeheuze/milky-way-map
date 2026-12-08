@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-102119",
+ "name": "GJ 1257",
+ "aliases": [],
+ "cross_references": [
+  "hip:102119",
+  "hd:196998",
+  "gl:1257"
+ ],
+ "position_pc": {
+  "value": [
+   14.292499,
+   -16.778178,
+   -9.049509
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 77.712,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.83,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.121,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.05780960474057175,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

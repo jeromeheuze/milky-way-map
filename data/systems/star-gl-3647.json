@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3647",
+ "name": "GJ 3647",
+ "aliases": [],
+ "cross_references": [
+  "gl:3647"
+ ],
+ "position_pc": {
+  "value": [
+   -9.941643,
+   2.119361,
+   6.737397
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 39.775,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.38,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "dM4",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0014467716832477213,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

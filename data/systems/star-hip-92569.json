@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-92569",
+ "name": "HIP 92569",
+ "aliases": [],
+ "cross_references": [
+  "hip:92569",
+  "hd:174719"
+ ],
+ "position_pc": {
+  "value": [
+   6.360219,
+   -27.655341,
+   1.502598
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 92.685,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.51,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.701,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G6V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.6969473963563202,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

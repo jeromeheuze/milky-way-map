@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-15332",
+ "name": "GJ 3215",
+ "aliases": [],
+ "cross_references": [
+  "hip:15332",
+  "gl:3215"
+ ],
+ "position_pc": {
+  "value": [
+   12.70523,
+   14.843614,
+   9.215722
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 70.459,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.84,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.46,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.007467925899308828,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

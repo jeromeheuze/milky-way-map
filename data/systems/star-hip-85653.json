@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-85653",
+ "name": "GJ 4010",
+ "aliases": [],
+ "cross_references": [
+  "hip:85653",
+  "hd:159062",
+  "gl:4010"
+ ],
+ "position_pc": {
+  "value": [
+   -1.949341,
+   -14.944634,
+   16.391106
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 72.625,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.22,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.737,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.5587274389940199,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

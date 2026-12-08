@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-80043",
+ "name": "HIP 80043",
+ "aliases": [],
+ "cross_references": [
+  "hip:80043",
+  "hd:146800"
+ ],
+ "position_pc": {
+  "value": [
+   -7.284848,
+   -15.675859,
+   -19.350736
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 84.628,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.91,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.941,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.15995580286146682,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3191",
+ "name": "GJ 3191",
+ "aliases": [],
+ "cross_references": [
+  "gl:3191"
+ ],
+ "position_pc": {
+  "value": [
+   15.075788,
+   14.98054,
+   13.164499
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 81.539,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.41,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.002355049283896009,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

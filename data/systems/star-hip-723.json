@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-723",
+ "name": "HIP 723",
+ "aliases": [],
+ "cross_references": [
+  "hip:723",
+  "hd:404"
+ ],
+ "position_pc": {
+  "value": [
+   12.087555,
+   0.472486,
+   27.763257
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 98.775,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.57,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.885,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.2981261008172246,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

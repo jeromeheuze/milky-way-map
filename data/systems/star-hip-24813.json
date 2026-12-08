@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-24813",
+ "name": "Lambda Aurigae",
+ "aliases": [
+  "15 Aurigae"
+ ],
+ "cross_references": [
+  "hip:24813",
+  "hd:34411",
+  "gl:197"
+ ],
+ "position_pc": {
+  "value": [
+   1.713487,
+   9.509166,
+   8.136149
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 41.197,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.69,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.63,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.8484171953696558,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

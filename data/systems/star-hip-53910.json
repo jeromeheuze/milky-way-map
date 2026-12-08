@@ -1,0 +1,48 @@
+{
+ "id": "star:hip-53910",
+ "name": "Merak",
+ "aliases": [
+  "Beta Ursae Majoris",
+  "48 Ursae Majoris"
+ ],
+ "cross_references": [
+  "hip:53910",
+  "hd:95418",
+  "gl:9343"
+ ],
+ "position_pc": {
+  "value": [
+   -13.103033,
+   3.398358,
+   20.360601
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 79.745,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 2.34,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.033,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "A1V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 60.311481961781745,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,46 @@
+{
+ "id": "star:hip-61084",
+ "name": "Gacrux",
+ "aliases": [
+  "Gamma Crucis"
+ ],
+ "cross_references": [
+  "hip:61084",
+  "hd:108903"
+ ],
+ "position_pc": {
+  "value": [
+   -14.606901,
+   -1.998688,
+   -22.800748
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 88.557,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 1.59,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M4III",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 148.45676750522713,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

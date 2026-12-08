@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-93506",
+ "name": "Ascella",
+ "aliases": [
+  "Zeta Sagittarii",
+  "38 Sagittarii"
+ ],
+ "cross_references": [
+  "hip:93506",
+  "hd:176687"
+ ],
+ "position_pc": {
+  "value": [
+   6.326274,
+   -22.577554,
+   -13.471863
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 88.198,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 2.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.062,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "A3IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 58.07644175213118,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

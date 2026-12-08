@@ -1,0 +1,44 @@
+{
+ "id": "star:hd-38",
+ "name": "Gl 4B",
+ "aliases": [],
+ "cross_references": [
+  "hd:38",
+  "gl:4b"
+ ],
+ "position_pc": {
+  "value": [
+   8.188103,
+   0.202922,
+   8.426006
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 38.326,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.02,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.45,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0.5 V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.029648313895243406,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

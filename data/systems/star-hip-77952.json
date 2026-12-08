@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-77952",
+ "name": "Beta Trianguli Australis A",
+ "aliases": [
+  "Beta Trianguli Australis"
+ ],
+ "cross_references": [
+  "hip:77952",
+  "hd:141891",
+  "gl:601a"
+ ],
+ "position_pc": {
+  "value": [
+   -2.869157,
+   -4.734869,
+   -11.070637
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 40.371,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 2.83,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.315,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F2III",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 9.844643639803781,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

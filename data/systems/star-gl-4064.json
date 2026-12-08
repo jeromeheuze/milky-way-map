@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-4064",
+ "name": "GJ 4064",
+ "aliases": [],
+ "cross_references": [
+  "gl:4064"
+ ],
+ "position_pc": {
+  "value": [
+   2.611916,
+   -16.823619,
+   15.055695
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 74.127,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.78,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.008733734791423198,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

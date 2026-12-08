@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3196a",
+ "name": "GJ 3196A",
+ "aliases": [],
+ "cross_references": [
+  "gl:3196a"
+ ],
+ "position_pc": {
+  "value": [
+   14.130842,
+   14.591399,
+   -4.629987
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 67.949,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.37,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "k-m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0016966802323464623,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

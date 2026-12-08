@@ -1,0 +1,48 @@
+{
+ "id": "star:hip-746",
+ "name": "Caph",
+ "aliases": [
+  "Beta Cassiopeiae",
+  "11 Cassiopeiae"
+ ],
+ "cross_references": [
+  "hip:746",
+  "hd:432",
+  "gl:8"
+ ],
+ "position_pc": {
+  "value": [
+   8.600014,
+   0.344589,
+   14.409503
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 54.743,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 2.28,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.38,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F2III-IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 30.06076302628229,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

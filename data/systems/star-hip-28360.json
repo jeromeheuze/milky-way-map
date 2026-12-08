@@ -1,0 +1,48 @@
+{
+ "id": "star:hip-28360",
+ "name": "Menkalinan",
+ "aliases": [
+  "Beta Aurigae",
+  "34 Aurigae"
+ ],
+ "cross_references": [
+  "hip:28360",
+  "hd:40183",
+  "gl:3375"
+ ],
+ "position_pc": {
+  "value": [
+   0.036195,
+   17.601288,
+   17.569058
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 81.113,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 1.9,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.077,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "A2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 93.58365435835302,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-80725",
+ "name": "Gl 627A",
+ "aliases": [],
+ "cross_references": [
+  "hip:80725",
+  "hd:148653",
+  "gl:627a"
+ ],
+ "position_pc": {
+  "value": [
+   -7.221787,
+   -17.196282,
+   6.209502
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 64.116,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.98,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.848,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.5435005651294463,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-661b",
+ "name": "Gl 661B",
+ "aliases": [],
+ "cross_references": [
+  "gl:661b"
+ ],
+ "position_pc": {
+  "value": [
+   -0.916168,
+   -4.322284,
+   4.522166
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 20.621,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.4,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M3.5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.002407686845612442,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

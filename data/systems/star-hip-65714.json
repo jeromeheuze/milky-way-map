@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-65714",
+ "name": "Gl 512A",
+ "aliases": [],
+ "cross_references": [
+  "hip:65714",
+  "gl:512a"
+ ],
+ "position_pc": {
+  "value": [
+   -12.85831,
+   -5.218036,
+   -0.571972
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 45.3,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.23,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.539,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M4+...",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.005410034068634678,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-93072",
+ "name": "HIP 93072",
+ "aliases": [],
+ "cross_references": [
+  "hip:93072"
+ ],
+ "position_pc": {
+  "value": [
+   5.594393,
+   -21.810777,
+   -7.773546
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 77.693,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.67,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.437,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.02666858664521478,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

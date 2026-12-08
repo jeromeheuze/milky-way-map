@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-59280",
+ "name": "GJ 3706",
+ "aliases": [],
+ "cross_references": [
+  "hip:59280",
+  "hd:105631",
+  "gl:3706"
+ ],
+ "position_pc": {
+  "value": [
+   -18.703357,
+   -0.785614,
+   15.848675
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 79.999,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.46,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.794,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.5435005651294463,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

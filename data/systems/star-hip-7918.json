@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-7918",
+ "name": "Gl 67",
+ "aliases": [],
+ "cross_references": [
+  "hip:7918",
+  "hd:10307",
+  "gl:67"
+ ],
+ "position_pc": {
+  "value": [
+   8.465575,
+   4.02816,
+   8.624862
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 41.549,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.96,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.618,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.466898282206286,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

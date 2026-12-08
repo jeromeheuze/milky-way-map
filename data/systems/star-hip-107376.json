@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-107376",
+ "name": "HIP 107376",
+ "aliases": [],
+ "cross_references": [
+  "hip:107376"
+ ],
+ "position_pc": {
+  "value": [
+   15.746125,
+   -10.531179,
+   18.476776
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 86.308,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.43,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "K:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0163380416930068,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

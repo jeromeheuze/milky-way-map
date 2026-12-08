@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-49908",
+ "name": "Gl 380",
+ "aliases": [],
+ "cross_references": [
+  "hip:49908",
+  "hd:88230",
+  "gl:380"
+ ],
+ "position_pc": {
+  "value": [
+   -2.818415,
+   1.445842,
+   3.702832
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 15.894,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.326,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K8V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.04738053933388253,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

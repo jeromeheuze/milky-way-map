@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-2552",
+ "name": "Gl 22A",
+ "aliases": [],
+ "cross_references": [
+  "hip:2552",
+  "gl:22a"
+ ],
+ "position_pc": {
+  "value": [
+   3.855636,
+   0.550293,
+   9.281315
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 32.829,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.27,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.52,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2.5Ve",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.006880183161430377,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

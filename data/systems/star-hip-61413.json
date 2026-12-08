@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-61413",
+ "name": "Gl 476",
+ "aliases": [],
+ "cross_references": [
+  "hip:61413",
+  "gl:476"
+ ],
+ "position_pc": {
+  "value": [
+   -17.806993,
+   -2.741694,
+   3.121273
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 59.637,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.4,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.429,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M4",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.008016780633876789,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

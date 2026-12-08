@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-14576",
+ "name": "Algol",
+ "aliases": [
+  "Beta Persei",
+  "26 Persei"
+ ],
+ "cross_references": [
+  "hip:14576",
+  "hd:19356"
+ ],
+ "position_pc": {
+  "value": [
+   14.189428,
+   15.238793,
+   18.072114
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 89.925,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 2.09,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": -0.003,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "B8V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 96.56060985415496,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

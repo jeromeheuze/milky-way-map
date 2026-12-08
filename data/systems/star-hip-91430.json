@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-91430",
+ "name": "GJ 2138",
+ "aliases": [],
+ "cross_references": [
+  "hip:91430",
+  "gl:2138"
+ ],
+ "position_pc": {
+  "value": [
+   2.099274,
+   -12.298787,
+   -3.224492
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 42.03,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.28,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.556,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M1V:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.004450409766495373,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

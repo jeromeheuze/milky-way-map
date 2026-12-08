@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-28103",
+ "name": "Eta Leporis",
+ "aliases": [
+  "16 Leporis"
+ ],
+ "cross_references": [
+  "hip:28103",
+  "hd:40136",
+  "gl:225"
+ ],
+ "position_pc": {
+  "value": [
+   0.226289,
+   14.424355,
+   -3.64172
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 48.528,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 3.71,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.337,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F1V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 6.327031548665008,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

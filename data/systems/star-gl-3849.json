@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3849",
+ "name": "GJ 3849",
+ "aliases": [],
+ "cross_references": [
+  "gl:3849"
+ ],
+ "position_pc": {
+  "value": [
+   -7.018974,
+   -5.323617,
+   5.759645
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 34.332,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 19.74,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "dM9",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.225744632e-06,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

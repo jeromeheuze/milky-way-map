@@ -1,0 +1,40 @@
+{
+ "id": "star:hip-10395",
+ "name": "Gl 91",
+ "aliases": [],
+ "cross_references": [
+  "hip:10395",
+  "gl:91"
+ ],
+ "position_pc": {
+  "value": [
+   8.874205,
+   5.867794,
+   -6.658469
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 40.933,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.31,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.479,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.010308607400626252,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

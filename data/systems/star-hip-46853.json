@@ -1,0 +1,49 @@
+{
+ "id": "star:hip-46853",
+ "name": "Theta Ursae Majoris A",
+ "aliases": [
+  "25 Ursae Majoris A",
+  "Theta Ursae Majoris",
+  "25 Ursae Majoris"
+ ],
+ "cross_references": [
+  "hip:46853",
+  "hd:82328",
+  "gl:354a"
+ ],
+ "position_pc": {
+  "value": [
+   -6.693935,
+   5.005096,
+   10.57472
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 43.962,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 3.17,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.475,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F6IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 8.534930716135483,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

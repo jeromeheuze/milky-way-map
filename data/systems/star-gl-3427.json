@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3427",
+ "name": "GJ 3427",
+ "aliases": [],
+ "cross_references": [
+  "gl:3427"
+ ],
+ "position_pc": {
+  "value": [
+   -2.339478,
+   7.469731,
+   21.336826
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 74.127,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.54,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0043371056350044145,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-93248",
+ "name": "GJ 4092",
+ "aliases": [],
+ "cross_references": [
+  "hip:93248",
+  "gl:4092"
+ ],
+ "position_pc": {
+  "value": [
+   6.618686,
+   -24.855898,
+   3.60916
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 84.716,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.86,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.365,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.026619506511518336,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

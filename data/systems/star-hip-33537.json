@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-33537",
+ "name": "HIP 33537",
+ "aliases": [],
+ "cross_references": [
+  "hip:33537",
+  "hd:51419"
+ ],
+ "position_pc": {
+  "value": [
+   -5.71737,
+   22.029756,
+   9.416107
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 80.334,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.94,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.62,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.8847080928705308,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-93069",
+ "name": "Gl 737A",
+ "aliases": [],
+ "cross_references": [
+  "hip:93069",
+  "hd:175224",
+  "gl:737a"
+ ],
+ "position_pc": {
+  "value": [
+   1.706149,
+   -6.655863,
+   -10.183654
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 40.068,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.86,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.433,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.03756643646144586,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

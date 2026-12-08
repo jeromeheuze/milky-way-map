@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-73547",
+ "name": "HIP 73547",
+ "aliases": [],
+ "cross_references": [
+  "hip:73547",
+  "hd:132648"
+ ],
+ "position_pc": {
+  "value": [
+   -12.854566,
+   -13.068095,
+   -19.662422
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 87.676,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.74,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.721,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G6V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.5044289459524139,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

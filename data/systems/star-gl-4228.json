@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-4228",
+ "name": "GJ 4228",
+ "aliases": [],
+ "cross_references": [
+  "gl:4228"
+ ],
+ "position_pc": {
+  "value": [
+   12.115182,
+   -7.58424,
+   3.459069
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 47.964,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.93,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0005044289459524,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

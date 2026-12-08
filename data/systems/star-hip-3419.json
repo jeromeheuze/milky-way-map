@@ -1,0 +1,48 @@
+{
+ "id": "star:hip-3419",
+ "name": "Diphda",
+ "aliases": [
+  "Beta Ceti",
+  "16 Ceti"
+ ],
+ "cross_references": [
+  "hip:3419",
+  "hd:4128",
+  "gl:31"
+ ],
+ "position_pc": {
+  "value": [
+   27.583638,
+   5.310463,
+   -9.119792
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 96.325,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 2.04,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.019,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0III",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 116.09138701261821,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-19337",
+ "name": "Gl 162",
+ "aliases": [],
+ "cross_references": [
+  "hip:19337",
+  "hd:281621",
+  "gl:162"
+ ],
+ "position_pc": {
+  "value": [
+   5.228784,
+   9.898763,
+   7.448307
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 43.856,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.18,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.495,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M1",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.01334135682903104,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

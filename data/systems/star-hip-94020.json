@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-94020",
+ "name": "GJ 4097",
+ "aliases": [],
+ "cross_references": [
+  "hip:94020",
+  "hd:178076",
+  "gl:4097"
+ ],
+ "position_pc": {
+  "value": [
+   7.266244,
+   -23.572139,
+   -14.805203
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 93.831,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.75,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.787,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.572796030985829,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

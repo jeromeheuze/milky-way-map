@@ -1,0 +1,46 @@
+{
+ "id": "star:hip-101916",
+ "name": "Kappa Delphini",
+ "aliases": [
+  "7 Delphini"
+ ],
+ "cross_references": [
+  "hip:101916",
+  "hd:196755"
+ ],
+ "position_pc": {
+  "value": [
+   18.975174,
+   -22.788914,
+   5.274911
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 98.24,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.07,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.702,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5IV+...",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 7.406277836681546,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

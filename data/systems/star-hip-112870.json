@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-112870",
+ "name": "GJ 9798",
+ "aliases": [],
+ "cross_references": [
+  "hip:112870",
+  "hd:216259",
+  "gl:9798"
+ ],
+ "position_pc": {
+  "value": [
+   19.734431,
+   -6.086254,
+   5.137541
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 69.41,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.29,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.849,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.19054607179632457,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

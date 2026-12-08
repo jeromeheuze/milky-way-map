@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-27435",
+ "name": "GJ 1085",
+ "aliases": [],
+ "cross_references": [
+  "hip:27435",
+  "hd:38858",
+  "gl:1085"
+ ],
+ "position_pc": {
+  "value": [
+   0.753864,
+   15.119563,
+   -1.083709
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 49.5,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.97,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.639,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G4V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.8211074640850878,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

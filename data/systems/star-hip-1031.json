@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-1031",
+ "name": "HIP 1031",
+ "aliases": [],
+ "cross_references": [
+  "hip:1031",
+  "hd:870"
+ ],
+ "position_pc": {
+  "value": [
+   10.708246,
+   0.600442,
+   -17.105583
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 65.85,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.22,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.775,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.4596211446660011,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

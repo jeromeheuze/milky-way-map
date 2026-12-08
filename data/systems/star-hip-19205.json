@@ -1,0 +1,46 @@
+{
+ "id": "star:hip-19205",
+ "name": "Psi Tauri",
+ "aliases": [
+  "42 Tauri"
+ ],
+ "cross_references": [
+  "hip:19205",
+  "hd:25867"
+ ],
+ "position_pc": {
+  "value": [
+   11.425468,
+   21.265517,
+   13.382011
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 90.024,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.21,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.359,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F1V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 5.470159628939716,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

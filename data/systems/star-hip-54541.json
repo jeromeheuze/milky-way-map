@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-54541",
+ "name": "GJ 3644",
+ "aliases": [],
+ "cross_references": [
+  "hip:54541",
+  "hd:96937",
+  "gl:3644"
+ ],
+ "position_pc": {
+  "value": [
+   -29.255601,
+   6.529975,
+   1.285827
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 97.857,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.69,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.777,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.6582638416409013,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

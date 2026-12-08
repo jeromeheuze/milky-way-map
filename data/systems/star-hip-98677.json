@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-98677",
+ "name": "Gl 775.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:98677",
+  "hd:190067",
+  "gl:775.1"
+ ],
+ "position_pc": {
+  "value": [
+   9.313689,
+   -15.722075,
+   5.099387
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 61.877,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.15,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.714,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.4329123745028261,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

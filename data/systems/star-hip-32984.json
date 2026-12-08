@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-32984",
+ "name": "Gl 250A",
+ "aliases": [],
+ "cross_references": [
+  "hip:32984",
+  "hd:50281",
+  "gl:250a"
+ ],
+ "position_pc": {
+  "value": [
+   -1.962415,
+   8.449535,
+   -0.785422
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 28.408,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.58,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.071,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.15417004529495587,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

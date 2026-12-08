@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-77409",
+ "name": "GJ 3922",
+ "aliases": [],
+ "cross_references": [
+  "hip:77409",
+  "hd:142474",
+  "gl:3922"
+ ],
+ "position_pc": {
+  "value": [
+   -3.900998,
+   -6.016543,
+   25.706417
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 87.045,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.24,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.252,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.12496833972112192,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-118162",
+ "name": "GJ 4382",
+ "aliases": [],
+ "cross_references": [
+  "hip:118162",
+  "hd:224465",
+  "gl:4382"
+ ],
+ "position_pc": {
+  "value": [
+   15.618329,
+   -0.128558,
+   18.911976
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 79.999,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.72,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.694,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.0744841166445547,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

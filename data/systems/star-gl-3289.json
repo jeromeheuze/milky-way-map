@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3289",
+ "name": "GJ 3289",
+ "aliases": [],
+ "cross_references": [
+  "gl:3289"
+ ],
+ "position_pc": {
+  "value": [
+   6.756827,
+   15.601685,
+   1.072948
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 55.563,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 18.32,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.18795502794e-05,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

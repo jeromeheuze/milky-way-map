@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-113989",
+ "name": "GJ 9808",
+ "aliases": [],
+ "cross_references": [
+  "hip:113989",
+  "hd:218209",
+  "gl:9808"
+ ],
+ "position_pc": {
+  "value": [
+   10.556651,
+   -2.578241,
+   27.470635
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 96.353,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.49,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.646,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G6V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.7670081876935096,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

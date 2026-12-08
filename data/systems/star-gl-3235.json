@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3235",
+ "name": "GJ 3235",
+ "aliases": [],
+ "cross_references": [
+  "gl:3235"
+ ],
+ "position_pc": {
+  "value": [
+   8.94552,
+   12.161827,
+   -1.278908
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 49.418,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.1,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "k-m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0011502705477901137,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

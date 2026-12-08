@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-36985",
+ "name": "HIP 36985",
+ "aliases": [],
+ "cross_references": [
+  "hip:36985"
+ ],
+ "position_pc": {
+  "value": [
+   -5.763367,
+   12.926823,
+   -0.769192
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 46.23,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.87,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.455,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.019733312795365016,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

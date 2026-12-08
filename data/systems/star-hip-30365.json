@@ -1,0 +1,35 @@
+{
+ "id": "star:hip-30365",
+ "name": "HIP 30365",
+ "aliases": [],
+ "cross_references": [
+  "hip:30365"
+ ],
+ "position_pc": {
+  "value": [
+   -1.758641,
+   17.328863,
+   2.729877
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 57.503,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.21,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.008879734893257664,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

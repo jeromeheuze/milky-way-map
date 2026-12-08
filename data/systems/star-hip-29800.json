@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-29800",
+ "name": "74 Orionis",
+ "aliases": [],
+ "cross_references": [
+  "hip:29800",
+  "hd:43386",
+  "gl:9207"
+ ],
+ "position_pc": {
+  "value": [
+   -1.348406,
+   18.761116,
+   4.091564
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 62.783,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.04,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.431,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F5IV-V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 3.1102836686851423,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

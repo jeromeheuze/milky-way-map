@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-89560",
+ "name": "Gl 709",
+ "aliases": [],
+ "cross_references": [
+  "hip:89560",
+  "gl:709"
+ ],
+ "position_pc": {
+  "value": [
+   0.854877,
+   -11.840578,
+   12.104848
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 55.299,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.31,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.428,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.018810485289187044,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

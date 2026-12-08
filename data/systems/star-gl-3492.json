@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3492",
+ "name": "GJ 3492",
+ "aliases": [],
+ "cross_references": [
+  "gl:3492"
+ ],
+ "position_pc": {
+  "value": [
+   -2.092422,
+   3.172723,
+   -15.411286
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 51.771,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.85,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "k-m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.003992087024388079,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

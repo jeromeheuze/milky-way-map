@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-38992",
+ "name": "HIP 38992",
+ "aliases": [],
+ "cross_references": [
+  "hip:38992",
+  "hd:65371"
+ ],
+ "position_pc": {
+  "value": [
+   -14.762171,
+   25.870419,
+   5.32164
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 98.686,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.12,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.789,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.45040167816808707,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

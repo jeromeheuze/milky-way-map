@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-60207",
+ "name": "HIP 60207",
+ "aliases": [],
+ "cross_references": [
+  "hip:60207",
+  "hd:107388"
+ ],
+ "position_pc": {
+  "value": [
+   -27.198594,
+   -2.472934,
+   -9.884243
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 94.73,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.99,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.009,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.18620871366628672,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

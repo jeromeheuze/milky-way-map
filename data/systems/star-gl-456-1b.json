@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-456-1b",
+ "name": "Gl 456.1B",
+ "aliases": [],
+ "cross_references": [
+  "gl:456.1b"
+ ],
+ "position_pc": {
+  "value": [
+   -13.90953,
+   -0.604298,
+   -14.514698
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 65.599,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.25,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.56,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0017652247174525556,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

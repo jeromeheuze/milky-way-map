@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-9829",
+ "name": "HIP 9829",
+ "aliases": [],
+ "cross_references": [
+  "hip:9829",
+  "hd:12846"
+ ],
+ "position_pc": {
+  "value": [
+   17.668943,
+   10.881068,
+   9.384099
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 74.279,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.89,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.662,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.7921364541528509,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

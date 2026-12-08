@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-39710",
+ "name": "Gl 296.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:39710",
+  "hd:67458",
+  "gl:296.1"
+ ],
+ "position_pc": {
+  "value": [
+   -11.46431,
+   18.524546,
+   -12.276725
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 81.56,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.8,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.0375284158180118,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

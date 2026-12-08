@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-34069",
+ "name": "Gl 264.1B",
+ "aliases": [],
+ "cross_references": [
+  "hip:34069",
+  "hd:53706",
+  "gl:264.1b"
+ ],
+ "position_pc": {
+  "value": [
+   -4.15763,
+   14.503672,
+   -14.373624
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 67.963,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.83,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.779,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.7008095316467934,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

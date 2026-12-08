@@ -1,0 +1,50 @@
+{
+ "id": "star:hip-71683",
+ "name": "Rigil Kentaurus",
+ "aliases": [
+  "Alpha 1 Centauri A",
+  "Alpha Centauri A",
+  "Alpha 1 Centauri",
+  "Alpha Centauri"
+ ],
+ "cross_references": [
+  "hip:71683",
+  "hd:128620",
+  "gl:559a"
+ ],
+ "position_pc": {
+  "value": [
+   -0.495203,
+   -0.414084,
+   -1.156625
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 4.321,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": -0.01,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.71,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.543121065657792,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

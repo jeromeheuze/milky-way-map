@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-19859",
+ "name": "HIP 19859",
+ "aliases": [],
+ "cross_references": [
+  "hip:19859",
+  "hd:26923"
+ ],
+ "position_pc": {
+  "value": [
+   9.339667,
+   19.039395,
+   2.298873
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 69.573,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.32,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.57,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G0IV...",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.1748975549395293,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

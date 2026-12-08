@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3272",
+ "name": "GJ 3272",
+ "aliases": [],
+ "cross_references": [
+  "gl:3272"
+ ],
+ "position_pc": {
+  "value": [
+   6.133039,
+   12.861284,
+   -16.418333
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 70.903,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.2,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M4",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0021597326806893943,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

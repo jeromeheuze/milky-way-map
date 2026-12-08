@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-9721b",
+ "name": "GJ 9721B",
+ "aliases": [],
+ "cross_references": [
+  "gl:9721b"
+ ],
+ "position_pc": {
+  "value": [
+   16.399139,
+   -15.191955,
+   -1.731014
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 73.129,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.4,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.63,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.0019107329810428716,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

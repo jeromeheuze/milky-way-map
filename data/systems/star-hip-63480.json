@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-63480",
+ "name": "HIP 63480",
+ "aliases": [],
+ "cross_references": [
+  "hip:63480"
+ ],
+ "position_pc": {
+  "value": [
+   -15.68848,
+   -4.23528,
+   -11.213022
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 64.394,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "Mp",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.01953439656398256,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

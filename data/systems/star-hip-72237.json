@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-72237",
+ "name": "Gl 562",
+ "aliases": [],
+ "cross_references": [
+  "hip:72237",
+  "gl:562"
+ ],
+ "position_pc": {
+  "value": [
+   -12.363218,
+   -10.975422,
+   4.895985
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 56.234,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.23,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.261,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.05262595620803177,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

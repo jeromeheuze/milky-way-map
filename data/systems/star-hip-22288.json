@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-22288",
+ "name": "GJ 3314",
+ "aliases": [],
+ "cross_references": [
+  "hip:22288",
+  "hd:30523",
+  "gl:3314"
+ ],
+ "position_pc": {
+  "value": [
+   7.852184,
+   24.173364,
+   -4.909964
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 84.431,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.53,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.135,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0899497581530035,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

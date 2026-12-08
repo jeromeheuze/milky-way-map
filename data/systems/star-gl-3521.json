@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3521",
+ "name": "GJ 3521",
+ "aliases": [],
+ "cross_references": [
+  "gl:3521"
+ ],
+ "position_pc": {
+  "value": [
+   -5.333061,
+   5.556563,
+   -23.142276
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 79.55,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 14.5,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0008211074640851,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

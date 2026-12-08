@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-105038",
+ "name": "Gl 824",
+ "aliases": [],
+ "cross_references": [
+  "hip:105038",
+  "hd:202575",
+  "gl:824"
+ ],
+ "position_pc": {
+  "value": [
+   12.227284,
+   -10.578434,
+   2.674834
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 53.451,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.88,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.02,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.1648921573150831,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

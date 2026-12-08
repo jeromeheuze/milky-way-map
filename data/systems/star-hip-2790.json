@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-2790",
+ "name": "HIP 2790",
+ "aliases": [],
+ "cross_references": [
+  "hip:2790",
+  "hd:3277"
+ ],
+ "position_pc": {
+  "value": [
+   21.866489,
+   3.421359,
+   -18.405011
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 93.885,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.45,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.726,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G8V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.7557880136804517,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

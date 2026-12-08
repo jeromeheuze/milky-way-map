@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-63257",
+ "name": "Gl 489",
+ "aliases": [],
+ "cross_references": [
+  "hip:63257",
+  "hd:112575",
+  "gl:489"
+ ],
+ "position_pc": {
+  "value": [
+   -22.536618,
+   -5.800322,
+   -6.002499
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 78.384,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.11,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.118,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K4V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.11418261895482217,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

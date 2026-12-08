@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3119",
+ "name": "GJ 3119",
+ "aliases": [],
+ "cross_references": [
+  "gl:3119"
+ ],
+ "position_pc": {
+  "value": [
+   8.7981,
+   4.632201,
+   -1.065904
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 32.616,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 14.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0001258925411794,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-523",
+ "name": "GJ 3006",
+ "aliases": [],
+ "cross_references": [
+  "hip:523",
+  "gl:3006"
+ ],
+ "position_pc": {
+  "value": [
+   6.835774,
+   0.188543,
+   -15.24491
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 54.496,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.17,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.55,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M4",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.003296097121774576,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

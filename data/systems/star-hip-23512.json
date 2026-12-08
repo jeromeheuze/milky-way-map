@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-23512",
+ "name": "GJ 3325",
+ "aliases": [],
+ "cross_references": [
+  "hip:23512",
+  "gl:3325"
+ ],
+ "position_pc": {
+  "value": [
+   2.150567,
+   8.520023,
+   -2.749301
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 30.03,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.71,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.661,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0015289736466907106,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

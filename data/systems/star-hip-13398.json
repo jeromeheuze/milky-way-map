@@ -1,0 +1,40 @@
+{
+ "id": "star:hip-13398",
+ "name": "GJ 3186",
+ "aliases": [],
+ "cross_references": [
+  "hip:13398",
+  "gl:3186"
+ ],
+ "position_pc": {
+  "value": [
+   17.994449,
+   16.841432,
+   12.544301
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 90.198,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.86,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.26,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.03017171522601771,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

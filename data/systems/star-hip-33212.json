@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-33212",
+ "name": "HIP 33212",
+ "aliases": [],
+ "cross_references": [
+  "hip:33212",
+  "hd:50554"
+ ],
+ "position_pc": {
+  "value": [
+   -6.449732,
+   26.501202,
+   12.283842
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 97.564,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.84,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.582,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F8",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.4308694127493387,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

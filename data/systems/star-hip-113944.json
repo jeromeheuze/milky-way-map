@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-113944",
+ "name": "GJ 1278",
+ "aliases": [],
+ "cross_references": [
+  "hip:113944",
+  "gl:1278"
+ ],
+ "position_pc": {
+  "value": [
+   7.734353,
+   -1.910355,
+   18.556039
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 65.864,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.86,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.392,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M1V:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.040401733537300026,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

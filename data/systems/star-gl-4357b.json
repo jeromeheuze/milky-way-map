@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-4357b",
+ "name": "GJ 4357B",
+ "aliases": [],
+ "cross_references": [
+  "gl:4357b"
+ ],
+ "position_pc": {
+  "value": [
+   22.670907,
+   -2.089784,
+   8.74898
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 79.55,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 17.9,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "g",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 3.58426408044e-05,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

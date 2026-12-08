@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-32851",
+ "name": "HIP 32851",
+ "aliases": [],
+ "cross_references": [
+  "hip:32851",
+  "hd:49933"
+ ],
+ "position_pc": {
+  "value": [
+   -6.5291,
+   28.953916,
+   -0.280201
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 96.811,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.78,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.396,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 3.739383436431515,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

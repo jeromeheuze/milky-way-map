@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-17695",
+ "name": "HIP 17695",
+ "aliases": [],
+ "cross_references": [
+  "hip:17695"
+ ],
+ "position_pc": {
+  "value": [
+   8.815285,
+   13.495454,
+   -0.555074
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 52.606,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.59,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.511,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.005238416190277907,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

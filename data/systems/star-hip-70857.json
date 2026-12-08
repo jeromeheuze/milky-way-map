@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-70857",
+ "name": "GJ 3859",
+ "aliases": [],
+ "cross_references": [
+  "hip:70857",
+  "hd:128642",
+  "gl:3859"
+ ],
+ "position_pc": {
+  "value": [
+   -2.525837,
+   -1.927164,
+   19.637253
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 64.881,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.88,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.774,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.609817663998785,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

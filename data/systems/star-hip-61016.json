@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-61016",
+ "name": "HIP 61016",
+ "aliases": [],
+ "cross_references": [
+  "hip:61016",
+  "hd:108847"
+ ],
+ "position_pc": {
+  "value": [
+   -25.471909,
+   -3.386631,
+   15.436312
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 97.769,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.08,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.015,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G9V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.18264172487743538,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

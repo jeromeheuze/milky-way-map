@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-1120b",
+ "name": "GJ 1120B",
+ "aliases": [],
+ "cross_references": [
+  "gl:1120b"
+ ],
+ "position_pc": {
+  "value": [
+   -12.472109,
+   12.332441,
+   4.786614
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 59.301,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.49,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "K5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.04604685783785738,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

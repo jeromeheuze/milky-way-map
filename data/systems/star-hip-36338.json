@@ -1,0 +1,40 @@
+{
+ "id": "star:hip-36338",
+ "name": "GJ 1097",
+ "aliases": [],
+ "cross_references": [
+  "hip:36338",
+  "gl:1097"
+ ],
+ "position_pc": {
+  "value": [
+   -4.6331,
+   11.359117,
+   -0.706952
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 40.078,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.47,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.486,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.003394689053800783,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

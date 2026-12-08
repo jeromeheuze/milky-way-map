@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-13601",
+ "name": "HIP 13601",
+ "aliases": [],
+ "cross_references": [
+  "hip:13601",
+  "hd:18144"
+ ],
+ "position_pc": {
+  "value": [
+   18.554556,
+   17.807186,
+   7.524673
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 87.395,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.41,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.749,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.6792036326171845,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

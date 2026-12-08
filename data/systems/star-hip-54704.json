@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-54704",
+ "name": "GJ 3648",
+ "aliases": [],
+ "cross_references": [
+  "hip:54704",
+  "hd:97343",
+  "gl:3648"
+ ],
+ "position_pc": {
+  "value": [
+   -19.44563,
+   4.131536,
+   -9.754741
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 72.222,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.05,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.76,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G8/K0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.6462491724953879,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

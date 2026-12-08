@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-3645",
+ "name": "HIP 3645",
+ "aliases": [],
+ "cross_references": [
+  "hip:3645",
+  "hd:4449"
+ ],
+ "position_pc": {
+  "value": [
+   28.082199,
+   5.799658,
+   -2.220032
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 93.804,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.57,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.822,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.6754605666335008,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

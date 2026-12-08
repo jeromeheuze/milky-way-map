@@ -1,0 +1,35 @@
+{
+ "id": "star:hip-11152",
+ "name": "HIP 11152",
+ "aliases": [],
+ "cross_references": [
+  "hip:11152"
+ ],
+ "position_pc": {
+  "value": [
+   21.44207,
+   15.499245,
+   11.086439
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 93.562,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.09,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.026254273189937002,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

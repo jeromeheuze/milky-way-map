@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-37217",
+ "name": "GJ 3459",
+ "aliases": [],
+ "cross_references": [
+  "hip:37217",
+  "gl:3459"
+ ],
+ "position_pc": {
+  "value": [
+   -4.125626,
+   8.981866,
+   -3.838654
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 34.583,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.68,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.588,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0020835311605717456,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

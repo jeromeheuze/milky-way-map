@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-62512",
+ "name": "GJ 9417",
+ "aliases": [],
+ "cross_references": [
+  "hip:62512",
+  "hd:111456",
+  "gl:9417"
+ ],
+ "position_pc": {
+  "value": [
+   -11.638309,
+   -2.50873,
+   20.889576
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 78.422,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.83,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.467,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.344228815319922,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

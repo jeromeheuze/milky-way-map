@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-46816",
+ "name": "Gl 355",
+ "aliases": [],
+ "cross_references": [
+  "hip:46816",
+  "hd:82558",
+  "gl:355"
+ ],
+ "position_pc": {
+  "value": [
+   -14.610219,
+   10.967058,
+   -3.612152
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 60.737,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.82,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.933,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.22490546058357805,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

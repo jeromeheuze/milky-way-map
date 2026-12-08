@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-115955",
+ "name": "Gl 895.3",
+ "aliases": [],
+ "cross_references": [
+  "hip:115955",
+  "gl:895.3"
+ ],
+ "position_pc": {
+  "value": [
+   18.238102,
+   -2.435591,
+   -19.756488
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 88.055,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.19,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.316,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.05330893422367013,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

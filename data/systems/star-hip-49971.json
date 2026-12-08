@@ -1,0 +1,35 @@
+{
+ "id": "star:hip-49971",
+ "name": "HIP 49971",
+ "aliases": [],
+ "cross_references": [
+  "hip:49971"
+ ],
+ "position_pc": {
+  "value": [
+   -11.241722,
+   5.722406,
+   13.931023
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 61.296,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.47,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.0031622776601683794,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-536-1b",
+ "name": "Gl 536.1B",
+ "aliases": [],
+ "cross_references": [
+  "gl:536.1b"
+ ],
+ "position_pc": {
+  "value": [
+   -22.273982,
+   -13.117495,
+   7.165505
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 87.488,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.45,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.01648921573150831,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

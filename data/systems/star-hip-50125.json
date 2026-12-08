@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-50125",
+ "name": "Gl 383.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:50125",
+  "hd:233719",
+  "gl:383.1"
+ ],
+ "position_pc": {
+  "value": [
+   -12.578788,
+   6.274542,
+   18.323731
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 75.325,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.53,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.112,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.07164732823911085,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

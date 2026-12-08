@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-105911",
+ "name": "Gl 828A",
+ "aliases": [],
+ "cross_references": [
+  "hip:105911",
+  "hd:203985",
+  "gl:828a"
+ ],
+ "position_pc": {
+  "value": [
+   13.098251,
+   -10.323778,
+   -16.566594
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 76.671,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.49,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.876,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.48573567328785366,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

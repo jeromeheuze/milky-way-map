@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3856",
+ "name": "GJ 3856",
+ "aliases": [],
+ "cross_references": [
+  "gl:3856"
+ ],
+ "position_pc": {
+  "value": [
+   -11.298319,
+   -8.841002,
+   4.11731
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 48.68,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.61,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0006982324040772,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

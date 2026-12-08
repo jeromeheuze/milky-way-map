@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-106122",
+ "name": "HIP 106122",
+ "aliases": [],
+ "cross_references": [
+  "hip:106122",
+  "hd:204814"
+ ],
+ "position_pc": {
+  "value": [
+   16.057576,
+   -12.345887,
+   20.897559
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 94.923,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.93,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.759,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G8V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.49659232145033577,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

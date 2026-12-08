@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-103256",
+ "name": "GJ 1259",
+ "aliases": [],
+ "cross_references": [
+  "hip:103256",
+  "gl:1259"
+ ],
+ "position_pc": {
+  "value": [
+   15.1008,
+   -15.758753,
+   5.10989
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 73.113,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.82,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.054,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.12977767816857805,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-85667",
+ "name": "Gl 678A",
+ "aliases": [],
+ "cross_references": [
+  "hip:85667",
+  "hd:158614",
+  "gl:678a"
+ ],
+ "position_pc": {
+  "value": [
+   -2.10463,
+   -16.202881,
+   -0.303147
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 53.302,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.31,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.715,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G8IV-V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.7490410399663028,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

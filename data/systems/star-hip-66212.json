@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-66212",
+ "name": "HIP 66212",
+ "aliases": [],
+ "cross_references": [
+  "hip:66212",
+  "hd:118036"
+ ],
+ "position_pc": {
+  "value": [
+   -24.344561,
+   -10.619558,
+   -0.145455
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 86.628,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.37,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.521,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K4III",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.6924684643226362,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

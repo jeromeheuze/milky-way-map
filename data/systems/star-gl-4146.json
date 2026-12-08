@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-4146",
+ "name": "GJ 4146",
+ "aliases": [],
+ "cross_references": [
+  "gl:4146"
+ ],
+ "position_pc": {
+  "value": [
+   12.335373,
+   -16.529675,
+   10.744333
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 75.85,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.27,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.005823713479437514,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

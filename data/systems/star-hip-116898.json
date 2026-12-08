@@ -1,0 +1,35 @@
+{
+ "id": "star:hip-116898",
+ "name": "HIP 116898",
+ "aliases": [],
+ "cross_references": [
+  "hip:116898"
+ ],
+ "position_pc": {
+  "value": [
+   16.93242,
+   -1.352957,
+   -21.697576
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 89.875,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.015149559320403416,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

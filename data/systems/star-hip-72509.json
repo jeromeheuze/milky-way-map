@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-72509",
+ "name": "Gl 563.2A",
+ "aliases": [],
+ "cross_references": [
+  "hip:72509",
+  "gl:563.2a"
+ ],
+ "position_pc": {
+  "value": [
+   -14.5492,
+   -13.277,
+   -9.6543
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 71.541,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.07,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.524,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.00622873708944,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

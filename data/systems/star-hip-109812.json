@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-109812",
+ "name": "Gl 851.5",
+ "aliases": [],
+ "cross_references": [
+  "hip:109812",
+  "gl:851.5"
+ ],
+ "position_pc": {
+  "value": [
+   15.92567,
+   -7.894876,
+   9.393669
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 65.572,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.33,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.426,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.02596569790273782,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-79762",
+ "name": "Gl 617B",
+ "aliases": [],
+ "cross_references": [
+  "hip:79762",
+  "gl:617b"
+ ],
+ "position_pc": {
+  "value": [
+   -1.808253,
+   -3.738687,
+   9.906851
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 35.037,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.69,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.5,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M3",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.005321082592667937,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

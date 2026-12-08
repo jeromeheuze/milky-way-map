@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-103544",
+ "name": "GJ 4173",
+ "aliases": [],
+ "cross_references": [
+  "hip:103544",
+  "gl:4173"
+ ],
+ "position_pc": {
+  "value": [
+   14.003196,
+   -14.163107,
+   13.573243
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 78.611,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.21,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.741,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.016595869074375588,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

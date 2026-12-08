@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-92532",
+ "name": "HIP 92532",
+ "aliases": [],
+ "cross_references": [
+  "hip:92532",
+  "hd:174912"
+ ],
+ "position_pc": {
+  "value": [
+   5.312032,
+   -23.277709,
+   19.078198
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 99.681,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.15,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.594,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F8",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.123052347541083,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

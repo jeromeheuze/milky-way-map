@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-14623",
+ "name": "HIP 14623",
+ "aliases": [],
+ "cross_references": [
+  "hip:14623",
+  "hd:19632"
+ ],
+ "position_pc": {
+  "value": [
+   18.27194,
+   19.7447,
+   -12.480438
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 96.725,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.29,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.678,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G3/G5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.9298223905853804,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-50156",
+ "name": "GJ 2079",
+ "aliases": [],
+ "cross_references": [
+  "hip:50156",
+  "gl:2079"
+ ],
+ "position_pc": {
+  "value": [
+   -19.290293,
+   9.58422,
+   8.300755
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 75.29,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.01,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.247,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0Ve",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.04600446663934779,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

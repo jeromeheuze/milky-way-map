@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-58001",
+ "name": "Phecda",
+ "aliases": [
+  "Gamma Ursae Majoris",
+  "64 Ursae Majoris"
+ ],
+ "cross_references": [
+  "hip:58001",
+  "hd:103287"
+ ],
+ "position_pc": {
+  "value": [
+   -15.094867,
+   0.406425,
+   20.552678
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 83.182,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 2.41,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.044,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "A0V SB",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 61.54602373713163,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

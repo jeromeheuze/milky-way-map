@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-58170",
+ "name": "HIP 58170",
+ "aliases": [],
+ "cross_references": [
+  "hip:58170"
+ ],
+ "position_pc": {
+  "value": [
+   -19.100935,
+   0.348479,
+   -15.076892
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 79.376,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.01,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.477,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.008098414473257874,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

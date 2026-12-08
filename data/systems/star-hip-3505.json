@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-3505",
+ "name": "Gl 31.3",
+ "aliases": [],
+ "cross_references": [
+  "hip:3505",
+  "hd:4247",
+  "gl:31.3"
+ ],
+ "position_pc": {
+  "value": [
+   24.325675,
+   4.809987,
+   -10.02159
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 87.231,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.22,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.35,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 5.086276903064366,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

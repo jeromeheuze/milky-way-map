@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-72511",
+ "name": "Gl 563.2B",
+ "aliases": [],
+ "cross_references": [
+  "hip:72511",
+  "gl:563.2b"
+ ],
+ "position_pc": {
+  "value": [
+   -14.5499,
+   -13.2793,
+   -9.6527
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 71.541,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.72,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.48,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.008598050666612,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

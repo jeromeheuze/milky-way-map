@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-34115",
+ "name": "Gl 258",
+ "aliases": [],
+ "cross_references": [
+  "hip:34115",
+  "gl:258"
+ ],
+ "position_pc": {
+  "value": [
+   -1.532346,
+   5.306124,
+   13.870685
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 48.694,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.95,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.527,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0032210687912834312,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

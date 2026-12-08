@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-52596",
+ "name": "HIP 52596",
+ "aliases": [],
+ "cross_references": [
+  "hip:52596"
+ ],
+ "position_pc": {
+  "value": [
+   -11.393975,
+   3.852314,
+   -7.172016
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 45.674,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.22,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.503,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.005551367774352103,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-35296",
+ "name": "Gl 269A",
+ "aliases": [],
+ "cross_references": [
+  "hip:35296",
+  "hd:57095",
+  "gl:269a"
+ ],
+ "position_pc": {
+  "value": [
+   -3.303102,
+   9.393701,
+   -10.670375
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 47.6,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.7,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.975,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.3876144867002412,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

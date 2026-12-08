@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-102333",
+ "name": "Eta Indi",
+ "aliases": [],
+ "cross_references": [
+  "hip:102333",
+  "hd:197157",
+  "gl:4158"
+ ],
+ "position_pc": {
+  "value": [
+   9.78249,
+   -11.249611,
+   -19.027319
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 78.839,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.51,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.278,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "A6:var",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 7.99466002520316,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

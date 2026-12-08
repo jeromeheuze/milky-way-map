@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-660b",
+ "name": "Gl 660B",
+ "aliases": [],
+ "cross_references": [
+  "gl:660b"
+ ],
+ "position_pc": {
+  "value": [
+   -2.250561,
+   -10.55866,
+   -0.349411
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 35.23,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.2,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.0013390598855467367,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

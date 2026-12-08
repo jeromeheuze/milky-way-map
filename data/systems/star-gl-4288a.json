@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-4288a",
+ "name": "GJ 4288A",
+ "aliases": [],
+ "cross_references": [
+  "gl:4288a"
+ ],
+ "position_pc": {
+  "value": [
+   11.506381,
+   -4.279885,
+   -6.903544
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 45.937,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.92,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.007406277836681544,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

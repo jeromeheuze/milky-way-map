@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-84425",
+ "name": "HIP 84425",
+ "aliases": [],
+ "cross_references": [
+  "hip:84425",
+  "hd:155826"
+ ],
+ "position_pc": {
+  "value": [
+   -4.60303,
+   -23.461395,
+   -19.081878
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 99.773,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.95,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.58,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 3.3978171182708308,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

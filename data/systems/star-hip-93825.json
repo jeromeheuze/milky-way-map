@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-93825",
+ "name": "Gamma Coronae Australis A",
+ "aliases": [
+  "Gamma Coronae Australis"
+ ],
+ "cross_references": [
+  "hip:93825",
+  "hd:177474",
+  "gl:743.1a"
+ ],
+ "position_pc": {
+  "value": [
+   3.945759,
+   -13.231884,
+   -10.428815
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 56.438,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.23,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.523,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F7IV-V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 5.301515066784585,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

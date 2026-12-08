@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-26081",
+ "name": "Gl 207.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:26081",
+  "gl:207.1"
+ ],
+ "position_pc": {
+  "value": [
+   1.82052,
+   15.822925,
+   0.540998
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 51.977,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.53,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.576,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2.5Ve",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.005405053537086685,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

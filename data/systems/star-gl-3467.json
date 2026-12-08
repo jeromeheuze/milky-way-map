@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3467",
+ "name": "GJ 3467",
+ "aliases": [],
+ "cross_references": [
+  "gl:3467"
+ ],
+ "position_pc": {
+  "value": [
+   -6.986042,
+   12.328612,
+   1.811564
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 46.594,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.77,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0005520774392808,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-428",
+ "name": "Gl 2",
+ "aliases": [],
+ "cross_references": [
+  "hip:428",
+  "gl:2"
+ ],
+ "position_pc": {
+  "value": [
+   7.843761,
+   0.177365,
+   8.064194
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 36.696,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.95,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.472,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.011545161169214311,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-112909",
+ "name": "Gl 875.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:112909",
+  "gl:875.1"
+ ],
+ "position_pc": {
+  "value": [
+   11.820871,
+   -3.620079,
+   7.651569
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 47.42,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.66,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.5,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M3.5Ve",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.003992087024388079,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

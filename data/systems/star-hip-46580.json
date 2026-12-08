@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-46580",
+ "name": "Gl 349",
+ "aliases": [],
+ "cross_references": [
+  "hip:46580",
+  "hd:82106",
+  "gl:349"
+ ],
+ "position_pc": {
+  "value": [
+   -10.18691,
+   7.822785,
+   1.271847
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 42.096,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.2,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.002,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.19124936418442073,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3613",
+ "name": "GJ 3613",
+ "aliases": [],
+ "cross_references": [
+  "gl:3613"
+ ],
+ "position_pc": {
+  "value": [
+   -14.109265,
+   5.239989,
+   17.029425
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 74.127,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.49,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0018080065521100044,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

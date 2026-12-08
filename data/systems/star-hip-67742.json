@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-67742",
+ "name": "Gl 531",
+ "aliases": [],
+ "cross_references": [
+  "hip:67742",
+  "hd:120780",
+  "gl:531"
+ ],
+ "position_pc": {
+  "value": [
+   -9.492941,
+   -5.079295,
+   -13.258322
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 55.706,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.37,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.891,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K1V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.28628592708721207,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

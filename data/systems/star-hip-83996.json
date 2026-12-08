@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-83996",
+ "name": "Gl 659B",
+ "aliases": [],
+ "cross_references": [
+  "hip:83996",
+  "gl:659b"
+ ],
+ "position_pc": {
+  "value": [
+   -2.531504,
+   -11.467639,
+   16.458114
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 65.944,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.34,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.257,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K8",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.06540335094488949,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

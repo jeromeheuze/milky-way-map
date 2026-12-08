@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-107625",
+ "name": "GJ 9754",
+ "aliases": [],
+ "cross_references": [
+  "hip:107625",
+  "hd:207144",
+  "gl:9754"
+ ],
+ "position_pc": {
+  "value": [
+   15.166903,
+   -9.849431,
+   -15.312886
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 77.288,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.62,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.96,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.17426091898259297,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

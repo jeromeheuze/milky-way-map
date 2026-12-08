@@ -1,0 +1,44 @@
+{
+ "id": "star:hd-137108",
+ "name": "Eta Coronae Borealis B",
+ "aliases": [
+  "2 Coronae Borealis B",
+  "Eta Coronae Borealis",
+  "2 Coronae Borealis"
+ ],
+ "cross_references": [
+  "hd:137108",
+  "gl:584b"
+ ],
+ "position_pc": {
+  "value": [
+   -10.163052,
+   -12.461021,
+   9.391168
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 60.737,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.96,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "G2 V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.2473835142429424,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

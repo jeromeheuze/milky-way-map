@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-76375",
+ "name": "Gl 591",
+ "aliases": [],
+ "cross_references": [
+  "hip:76375",
+  "hd:139323",
+  "gl:591"
+ ],
+ "position_pc": {
+  "value": [
+   -10.103496,
+   -13.898968,
+   14.33231
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 72.982,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.65,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.946,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.37983939015450696,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

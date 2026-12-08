@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3616a",
+ "name": "GJ 3616A",
+ "aliases": [],
+ "cross_references": [
+  "gl:3616a"
+ ],
+ "position_pc": {
+  "value": [
+   -18.165232,
+   6.176413,
+   12.182219
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 74.127,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.55,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0017108029875993287,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-58576",
+ "name": "Gl 454",
+ "aliases": [],
+ "cross_references": [
+  "hip:58576",
+  "hd:104304",
+  "gl:454"
+ ],
+ "position_pc": {
+  "value": [
+   -12.5516,
+   -0.040575,
+   -2.314084
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 41.628,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.54,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.76,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.8629785477669701,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

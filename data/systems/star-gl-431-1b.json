@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-431-1b",
+ "name": "Gl 431.1B",
+ "aliases": [],
+ "cross_references": [
+  "gl:431.1b"
+ ],
+ "position_pc": {
+  "value": [
+   -13.209398,
+   1.600598,
+   24.087023
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 89.751,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.1,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "G3 V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.9532350439205145,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

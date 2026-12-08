@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-43557",
+ "name": "HIP 43557",
+ "aliases": [],
+ "cross_references": [
+  "hip:43557",
+  "hd:75767"
+ ],
+ "position_pc": {
+  "value": [
+   -16.237294,
+   17.370809,
+   3.368416
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 78.328,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.57,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.64,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.1824968703831042,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

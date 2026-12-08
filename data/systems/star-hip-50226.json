@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-50226",
+ "name": "HIP 50226",
+ "aliases": [],
+ "cross_references": [
+  "hip:50226"
+ ],
+ "position_pc": {
+  "value": [
+   -19.697402,
+   9.692531,
+   18.120797
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 92.843,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.52,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.348,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.043732066516964506,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

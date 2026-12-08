@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-49197",
+ "name": "Gl 378.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:49197",
+  "hd:86856",
+  "gl:378.1"
+ ],
+ "position_pc": {
+  "value": [
+   -17.11731,
+   9.637977,
+   19.357242
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 89.949,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.09,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.078,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.15317927158934158,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

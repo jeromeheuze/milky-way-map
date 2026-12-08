@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-83988",
+ "name": "Gl 659A",
+ "aliases": [],
+ "cross_references": [
+  "hip:83988",
+  "hd:155674",
+  "gl:659a"
+ ],
+ "position_pc": {
+  "value": [
+   -2.488009,
+   -11.263427,
+   16.168049
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 64.778,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.85,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.152,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0990831944892767,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

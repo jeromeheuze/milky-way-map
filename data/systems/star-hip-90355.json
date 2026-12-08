@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-90355",
+ "name": "HIP 90355",
+ "aliases": [],
+ "cross_references": [
+  "hip:90355",
+  "hd:169822"
+ ],
+ "position_pc": {
+  "value": [
+   3.253309,
+   -28.368878,
+   4.409075
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 94.238,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.83,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.699,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.5365373995198517,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

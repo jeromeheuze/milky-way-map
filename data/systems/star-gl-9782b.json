@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-9782b",
+ "name": "GJ 9782B",
+ "aliases": [],
+ "cross_references": [
+  "gl:9782b"
+ ],
+ "position_pc": {
+  "value": [
+   22.273746,
+   -9.612433,
+   1.863882
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 79.357,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.7,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "K4:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.010774571314563662,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

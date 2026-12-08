@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-65477",
+ "name": "Alcor",
+ "aliases": [
+  "80 Ursae Majoris"
+ ],
+ "cross_references": [
+  "hip:65477",
+  "hd:116842",
+  "gl:3785"
+ ],
+ "position_pc": {
+  "value": [
+   -13.393436,
+   -5.223608,
+   20.521915
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 81.723,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 3.99,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.169,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "A5V SB",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 13.867558288718882,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

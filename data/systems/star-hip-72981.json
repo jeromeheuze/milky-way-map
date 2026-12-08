@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-72981",
+ "name": "GJ 3874",
+ "aliases": [],
+ "cross_references": [
+  "hip:72981",
+  "gl:3874"
+ ],
+ "position_pc": {
+  "value": [
+   -17.455496,
+   -16.694151,
+   4.234345
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 79.979,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.28,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.377,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.01611387535720001,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

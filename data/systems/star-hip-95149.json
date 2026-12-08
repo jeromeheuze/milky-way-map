@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-95149",
+ "name": "Gl 755",
+ "aliases": [],
+ "cross_references": [
+  "hip:95149",
+  "hd:181321",
+  "gl:755"
+ ],
+ "position_pc": {
+  "value": [
+   5.371773,
+   -14.464361,
+   -10.797322
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 61.423,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.48,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.628,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G1/G2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.7906786279998246,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

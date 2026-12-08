@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-39293",
+ "name": "HIP 39293",
+ "aliases": [],
+ "cross_references": [
+  "hip:39293"
+ ],
+ "position_pc": {
+  "value": [
+   -14.563712,
+   24.710318,
+   -8.863347
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 97.915,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.34,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.478,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.02284546488551827,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

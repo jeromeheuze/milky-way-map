@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-7585",
+ "name": "HIP 7585",
+ "aliases": [],
+ "cross_references": [
+  "hip:7585",
+  "hd:9986"
+ ],
+ "position_pc": {
+  "value": [
+   22.818563,
+   10.360726,
+   5.362628
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 83.587,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.77,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.648,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.120985512875314,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

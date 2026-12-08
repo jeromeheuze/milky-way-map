@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-28774",
+ "name": "HIP 28774",
+ "aliases": [],
+ "cross_references": [
+  "hip:28774",
+  "hd:250962"
+ ],
+ "position_pc": {
+  "value": [
+   -0.437538,
+   22.046102,
+   12.853469
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 83.246,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.58,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.095,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "A0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.08356030182312478,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

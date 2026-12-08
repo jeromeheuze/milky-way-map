@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-74605",
+ "name": "Gl 580.2",
+ "aliases": [],
+ "cross_references": [
+  "hip:74605",
+  "hd:136064",
+  "gl:580.2"
+ ],
+ "position_pc": {
+  "value": [
+   -6.447054,
+   -7.328138,
+   23.386622
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 82.655,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.15,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.55,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F9IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 4.870796664925367,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

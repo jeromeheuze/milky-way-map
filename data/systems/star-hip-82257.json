@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-82257",
+ "name": "GJ 1206",
+ "aliases": [],
+ "cross_references": [
+  "hip:82257",
+  "gl:1206"
+ ],
+ "position_pc": {
+  "value": [
+   -1.679959,
+   -5.203377,
+   9.120323
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 34.683,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.24,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.16,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "DA",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0012508349283740653,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

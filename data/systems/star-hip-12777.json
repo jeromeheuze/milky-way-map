@@ -1,0 +1,49 @@
+{
+ "id": "star:hip-12777",
+ "name": "Theta Persei A",
+ "aliases": [
+  "13 Persei A",
+  "Theta Persei",
+  "13 Persei"
+ ],
+ "cross_references": [
+  "hip:12777",
+  "hd:16895",
+  "gl:107a"
+ ],
+ "position_pc": {
+  "value": [
+   5.480091,
+   4.772164,
+   8.42701
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 36.292,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.1,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.514,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.470586136038431,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

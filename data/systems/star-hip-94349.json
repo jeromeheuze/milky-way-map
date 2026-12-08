@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-94349",
+ "name": "Gl 748",
+ "aliases": [],
+ "cross_references": [
+  "hip:94349",
+  "gl:748"
+ ],
+ "position_pc": {
+  "value": [
+   3.16458,
+   -9.70451,
+   0.514659
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 33.336,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.09,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.542,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M4",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0033327289957613792,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

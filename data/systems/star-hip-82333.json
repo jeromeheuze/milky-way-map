@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-82333",
+ "name": "GJ 3974",
+ "aliases": [],
+ "cross_references": [
+  "hip:82333",
+  "gl:3974"
+ ],
+ "position_pc": {
+  "value": [
+   -5.452465,
+   -17.139459,
+   14.708788
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 75.78,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.67,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.264,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0637382301438346,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

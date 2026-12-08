@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-23437",
+ "name": "Gl 186.1A",
+ "aliases": [],
+ "cross_references": [
+  "hip:23437",
+  "hd:32778",
+  "gl:186.1a"
+ ],
+ "position_pc": {
+  "value": [
+   3.126091,
+   12.14986,
+   -18.656097
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 73.326,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.02,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.636,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.6848571591258553,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

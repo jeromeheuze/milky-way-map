@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-28442",
+ "name": "Gl 225.2A",
+ "aliases": [],
+ "cross_references": [
+  "hip:28442",
+  "hd:40887",
+  "gl:225.2a"
+ ],
+ "position_pc": {
+  "value": [
+   -0.019968,
+   14.048419,
+   -8.450735
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 53.468,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.85,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.137,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K3/K4V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.1695118251531399,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

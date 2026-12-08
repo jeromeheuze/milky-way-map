@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-37349",
+ "name": "Gl 282A",
+ "aliases": [],
+ "cross_references": [
+  "hip:37349",
+  "hd:61606",
+  "gl:282a"
+ ],
+ "position_pc": {
+  "value": [
+   -5.993117,
+   12.853921,
+   -0.891662
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 46.349,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.18,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.891,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.23615655239177166,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

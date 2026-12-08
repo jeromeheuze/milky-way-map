@@ -1,0 +1,40 @@
+{
+ "id": "star:hip-39685",
+ "name": "GJ 3477",
+ "aliases": [],
+ "cross_references": [
+  "hip:39685",
+  "gl:3477"
+ ],
+ "position_pc": {
+  "value": [
+   -8.844181,
+   14.346811,
+   24.88732
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 98.033,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.48,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.492,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.020137242498623874,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

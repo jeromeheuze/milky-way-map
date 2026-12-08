@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-9593b",
+ "name": "GJ 9593B",
+ "aliases": [],
+ "cross_references": [
+  "gl:9593b"
+ ],
+ "position_pc": {
+  "value": [
+   -1.622365,
+   -16.433846,
+   -19.273728
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 82.781,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.2,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "G5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.04668743343920188,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

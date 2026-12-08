@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3193b",
+ "name": "GJ 3193B",
+ "aliases": [],
+ "cross_references": [
+  "gl:3193b"
+ ],
+ "position_pc": {
+  "value": [
+   5.131438,
+   5.21439,
+   -2.179524
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 24.897,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.8,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M3",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.000967386449969,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-83006",
+ "name": "Gl 649.1C",
+ "aliases": [],
+ "cross_references": [
+  "hip:83006",
+  "hd:153525",
+  "gl:649.1c"
+ ],
+ "position_pc": {
+  "value": [
+   -3.23709,
+   -11.614258,
+   13.094445
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 58.056,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.93,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.004,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.1856949101490461,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

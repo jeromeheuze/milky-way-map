@@ -1,0 +1,40 @@
+{
+ "id": "star:hip-43422",
+ "name": "Gl 323A",
+ "aliases": [],
+ "cross_references": [
+  "hip:43422",
+  "gl:323a"
+ ],
+ "position_pc": {
+  "value": [
+   -15.507481,
+   16.819422,
+   3.160075
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 75.325,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.08,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.746,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.10844261957670735,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

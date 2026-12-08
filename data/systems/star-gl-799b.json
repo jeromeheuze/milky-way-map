@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-799b",
+ "name": "Gl 799B",
+ "aliases": [],
+ "cross_references": [
+  "gl:799b"
+ ],
+ "position_pc": {
+  "value": [
+   5.600417,
+   -6.565364,
+   -5.484229
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 33.349,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "dM4.5e",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0036240985589974396,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

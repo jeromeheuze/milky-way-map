@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-78527",
+ "name": "Theta Draconis",
+ "aliases": [
+  "13 Draconis"
+ ],
+ "cross_references": [
+  "hip:78527",
+  "hd:144284",
+  "gl:609.1"
+ ],
+ "position_pc": {
+  "value": [
+   -5.406623,
+   -9.545392,
+   17.947647
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 68.607,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.01,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.528,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F8IV-V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 9.594006315159328,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

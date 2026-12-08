@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-23852",
+ "name": "13 Orionis",
+ "aliases": [],
+ "cross_references": [
+  "hip:23852",
+  "hd:33021",
+  "gl:3334"
+ ],
+ "position_pc": {
+  "value": [
+   6.181471,
+   26.583543,
+   4.553426
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 90.248,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.15,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.625,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G1IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.312064790175594,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

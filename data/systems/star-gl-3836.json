@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3836",
+ "name": "GJ 3836",
+ "aliases": [],
+ "cross_references": [
+  "gl:3836"
+ ],
+ "position_pc": {
+  "value": [
+   -9.580919,
+   -6.418224,
+   11.538322
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 53.207,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M2.5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.005311289818550127,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

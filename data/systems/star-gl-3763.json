@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3763",
+ "name": "GJ 3763",
+ "aliases": [],
+ "cross_references": [
+  "gl:3763"
+ ],
+ "position_pc": {
+  "value": [
+   -22.912988,
+   -7.096694,
+   7.04499
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 81.539,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.99,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.003467368504525313,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

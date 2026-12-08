@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-66993",
+ "name": "HIP 66993",
+ "aliases": [],
+ "cross_references": [
+  "hip:66993"
+ ],
+ "position_pc": {
+  "value": [
+   -19.723825,
+   -9.596468,
+   -15.59052
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 87.771,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.8,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.44,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.012022644346174118,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

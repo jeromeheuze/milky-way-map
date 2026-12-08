@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-49366",
+ "name": "HIP 49366",
+ "aliases": [],
+ "cross_references": [
+  "hip:49366",
+  "hd:87424"
+ ],
+ "position_pc": {
+  "value": [
+   -20.611701,
+   11.35157,
+   -4.885725
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 78.384,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.15,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.891,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.2764394371220334,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

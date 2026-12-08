@@ -1,0 +1,44 @@
+{
+ "id": "star:hd-75632",
+ "name": "Gl 325A",
+ "aliases": [],
+ "cross_references": [
+  "hd:75632",
+  "gl:325a"
+ ],
+ "position_pc": {
+  "value": [
+   -2.578766,
+   2.68337,
+   10.684878
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 36.895,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.7,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.39,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5 V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.03691475581654127,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

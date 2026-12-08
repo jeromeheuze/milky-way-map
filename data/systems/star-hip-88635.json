@@ -1,0 +1,48 @@
+{
+ "id": "star:hip-88635",
+ "name": "Alnasl",
+ "aliases": [
+  "Gamma 2 Sagittarii",
+  "Gamma Sagittarii",
+  "10 Sagittarii"
+ ],
+ "cross_references": [
+  "hip:88635",
+  "hd:165135"
+ ],
+ "position_pc": {
+  "value": [
+   0.648969,
+   -25.602281,
+   -15.040072
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 96.868,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 2.98,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.981,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0III",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 49.38556196176077,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

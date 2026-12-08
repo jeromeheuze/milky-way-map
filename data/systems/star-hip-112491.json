@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-112491",
+ "name": "HIP 112491",
+ "aliases": [],
+ "cross_references": [
+  "hip:112491",
+  "hd:215641"
+ ],
+ "position_pc": {
+  "value": [
+   22.447503,
+   -7.385186,
+   -15.156639
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 91.565,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.58,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.744,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G6V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.6379696226625788,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

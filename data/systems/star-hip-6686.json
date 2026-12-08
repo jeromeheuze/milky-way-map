@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-6686",
+ "name": "Ruchbah",
+ "aliases": [
+  "Delta Cassiopeiae",
+  "37 Cassiopeiae"
+ ],
+ "cross_references": [
+  "hip:6686",
+  "hd:8538"
+ ],
+ "position_pc": {
+  "value": [
+   14.082378,
+   5.53413,
+   26.457567
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 99.408,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 2.66,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.16,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "A5Vv SB",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 69.82324040771711,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

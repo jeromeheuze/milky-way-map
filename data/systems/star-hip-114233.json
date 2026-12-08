@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-114233",
+ "name": "Gl 889.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:114233",
+  "gl:889.1"
+ ],
+ "position_pc": {
+  "value": [
+   15.427469,
+   -3.553485,
+   0.920871
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 51.722,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.9,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.49,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M1V:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.009558725718846901,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

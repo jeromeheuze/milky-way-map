@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3239a",
+ "name": "GJ 3239A",
+ "aliases": [],
+ "cross_references": [
+  "gl:3239a"
+ ],
+ "position_pc": {
+  "value": [
+   12.890017,
+   17.994758,
+   7.132206
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 75.85,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.74,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "g-k",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.003777461093882187,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

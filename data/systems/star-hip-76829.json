@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-76829",
+ "name": "Gl 594",
+ "aliases": [],
+ "cross_references": [
+  "hip:76829",
+  "hd:139664",
+  "gl:594"
+ ],
+ "position_pc": {
+  "value": [
+   -7.060857,
+   -10.196187,
+   -12.256524
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 56.871,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.64,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.413,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F5IV-V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 3.6880771722615435,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

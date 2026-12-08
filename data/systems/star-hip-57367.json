@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-57367",
+ "name": "Gl 440",
+ "aliases": [],
+ "cross_references": [
+  "hip:57367",
+  "gl:440"
+ ],
+ "position_pc": {
+  "value": [
+   -1.955207,
+   0.122023,
+   -4.170954
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 15.03,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.5,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.196,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "DC:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0004647292416762,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

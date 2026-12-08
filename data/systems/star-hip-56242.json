@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-56242",
+ "name": "88 Leonis A",
+ "aliases": [
+  "88 Leonis"
+ ],
+ "cross_references": [
+  "hip:56242",
+  "hd:100180",
+  "gl:3669a"
+ ],
+ "position_pc": {
+  "value": [
+   -22.425551,
+   2.778437,
+   5.787008
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 76.08,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.27,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.57,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.4709570767969766,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

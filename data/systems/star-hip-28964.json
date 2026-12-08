@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-28964",
+ "name": "HIP 28964",
+ "aliases": [],
+ "cross_references": [
+  "hip:28964",
+  "hd:42505"
+ ],
+ "position_pc": {
+  "value": [
+   -0.360693,
+   12.27841,
+   -23.781536
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 87.301,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.4,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.107,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.10844261957670735,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

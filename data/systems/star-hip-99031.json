@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-99031",
+ "name": "27 Cygni",
+ "aliases": [],
+ "cross_references": [
+  "hip:99031",
+  "hd:191026"
+ ],
+ "position_pc": {
+  "value": [
+   10.15194,
+   -16.507748,
+   14.065856
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 78.103,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.38,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.85,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 3.518843888209582,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

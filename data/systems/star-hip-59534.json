@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-59534",
+ "name": "GJ 3714",
+ "aliases": [],
+ "cross_references": [
+  "hip:59534",
+  "gl:3714"
+ ],
+ "position_pc": {
+  "value": [
+   -23.438318,
+   -1.278675,
+   19.470063
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 99.468,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.38,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.456,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.022719564377352668,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

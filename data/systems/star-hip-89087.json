@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-89087",
+ "name": "GJ 4043",
+ "aliases": [],
+ "cross_references": [
+  "hip:89087",
+  "gl:4043"
+ ],
+ "position_pc": {
+  "value": [
+   0.822409,
+   -17.219041,
+   20.523213
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 87.418,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.27,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K7",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.06257487633544402,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-111960",
+ "name": "Gl 868",
+ "aliases": [],
+ "cross_references": [
+  "hip:111960",
+  "hd:214749",
+  "gl:868"
+ ],
+ "position_pc": {
+  "value": [
+   11.075688,
+   -3.991693,
+   -6.708276
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 44.195,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.83,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.143,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K4/K5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.11803206356517291,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

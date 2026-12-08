@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-38325",
+ "name": "HIP 38325",
+ "aliases": [],
+ "cross_references": [
+  "hip:38325",
+  "hd:63332"
+ ],
+ "position_pc": {
+  "value": [
+   -8.083066,
+   15.347911,
+   23.988747
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 96.553,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.03,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.496,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F6V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.9566505650829416,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

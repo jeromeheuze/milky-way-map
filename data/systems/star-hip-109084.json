@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-109084",
+ "name": "GJ 4254",
+ "aliases": [],
+ "cross_references": [
+  "hip:109084",
+  "gl:4254"
+ ],
+ "position_pc": {
+  "value": [
+   19.101981,
+   -10.387186,
+   -4.587689
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 72.479,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.12,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.408,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.03851234824289316,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

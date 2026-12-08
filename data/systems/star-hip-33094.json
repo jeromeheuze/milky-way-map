@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-33094",
+ "name": "GJ 9219",
+ "aliases": [],
+ "cross_references": [
+  "hip:33094",
+  "hd:50806",
+  "gl:9219"
+ ],
+ "position_pc": {
+  "value": [
+   -5.268365,
+   22.128964,
+   -12.371325
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 84.453,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.05,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.708,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G3/G5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.2202403953450753,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

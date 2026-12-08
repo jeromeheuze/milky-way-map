@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-17491",
+ "name": "Gl 150.2",
+ "aliases": [],
+ "cross_references": [
+  "hip:17491",
+  "hd:23140",
+  "gl:150.2"
+ ],
+ "position_pc": {
+  "value": [
+   9.996182,
+   14.934075,
+   18.632638
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 84.431,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.72,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.864,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.4764309868054154,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

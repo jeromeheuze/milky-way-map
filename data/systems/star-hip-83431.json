@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-83431",
+ "name": "Epsilon 2 Arae",
+ "aliases": [
+  "Epsilon Arae"
+ ],
+ "cross_references": [
+  "hip:83431",
+  "hd:153580",
+  "gl:3985"
+ ],
+ "position_pc": {
+  "value": [
+   -4.001009,
+   -15.795945,
+   -21.811057
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 88.798,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.27,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.498,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F6V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 5.035006087879046,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

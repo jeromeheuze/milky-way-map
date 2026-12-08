@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-109816",
+ "name": "HIP 109816",
+ "aliases": [],
+ "cross_references": [
+  "hip:109816",
+  "hd:210975"
+ ],
+ "position_pc": {
+  "value": [
+   21.926342,
+   -10.86287,
+   -15.474046
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 94.428,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.52,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.07,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K3/K4V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.11355336278419369,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

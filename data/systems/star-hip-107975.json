@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-107975",
+ "name": "15 Pegasi",
+ "aliases": [],
+ "cross_references": [
+  "hip:107975",
+  "hd:207978",
+  "gl:4234"
+ ],
+ "position_pc": {
+  "value": [
+   20.428477,
+   -12.703413,
+   13.221459
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 89.53,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.52,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.426,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F6IVwvar",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 4.066305463404283,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

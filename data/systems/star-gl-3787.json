@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3787",
+ "name": "GJ 3787",
+ "aliases": [],
+ "cross_references": [
+  "gl:3787"
+ ],
+ "position_pc": {
+  "value": [
+   -12.339552,
+   -5.137691,
+   -17.144329
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 70.903,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.1,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0023680997938737903,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-85235",
+ "name": "Gl 675",
+ "aliases": [],
+ "cross_references": [
+  "hip:85235",
+  "hd:158633",
+  "gl:675"
+ ],
+ "position_pc": {
+  "value": [
+   -0.75131,
+   -4.88157,
+   11.811056
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 41.756,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.44,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.759,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.3787913037851566,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

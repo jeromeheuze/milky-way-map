@@ -1,0 +1,40 @@
+{
+ "id": "star:hip-15406",
+ "name": "GJ 3216",
+ "aliases": [],
+ "cross_references": [
+  "hip:15406",
+  "gl:3216"
+ ],
+ "position_pc": {
+  "value": [
+   14.359466,
+   16.90795,
+   14.22237
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 85.944,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.33,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.474,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.01776642308203613,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

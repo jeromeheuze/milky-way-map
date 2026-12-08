@@ -1,0 +1,43 @@
+{
+ "id": "star:gl-231-1b",
+ "name": "Gl 231.1B",
+ "aliases": [],
+ "cross_references": [
+  "gl:231.1b"
+ ],
+ "position_pc": {
+  "value": [
+   -1.441189,
+   19.189238,
+   1.724017
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 63.013,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.42,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.41,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "m+",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.001393156802945302,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

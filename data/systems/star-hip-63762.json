@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-63762",
+ "name": "HIP 63762",
+ "aliases": [],
+ "cross_references": [
+  "hip:63762",
+  "hd:115675"
+ ],
+ "position_pc": {
+  "value": [
+   -1.196618,
+   -0.34379,
+   24.708853
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 80.692,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.77,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.102,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.16550076287699894,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

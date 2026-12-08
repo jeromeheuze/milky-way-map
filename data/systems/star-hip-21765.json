@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-21765",
+ "name": "GJ 9163",
+ "aliases": [],
+ "cross_references": [
+  "hip:21765",
+  "gl:9163"
+ ],
+ "position_pc": {
+  "value": [
+   6.607263,
+   18.274199,
+   -3.145941
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 64.204,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.27,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.49,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0V...",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.02632691674218491,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-15442",
+ "name": "Gl 135",
+ "aliases": [],
+ "cross_references": [
+  "hip:15442",
+  "hd:20619",
+  "gl:135"
+ ],
+ "position_pc": {
+  "value": [
+   16.273122,
+   19.227956,
+   -1.251026
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 82.259,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.05,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.655,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.8386871712481635,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

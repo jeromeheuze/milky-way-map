@@ -1,0 +1,47 @@
+{
+ "id": "star:hd-155885",
+ "name": "Guniibuu B",
+ "aliases": [
+  "36 Ophiuchi B",
+  "36 Ophiuchi"
+ ],
+ "cross_references": [
+  "hd:155885",
+  "gl:663b"
+ ],
+ "position_pc": {
+  "value": [
+   -1.036233,
+   -5.250282,
+   -2.680239
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 19.521,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.07,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.85,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K1 Ve",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.29241523778433354,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

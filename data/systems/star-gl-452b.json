@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-452b",
+ "name": "Gl 452B",
+ "aliases": [],
+ "cross_references": [
+  "gl:452b"
+ ],
+ "position_pc": {
+  "value": [
+   -20.38451,
+   0.597944,
+   -2.639625
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 67.069,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 19.4,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "f",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 6.3973483548e-06,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3504",
+ "name": "GJ 3504",
+ "aliases": [],
+ "cross_references": [
+  "gl:3504"
+ ],
+ "position_pc": {
+  "value": [
+   -12.149522,
+   15.478864,
+   -0.541394
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 64.204,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 18.44,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.42036512405e-05,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

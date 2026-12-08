@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-28634",
+ "name": "HIP 28634",
+ "aliases": [],
+ "cross_references": [
+  "hip:28634",
+  "hd:40650"
+ ],
+ "position_pc": {
+  "value": [
+   -0.230766,
+   19.21456,
+   21.199319
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 93.321,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.49,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.567,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.8080065521100075,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

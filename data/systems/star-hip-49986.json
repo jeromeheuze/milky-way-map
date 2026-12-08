@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-49986",
+ "name": "Gl 382",
+ "aliases": [],
+ "cross_references": [
+  "hip:49986",
+  "gl:382"
+ ],
+ "position_pc": {
+  "value": [
+   -7.001078,
+   3.555904,
+   -0.514073
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 25.666,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.26,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.487,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M3",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.010665961212302578,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

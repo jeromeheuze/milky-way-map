@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-356b",
+ "name": "Gl 356B",
+ "aliases": [],
+ "cross_references": [
+  "gl:356b"
+ ],
+ "position_pc": {
+  "value": [
+   -7.32672,
+   5.339644,
+   6.541129
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 36.462,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.0006867521061488,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

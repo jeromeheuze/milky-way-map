@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3152b",
+ "name": "GJ 3152B",
+ "aliases": [],
+ "cross_references": [
+  "gl:3152b"
+ ],
+ "position_pc": {
+  "value": [
+   16.162425,
+   11.361043,
+   15.32001
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 81.539,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 16.7,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "k",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0001137627285823,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-79537",
+ "name": "Gl 615",
+ "aliases": [],
+ "cross_references": [
+  "hip:79537",
+  "hd:145417",
+  "gl:615"
+ ],
+ "position_pc": {
+  "value": [
+   -3.328428,
+   -6.661907,
+   -11.721426
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 45.293,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.53,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.815,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.16338041693006802,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-84062",
+ "name": "GJ 3993",
+ "aliases": [],
+ "cross_references": [
+  "hip:84062",
+  "hd:155902",
+  "gl:3993"
+ ],
+ "position_pc": {
+  "value": [
+   -3.314929,
+   -15.312868,
+   23.814627
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 92.975,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.98,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.705,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.1428783347897713,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-69526",
+ "name": "GJ 3833",
+ "aliases": [],
+ "cross_references": [
+  "hip:69526",
+  "hd:124642",
+  "gl:3833"
+ ],
+ "position_pc": {
+  "value": [
+   -12.559829,
+   -8.309332,
+   8.770999
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 56.842,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.03,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.064,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.16233045277654592,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

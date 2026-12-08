@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-6390",
+ "name": "GJ 3091A",
+ "aliases": [],
+ "cross_references": [
+  "hip:6390",
+  "hd:8326",
+  "gl:3091a"
+ ],
+ "position_pc": {
+  "value": [
+   24.688175,
+   9.246112,
+   -13.370615
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 96.411,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.76,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.97,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.2383416820673152,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

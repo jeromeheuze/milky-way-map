@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-4022",
+ "name": "GJ 4022",
+ "aliases": [],
+ "cross_references": [
+  "gl:4022"
+ ],
+ "position_pc": {
+  "value": [
+   -1.051572,
+   -13.929949,
+   -12.156709
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 60.399,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.55,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M3",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0028523315122990084,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

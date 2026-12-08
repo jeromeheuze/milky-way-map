@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-39903",
+ "name": "Gl 297.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:39903",
+  "hd:68456",
+  "gl:297.1"
+ ],
+ "position_pc": {
+  "value": [
+   -5.120016,
+   8.113858,
+   -17.525983
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 65.166,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.74,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.437,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 4.417738448896477,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

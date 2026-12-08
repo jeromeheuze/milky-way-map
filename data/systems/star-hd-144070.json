@@ -1,0 +1,47 @@
+{
+ "id": "star:hd-144070",
+ "name": "Graffias",
+ "aliases": [
+  "Xi Scorpii A",
+  "Xi Scorpii"
+ ],
+ "cross_references": [
+  "hd:144070",
+  "gl:9540a"
+ ],
+ "position_pc": {
+  "value": [
+   -11.530023,
+   -20.879358,
+   -4.798287
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 79.357,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.84,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.45,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F6 IV-V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 5.975854297155728,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

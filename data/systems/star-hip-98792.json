@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-98792",
+ "name": "Gl 778",
+ "aliases": [],
+ "cross_references": [
+  "hip:98792",
+  "hd:190404",
+  "gl:778"
+ ],
+ "position_pc": {
+  "value": [
+   7.448189,
+   -12.411958,
+   6.246207
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 51.42,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.28,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.815,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K1V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.2652161705507879,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

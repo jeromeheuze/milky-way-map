@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-49526",
+ "name": "GJ 3585",
+ "aliases": [],
+ "cross_references": [
+  "hip:49526",
+  "gl:3585"
+ ],
+ "position_pc": {
+  "value": [
+   -13.580078,
+   7.317446,
+   13.75119
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 67.402,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.32,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.492,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.011025543321022228,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

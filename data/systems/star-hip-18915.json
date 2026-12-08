@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-18915",
+ "name": "Gl 158",
+ "aliases": [],
+ "cross_references": [
+  "hip:18915",
+  "hd:25329",
+  "gl:158"
+ ],
+ "position_pc": {
+  "value": [
+   7.281111,
+   13.034688,
+   10.560881
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 59.648,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.51,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.863,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K1V...",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.11492115972032405,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

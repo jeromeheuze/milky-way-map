@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-17346",
+ "name": "Gl 149A",
+ "aliases": [],
+ "cross_references": [
+  "hip:17346",
+  "gl:149a"
+ ],
+ "position_pc": {
+  "value": [
+   13.513559,
+   19.799855,
+   -10.9076
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 85.899,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.2,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.128,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.12624087614670473,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-106106",
+ "name": "Gl 829",
+ "aliases": [],
+ "cross_references": [
+  "hip:106106",
+  "gl:829"
+ ],
+ "position_pc": {
+  "value": [
+   5.062257,
+   -3.897986,
+   2.03206
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 21.868,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.33,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.62,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M4",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.002889348981559078,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

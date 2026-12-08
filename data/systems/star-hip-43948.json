@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-43948",
+ "name": "Gl 330",
+ "aliases": [],
+ "cross_references": [
+  "hip:43948",
+  "gl:330"
+ ],
+ "position_pc": {
+  "value": [
+   -11.628812,
+   11.929173,
+   3.433915
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 55.478,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.511,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.01449439191287786,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

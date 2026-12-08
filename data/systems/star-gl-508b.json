@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-508b",
+ "name": "Gl 508B",
+ "aliases": [],
+ "cross_references": [
+  "gl:508b"
+ ],
+ "position_pc": {
+  "value": [
+   -6.552547,
+   -2.377192,
+   7.681131
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 33.83,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.8,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.01126159746907865,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,35 @@
+{
+ "id": "star:hip-115064",
+ "name": "HIP 115064",
+ "aliases": [],
+ "cross_references": [
+  "hip:115064"
+ ],
+ "position_pc": {
+  "value": [
+   10.712884,
+   -1.966966,
+   -5.078648
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 39.197,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.57,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.0029621019360527643,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

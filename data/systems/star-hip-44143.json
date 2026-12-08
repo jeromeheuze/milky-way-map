@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-44143",
+ "name": "Gl 333.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:44143",
+  "hd:77370",
+  "gl:333.1"
+ ],
+ "position_pc": {
+  "value": [
+   -9.573451,
+   9.623453,
+   -22.66639
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 86.171,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.17,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.417,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 5.199959965335158,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

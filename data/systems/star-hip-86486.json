@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-86486",
+ "name": "Lambda Arae",
+ "aliases": [],
+ "cross_references": [
+  "hip:86486",
+  "hd:160032",
+  "gl:686.2"
+ ],
+ "position_pc": {
+  "value": [
+   -1.192144,
+   -13.903682,
+   -16.290191
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 69.961,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.76,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.415,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F3IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 4.998043135782391,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

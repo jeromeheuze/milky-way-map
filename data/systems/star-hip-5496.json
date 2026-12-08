@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-5496",
+ "name": "Gl 54",
+ "aliases": [],
+ "cross_references": [
+  "hip:5496",
+  "gl:54"
+ ],
+ "position_pc": {
+  "value": [
+   2.996021,
+   0.950129,
+   -7.567468
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 26.725,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.8,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.568,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.007027486176561337,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

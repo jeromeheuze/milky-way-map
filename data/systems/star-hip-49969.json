@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-49969",
+ "name": "Gl 381",
+ "aliases": [],
+ "cross_references": [
+  "hip:49969",
+  "gl:381"
+ ],
+ "position_pc": {
+  "value": [
+   -10.979393,
+   5.589562,
+   -0.577721
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 40.226,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.64,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.566,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0073451386815711435,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

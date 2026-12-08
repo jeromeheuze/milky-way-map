@@ -1,0 +1,48 @@
+{
+ "id": "star:hip-107556",
+ "name": "Deneb Algedi",
+ "aliases": [
+  "Delta Capricorni",
+  "49 Capricorni"
+ ],
+ "cross_references": [
+  "hip:107556",
+  "hd:207098",
+  "gl:837"
+ ],
+ "position_pc": {
+  "value": [
+   9.534405,
+   -6.248606,
+   -3.296196
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 38.704,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 2.85,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.18,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "A5mF2 (IV)",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 8.8879171988482,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

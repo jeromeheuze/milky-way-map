@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-537b",
+ "name": "Gl 537B",
+ "aliases": [],
+ "cross_references": [
+  "gl:537b"
+ ],
+ "position_pc": {
+  "value": [
+   -6.665833,
+   -3.948051,
+   8.118491
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 36.606,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.95,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "dM3  e",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.011492115972032401,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

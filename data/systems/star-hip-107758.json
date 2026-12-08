@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-107758",
+ "name": "GJ 9757",
+ "aliases": [],
+ "cross_references": [
+  "hip:107758",
+  "gl:9757"
+ ],
+ "position_pc": {
+  "value": [
+   24.786484,
+   -15.826397,
+   -6.080803
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 97.945,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.85,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.367,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.03590872623694511,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

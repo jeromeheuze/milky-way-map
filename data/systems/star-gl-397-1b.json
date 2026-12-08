@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-397-1b",
+ "name": "Gl 397.1B",
+ "aliases": [],
+ "cross_references": [
+  "gl:397.1b"
+ ],
+ "position_pc": {
+  "value": [
+   -8.802786,
+   3.578632,
+   14.681807
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 57.04,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 16.2,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 8.82266928218e-05,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3617b",
+ "name": "GJ 3617B",
+ "aliases": [],
+ "cross_references": [
+  "gl:3617b"
+ ],
+ "position_pc": {
+  "value": [
+   -18.167135,
+   6.174125,
+   12.18054
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 74.127,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 15.5,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0002839226239425,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-61100",
+ "name": "GJ 1160",
+ "aliases": [],
+ "cross_references": [
+  "hip:61100",
+  "hd:109011",
+  "gl:1160"
+ ],
+ "position_pc": {
+  "value": [
+   -14.220515,
+   -1.955254,
+   20.590817
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 81.867,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.08,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.941,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.32151408248326907,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

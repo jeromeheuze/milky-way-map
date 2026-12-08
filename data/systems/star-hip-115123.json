@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-115123",
+ "name": "GJ 1283",
+ "aliases": [],
+ "cross_references": [
+  "hip:115123",
+  "hd:219764",
+  "gl:1283"
+ ],
+ "position_pc": {
+  "value": [
+   9.394553,
+   -1.695005,
+   -16.887125
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 63.27,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.93,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.154,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.08782132798980062,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

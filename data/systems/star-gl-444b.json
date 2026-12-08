@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-444b",
+ "name": "Gl 444B",
+ "aliases": [],
+ "cross_references": [
+  "gl:444b"
+ ],
+ "position_pc": {
+  "value": [
+   -24.087436,
+   1.360685,
+   -5.05048
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 80.394,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 14.2,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.0011056050150387027,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

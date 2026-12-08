@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-116763",
+ "name": "Gl 902.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:116763",
+  "hd:222335",
+  "gl:902.1"
+ ],
+ "position_pc": {
+  "value": [
+   15.558975,
+   -1.371145,
+   -10.044114
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 60.568,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.18,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.802,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K1V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.4032737929761128,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

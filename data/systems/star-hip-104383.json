@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-104383",
+ "name": "GJ 9721A",
+ "aliases": [],
+ "cross_references": [
+  "hip:104383",
+  "gl:9721a"
+ ],
+ "position_pc": {
+  "value": [
+   19.810919,
+   -18.351883,
+   -2.090682
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 88.341,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.45,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.15,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M1",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.10607181496353149,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

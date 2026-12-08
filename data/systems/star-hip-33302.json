@@ -1,0 +1,46 @@
+{
+ "id": "star:hip-33302",
+ "name": "Pi Canis Majoris",
+ "aliases": [
+  "19 Canis Majoris"
+ ],
+ "cross_references": [
+  "hip:33302",
+  "hd:51199"
+ ],
+ "position_pc": {
+  "value": [
+   -6.675726,
+   26.963324,
+   -10.185168
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 96.496,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.66,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.374,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F2IV/V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 10.423174293933036,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

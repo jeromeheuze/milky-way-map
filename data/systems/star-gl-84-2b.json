@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-84-2b",
+ "name": "Gl 84.2B",
+ "aliases": [],
+ "cross_references": [
+  "gl:84.2b"
+ ],
+ "position_pc": {
+  "value": [
+   10.839224,
+   6.704502,
+   12.828212
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 58.98,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 14.2,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.0005948397740692,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

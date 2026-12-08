@@ -1,0 +1,40 @@
+{
+ "id": "star:hip-111766",
+ "name": "Gl 865",
+ "aliases": [],
+ "cross_references": [
+  "hip:111766",
+  "gl:865"
+ ],
+ "position_pc": {
+  "value": [
+   5.147553,
+   -1.911906,
+   -11.981825
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 42.989,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.5,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.593,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.003801893963205609,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

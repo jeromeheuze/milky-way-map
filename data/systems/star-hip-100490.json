@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-100490",
+ "name": "Gl 788.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:100490",
+  "gl:788.1"
+ ],
+ "position_pc": {
+  "value": [
+   5.943427,
+   -8.278841,
+   -16.491963
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 63.233,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.455,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.01884516741721552,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

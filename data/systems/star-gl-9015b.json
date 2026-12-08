@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-9015b",
+ "name": "GJ 9015B",
+ "aliases": [],
+ "cross_references": [
+  "gl:9015b"
+ ],
+ "position_pc": {
+  "value": [
+   9.390884,
+   1.350914,
+   -18.645473
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 68.234,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "A",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.5177491558612486,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

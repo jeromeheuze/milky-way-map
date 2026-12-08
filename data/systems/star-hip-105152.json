@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-105152",
+ "name": "Gl 825.3",
+ "aliases": [],
+ "cross_references": [
+  "hip:105152",
+  "hd:202751",
+  "gl:825.3"
+ ],
+ "position_pc": {
+  "value": [
+   15.072038,
+   -12.867099,
+   0.055887
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 64.637,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.15,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.99,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.18793168168032676,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

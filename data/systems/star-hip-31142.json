@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-31142",
+ "name": "HIP 31142",
+ "aliases": [],
+ "cross_references": [
+  "hip:31142",
+  "hd:258728"
+ ],
+ "position_pc": {
+  "value": [
+   -3.478644,
+   24.722687,
+   17.174408
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 98.835,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.86,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.237,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.09094943385552946,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

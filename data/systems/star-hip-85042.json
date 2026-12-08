@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-85042",
+ "name": "HIP 85042",
+ "aliases": [],
+ "cross_references": [
+  "hip:85042",
+  "hd:157347"
+ ],
+ "position_pc": {
+  "value": [
+   -3.147694,
+   -19.250686,
+   -0.813525
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 63.677,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.28,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.68,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.021409751989849,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

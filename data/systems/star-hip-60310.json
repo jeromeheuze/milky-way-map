@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-60310",
+ "name": "HIP 60310",
+ "aliases": [],
+ "cross_references": [
+  "hip:60310",
+  "hd:107576"
+ ],
+ "position_pc": {
+  "value": [
+   -18.527805,
+   -1.783816,
+   -16.214268
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 80.513,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.54,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.064,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K4V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.20361042011319685,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

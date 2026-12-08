@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3444",
+ "name": "GJ 3444",
+ "aliases": [],
+ "cross_references": [
+  "gl:3444"
+ ],
+ "position_pc": {
+  "value": [
+   -3.774298,
+   8.889735,
+   15.405677
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 59.301,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 17.4,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M6  :",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 3.1564578913e-05,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

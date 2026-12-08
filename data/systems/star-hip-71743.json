@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-71743",
+ "name": "HIP 71743",
+ "aliases": [],
+ "cross_references": [
+  "hip:71743",
+  "hd:128987"
+ ],
+ "position_pc": {
+  "value": [
+   -17.385587,
+   -14.655385,
+   -6.610141
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 77.233,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.24,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.71,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G6V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.6205831792990614,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

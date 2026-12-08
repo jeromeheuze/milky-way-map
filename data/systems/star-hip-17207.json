@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-17207",
+ "name": "Gl 148",
+ "aliases": [],
+ "cross_references": [
+  "hip:17207",
+  "gl:148"
+ ],
+ "position_pc": {
+  "value": [
+   13.662831,
+   19.727104,
+   1.514515
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 78.422,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.61,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.36,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "Mp",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.07211074791828993,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

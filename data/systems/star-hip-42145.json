@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-42145",
+ "name": "HIP 42145",
+ "aliases": [],
+ "cross_references": [
+  "hip:42145",
+  "hd:72614"
+ ],
+ "position_pc": {
+  "value": [
+   -13.33616,
+   16.547687,
+   18.962312
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 92.896,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.74,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.923,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.2255277566745248,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

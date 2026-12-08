@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-98819",
+ "name": "15 Sagittae",
+ "aliases": [],
+ "cross_references": [
+  "hip:98819",
+  "hd:190406",
+  "gl:779"
+ ],
+ "position_pc": {
+  "value": [
+   8.754808,
+   -14.555518,
+   5.215768
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 57.952,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.8,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G1V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.3158306550959187,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

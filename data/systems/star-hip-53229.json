@@ -1,0 +1,46 @@
+{
+ "id": "star:hip-53229",
+ "name": "Praecipua",
+ "aliases": [
+  "46 Leonis Minoris"
+ ],
+ "cross_references": [
+  "hip:53229",
+  "hd:94264"
+ ],
+ "position_pc": {
+  "value": [
+   -23.041794,
+   6.900625,
+   16.355475
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 94.868,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 3.79,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.04,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0III-IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 22.4491550756959,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

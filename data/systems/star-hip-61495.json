@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-61495",
+ "name": "Gl 477",
+ "aliases": [],
+ "cross_references": [
+  "hip:61495",
+  "gl:477"
+ ],
+ "position_pc": {
+  "value": [
+   -13.040973,
+   -2.063944,
+   -13.643353
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 61.924,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.09,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.482,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M1",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.011502705477901137,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

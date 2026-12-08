@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-90265",
+ "name": "GJ 4057",
+ "aliases": [],
+ "cross_references": [
+  "hip:90265",
+  "hd:336196",
+  "gl:4057"
+ ],
+ "position_pc": {
+  "value": [
+   2.168963,
+   -19.741066,
+   9.107057
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 71.26,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.85,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.605,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0190020300257723,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

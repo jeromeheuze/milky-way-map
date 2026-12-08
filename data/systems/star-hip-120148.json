@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-120148",
+ "name": "HIP 120148",
+ "aliases": [],
+ "cross_references": [
+  "hip:120148"
+ ],
+ "position_pc": {
+  "value": [
+   12.551392,
+   -21.093765,
+   8.981003
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 85.247,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.57,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.375,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.03518843888209581,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

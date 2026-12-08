@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-32076",
+ "name": "HIP 32076",
+ "aliases": [],
+ "cross_references": [
+  "hip:32076",
+  "hd:48286"
+ ],
+ "position_pc": {
+  "value": [
+   -5.296259,
+   28.51583,
+   -7.888368
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 98.033,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.97,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.563,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.282330582656021,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

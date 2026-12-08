@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3120",
+ "name": "GJ 3120",
+ "aliases": [],
+ "cross_references": [
+  "gl:3120"
+ ],
+ "position_pc": {
+  "value": [
+   14.701111,
+   7.766667,
+   6.514002
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 58.242,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.9,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M4",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0007648917910071,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

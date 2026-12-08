@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-88972",
+ "name": "Gl 706",
+ "aliases": [],
+ "cross_references": [
+  "hip:88972",
+  "hd:166620",
+  "gl:706"
+ ],
+ "position_pc": {
+  "value": [
+   0.362378,
+   -8.624863,
+   6.856197
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 35.956,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.38,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.876,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.29702978440178623,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

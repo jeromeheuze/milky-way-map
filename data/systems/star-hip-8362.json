@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-8362",
+ "name": "Gl 75",
+ "aliases": [],
+ "cross_references": [
+  "hip:8362",
+  "hd:10780",
+  "gl:75"
+ ],
+ "position_pc": {
+  "value": [
+   3.955256,
+   2.009812,
+   9.03725
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 32.836,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.63,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.804,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.4943106869868351,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

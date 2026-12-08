@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3094b",
+ "name": "GJ 3094B",
+ "aliases": [],
+ "cross_references": [
+  "gl:3094b"
+ ],
+ "position_pc": {
+  "value": [
+   13.51852,
+   5.104909,
+   0.13434
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 47.133,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 15.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0001818025623774,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

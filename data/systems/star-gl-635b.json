@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-635b",
+ "name": "Gl 635B",
+ "aliases": [],
+ "cross_references": [
+  "gl:635b"
+ ],
+ "position_pc": {
+  "value": [
+   -3.096312,
+   -8.657766,
+   5.656936
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 35.211,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.4,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "K0 V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.7021016602403143,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

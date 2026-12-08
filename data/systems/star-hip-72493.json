@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-72493",
+ "name": "HIP 72493",
+ "aliases": [],
+ "cross_references": [
+  "hip:72493",
+  "hd:130042"
+ ],
+ "position_pc": {
+  "value": [
+   -7.129594,
+   -6.498545,
+   -22.9894
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 81.315,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.26,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.836,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.6754605666335008,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

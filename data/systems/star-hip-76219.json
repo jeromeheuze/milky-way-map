@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-76219",
+ "name": "37 Librae",
+ "aliases": [],
+ "cross_references": [
+  "hip:76219",
+  "hd:138716"
+ ],
+ "position_pc": {
+  "value": [
+   -16.923971,
+   -22.908696,
+   -5.055242
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 94.347,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.61,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K1IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 10.442392185431741,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

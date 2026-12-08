@@ -1,0 +1,40 @@
+{
+ "id": "star:hip-59406",
+ "name": "GJ 3708A",
+ "aliases": [],
+ "cross_references": [
+  "hip:59406",
+  "gl:3708a"
+ ],
+ "position_pc": {
+  "value": [
+   -11.819291,
+   -0.577852,
+   -4.297789
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 41.062,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.67,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.558,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.0029648313895243392,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

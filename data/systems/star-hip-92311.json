@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-92311",
+ "name": "Gl 728",
+ "aliases": [],
+ "cross_references": [
+  "hip:92311",
+  "hd:229590",
+  "gl:728"
+ ],
+ "position_pc": {
+  "value": [
+   3.432024,
+   -15.852132,
+   5.094962
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 55.45,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.17,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.284,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.05405053537086683,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

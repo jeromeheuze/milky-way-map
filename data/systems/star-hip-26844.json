@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-26844",
+ "name": "GJ 9188",
+ "aliases": [],
+ "cross_references": [
+  "hip:26844",
+  "gl:9188"
+ ],
+ "position_pc": {
+  "value": [
+   1.617424,
+   20.529686,
+   5.648073
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 69.647,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.72,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.689,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.02045502431109352,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

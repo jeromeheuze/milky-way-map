@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-8070",
+ "name": "Gl 69",
+ "aliases": [],
+ "cross_references": [
+  "hip:8070",
+  "hd:10436",
+  "gl:69"
+ ],
+ "position_pc": {
+  "value": [
+   5.386964,
+   2.618057,
+   12.184745
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 44.285,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.42,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.202,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.06880183161430377,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

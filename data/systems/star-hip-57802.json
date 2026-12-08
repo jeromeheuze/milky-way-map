@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-57802",
+ "name": "Gl 450",
+ "aliases": [],
+ "cross_references": [
+  "hip:57802",
+  "gl:450"
+ ],
+ "position_pc": {
+  "value": [
+   -7.003872,
+   0.27144,
+   4.957603
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 28.001,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.76,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.477,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M1V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.00800940030533287,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

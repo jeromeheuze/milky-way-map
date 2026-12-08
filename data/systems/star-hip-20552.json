@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-20552",
+ "name": "GJ 9155A",
+ "aliases": [],
+ "cross_references": [
+  "hip:20552",
+  "hd:28255",
+  "gl:9155a"
+ ],
+ "position_pc": {
+  "value": [
+   6.112415,
+   13.761577,
+   -23.250573
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 90.348,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.28,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.659,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G4V+...",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.0549440413453026,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,35 @@
+{
+ "id": "star:hip-21086",
+ "name": "HIP 21086",
+ "aliases": [],
+ "cross_references": [
+  "hip:21086"
+ ],
+ "position_pc": {
+  "value": [
+   7.024122,
+   17.201502,
+   -4.46576
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 62.327,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.47,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.008211074640850875,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

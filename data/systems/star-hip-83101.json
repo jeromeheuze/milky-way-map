@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-83101",
+ "name": "Gl 646A",
+ "aliases": [],
+ "cross_references": [
+  "hip:83101",
+  "hd:153026",
+  "gl:646a"
+ ],
+ "position_pc": {
+  "value": [
+   -3.882178,
+   -14.215427,
+   -12.172734
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 62.339,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.33,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.181,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K3/K4V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.14818355175164308,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

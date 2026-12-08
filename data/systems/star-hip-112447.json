@@ -1,0 +1,49 @@
+{
+ "id": "star:hip-112447",
+ "name": "Xi Pegasi A",
+ "aliases": [
+  "46 Pegasi A",
+  "Xi Pegasi",
+  "46 Pegasi"
+ ],
+ "cross_references": [
+  "hip:112447",
+  "hd:215648",
+  "gl:872a"
+ ],
+ "position_pc": {
+  "value": [
+   15.122785,
+   -5.009216,
+   3.436474
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 53.155,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.2,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.502,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 4.83503920591621,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

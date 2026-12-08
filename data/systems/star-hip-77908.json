@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-77908",
+ "name": "GJ 1196",
+ "aliases": [],
+ "cross_references": [
+  "hip:77908",
+  "hd:142288",
+  "gl:1196"
+ ],
+ "position_pc": {
+  "value": [
+   -11.401404,
+   -18.722649,
+   -10.693561
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 79.55,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.2,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.234,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.108243044760913,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

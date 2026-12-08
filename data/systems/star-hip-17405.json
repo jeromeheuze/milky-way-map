@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-17405",
+ "name": "Gl 150.1A",
+ "aliases": [],
+ "cross_references": [
+  "hip:17405",
+  "gl:150.1a"
+ ],
+ "position_pc": {
+  "value": [
+   8.954618,
+   13.245097,
+   4.786689
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 54.432,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.83,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.47,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M1",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.011292757442094153,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

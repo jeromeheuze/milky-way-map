@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-24419",
+ "name": "Gl 193",
+ "aliases": [],
+ "cross_references": [
+  "hip:24419",
+  "hd:34101",
+  "gl:193"
+ ],
+ "position_pc": {
+  "value": [
+   5.53434,
+   27.406704,
+   -7.925894
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 94.785,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.43,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.719,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G8V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.7848741034887294,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

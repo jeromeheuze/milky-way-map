@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-55066",
+ "name": "GJ 1144",
+ "aliases": [],
+ "cross_references": [
+  "hip:55066",
+  "gl:1144"
+ ],
+ "position_pc": {
+  "value": [
+   -17.015762,
+   3.279096,
+   -4.543992
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 58.43,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.98,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.401,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.02847082159799285,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

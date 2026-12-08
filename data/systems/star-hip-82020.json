@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-82020",
+ "name": "GJ 9578",
+ "aliases": [],
+ "cross_references": [
+  "hip:82020",
+  "hd:151613",
+  "gl:9578"
+ ],
+ "position_pc": {
+  "value": [
+   -4.580191,
+   -13.550466,
+   21.84311
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 85.158,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.84,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.375,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 6.880183161430378,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

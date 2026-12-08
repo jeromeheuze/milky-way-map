@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-60475",
+ "name": "Gl 464",
+ "aliases": [],
+ "cross_references": [
+  "hip:60475",
+  "hd:107888",
+  "gl:464"
+ ],
+ "position_pc": {
+  "value": [
+   -20.379951,
+   -2.13236,
+   4.572913
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 68.477,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.39,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.442,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.026816370667607295,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

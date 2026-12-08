@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-24874",
+ "name": "GJ 3346",
+ "aliases": [],
+ "cross_references": [
+  "hip:24874",
+  "hd:34865",
+  "gl:3346"
+ ],
+ "position_pc": {
+  "value": [
+   4.060354,
+   23.023266,
+   -6.632942
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 79.26,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.72,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.003,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.16718603572044655,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

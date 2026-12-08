@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-57494",
+ "name": "Gl 444A",
+ "aliases": [],
+ "cross_references": [
+  "hip:57494",
+  "hd:102392",
+  "gl:444a"
+ ],
+ "position_pc": {
+  "value": [
+   -24.783937,
+   1.400401,
+   -5.196767
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 82.718,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.03,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.126,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.1368989130700734,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

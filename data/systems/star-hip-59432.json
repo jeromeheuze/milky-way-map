@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-59432",
+ "name": "GJ 3711A",
+ "aliases": [],
+ "cross_references": [
+  "hip:59432",
+  "hd:105963",
+  "gl:3711a"
+ ],
+ "position_pc": {
+  "value": [
+   -17.943273,
+   -0.898194,
+   24.209881
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 98.329,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.96,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.88,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.5180837850719927,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

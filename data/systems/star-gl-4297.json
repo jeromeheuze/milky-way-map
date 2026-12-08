@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-4297",
+ "name": "GJ 4297",
+ "aliases": [],
+ "cross_references": [
+  "gl:4297"
+ ],
+ "position_pc": {
+  "value": [
+   17.182527,
+   -5.590735,
+   11.233795
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 69.395,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.91,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0027039583641088436,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

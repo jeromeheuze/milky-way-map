@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-96710",
+ "name": "HIP 96710",
+ "aliases": [],
+ "cross_references": [
+  "hip:96710"
+ ],
+ "position_pc": {
+  "value": [
+   8.729498,
+   -18.805478,
+   -10.451095
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 75.727,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.49,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.391,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.02989509927814587,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-116936",
+ "name": "GJ 9835",
+ "aliases": [],
+ "cross_references": [
+  "hip:116936",
+  "gl:9835"
+ ],
+ "position_pc": {
+  "value": [
+   22.015432,
+   -1.715539,
+   -0.993811
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 72.095,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.3,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.343,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.03227007687515532,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

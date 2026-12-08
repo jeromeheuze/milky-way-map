@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-65574",
+ "name": "Gl 511",
+ "aliases": [],
+ "cross_references": [
+  "hip:65574",
+  "hd:116858",
+  "gl:511"
+ ],
+ "position_pc": {
+  "value": [
+   -25.606453,
+   -10.171837,
+   -12.436727
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 98.596,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.77,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.92,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.24705861360384299,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

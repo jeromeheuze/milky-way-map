@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-69671",
+ "name": "Gl 540.3",
+ "aliases": [],
+ "cross_references": [
+  "hip:69671",
+  "hd:124580",
+  "gl:540.3"
+ ],
+ "position_pc": {
+  "value": [
+   -12.45116,
+   -8.370361,
+   -15.00354
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 69.204,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.31,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.596,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F9V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.1738159324832202,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

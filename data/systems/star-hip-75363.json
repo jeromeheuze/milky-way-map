@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-75363",
+ "name": "HIP 75363",
+ "aliases": [],
+ "cross_references": [
+  "hip:75363",
+  "hd:136894"
+ ],
+ "position_pc": {
+  "value": [
+   -15.964491,
+   -19.721622,
+   -13.099097
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 93.134,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.52,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.721,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G8/K0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.6969473963563202,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

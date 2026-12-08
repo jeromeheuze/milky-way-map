@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-37606",
+ "name": "Gl 284",
+ "aliases": [],
+ "cross_references": [
+  "hip:37606",
+  "hd:62644",
+  "gl:284"
+ ],
+ "position_pc": {
+  "value": [
+   -7.553389,
+   15.668249,
+   -17.499329
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 80.473,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.04,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.765,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 5.109754090546756,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

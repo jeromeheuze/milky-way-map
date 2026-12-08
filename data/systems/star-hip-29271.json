@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-29271",
+ "name": "Hoerikwaggo",
+ "aliases": [
+  "Alpha Mensae"
+ ],
+ "cross_references": [
+  "hip:29271",
+  "hd:43834",
+  "gl:231"
+ ],
+ "position_pc": {
+  "value": [
+   -0.119802,
+   2.679222,
+   -9.839152
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 33.261,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.08,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.714,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.8417827076608124,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

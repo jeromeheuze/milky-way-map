@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-96124",
+ "name": "HIP 96124",
+ "aliases": [],
+ "cross_references": [
+  "hip:96124",
+  "hd:183877"
+ ],
+ "position_pc": {
+  "value": [
+   9.458298,
+   -22.101898,
+   -12.793307
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 88.822,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.14,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.675,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0+...",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.899497581530035,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

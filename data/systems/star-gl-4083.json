@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-4083",
+ "name": "GJ 4083",
+ "aliases": [],
+ "cross_references": [
+  "gl:4083"
+ ],
+ "position_pc": {
+  "value": [
+   2.53576,
+   -11.261205,
+   12.80707
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 56.234,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.53,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.002518836627841738,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

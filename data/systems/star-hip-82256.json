@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-82256",
+ "name": "Gl 637",
+ "aliases": [],
+ "cross_references": [
+  "hip:82256",
+  "gl:637"
+ ],
+ "position_pc": {
+  "value": [
+   -1.428845,
+   -4.424302,
+   -15.184523
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 51.796,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.36,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.006274801619978514,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

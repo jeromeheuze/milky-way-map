@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-46706",
+ "name": "Gl 352A",
+ "aliases": [],
+ "cross_references": [
+  "hip:46706",
+  "gl:352a"
+ ],
+ "position_pc": {
+  "value": [
+   -7.758109,
+   5.882119,
+   -2.335351
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 32.655,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.06,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.545,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.008264184417157953,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

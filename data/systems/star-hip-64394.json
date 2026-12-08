@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-64394",
+ "name": "Beta Comae Berenices",
+ "aliases": [
+  "43 Comae Berenices"
+ ],
+ "cross_references": [
+  "hip:64394",
+  "hd:114710",
+  "gl:502"
+ ],
+ "position_pc": {
+  "value": [
+   -7.676072,
+   -2.489414,
+   4.268726
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 29.775,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.23,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.572,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.4750271017597587,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

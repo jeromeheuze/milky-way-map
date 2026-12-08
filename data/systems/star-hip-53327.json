@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-53327",
+ "name": "GJ 1139",
+ "aliases": [],
+ "cross_references": [
+  "hip:53327",
+  "gl:1139"
+ ],
+ "position_pc": {
+  "value": [
+   -5.242142,
+   1.541806,
+   22.023248
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 74.009,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.48,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.097,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K8V:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.07237690370745288,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

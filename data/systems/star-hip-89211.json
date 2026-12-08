@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-89211",
+ "name": "Gl 707",
+ "aliases": [],
+ "cross_references": [
+  "hip:89211",
+  "hd:166348",
+  "gl:707"
+ ],
+ "position_pc": {
+  "value": [
+   0.512718,
+   -9.500436,
+   -9.011307
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 42.741,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.38,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.297,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.06649668571246753,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

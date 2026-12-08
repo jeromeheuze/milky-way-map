@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-64475",
+ "name": "HIP 64475",
+ "aliases": [],
+ "cross_references": [
+  "hip:64475",
+  "hd:114747"
+ ],
+ "position_pc": {
+  "value": [
+   -21.904824,
+   -7.213069,
+   -13.699536
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 87.488,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.03,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.923,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K1IV/V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.38476893389378813,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

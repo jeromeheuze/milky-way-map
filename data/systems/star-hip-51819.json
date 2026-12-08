@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-51819",
+ "name": "Gl 396",
+ "aliases": [],
+ "cross_references": [
+  "hip:51819",
+  "hd:90343",
+  "gl:396"
+ ],
+ "position_pc": {
+  "value": [
+   -1.88616,
+   0.731709,
+   20.630821
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 67.611,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.29,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.819,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.4541507126325546,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

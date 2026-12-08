@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-97292",
+ "name": "Gl 767A",
+ "aliases": [],
+ "cross_references": [
+  "hip:97292",
+  "hd:331161",
+  "gl:767a"
+ ],
+ "position_pc": {
+  "value": [
+   5.168078,
+   -10.320545,
+   7.217152
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 44.399,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.74,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.517,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M1+...",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.020511621788255635,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

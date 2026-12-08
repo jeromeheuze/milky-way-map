@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-1023b",
+ "name": "GJ 1023B",
+ "aliases": [],
+ "cross_references": [
+  "gl:1023b"
+ ],
+ "position_pc": {
+  "value": [
+   6.521582,
+   1.574682,
+   17.521152
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 61.192,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.4,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.64,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.021203131167398477,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

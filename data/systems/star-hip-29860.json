@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-29860",
+ "name": "Gl 231.1A",
+ "aliases": [],
+ "cross_references": [
+  "hip:29860",
+  "hd:43587",
+  "gl:231.1a"
+ ],
+ "position_pc": {
+  "value": [
+   -1.443333,
+   19.118773,
+   1.711198
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 62.783,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.7,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.61,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G0.5Vb",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.6935577086915172,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

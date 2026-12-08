@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-32723",
+ "name": "GJ 3411",
+ "aliases": [],
+ "cross_references": [
+  "hip:32723",
+  "gl:3411"
+ ],
+ "position_pc": {
+  "value": [
+   -4.834509,
+   21.989736,
+   15.847559
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 89.801,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.18,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.33,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.05592422830408999,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

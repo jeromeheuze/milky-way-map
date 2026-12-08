@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-50954",
+ "name": "Gl 391",
+ "aliases": [],
+ "cross_references": [
+  "hip:50954",
+  "hd:90589",
+  "gl:391"
+ ],
+ "position_pc": {
+  "value": [
+   -4.080371,
+   1.808276,
+   -15.597165
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 52.913,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 3.99,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.369,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F2IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 5.812995677253879,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-40239",
+ "name": "Gl 301A",
+ "aliases": [],
+ "cross_references": [
+  "hip:40239",
+  "gl:301a"
+ ],
+ "position_pc": {
+  "value": [
+   -10.994906,
+   16.747444,
+   -4.96426
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 67.318,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.38,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.393,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.06570523909635537,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

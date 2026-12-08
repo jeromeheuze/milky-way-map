@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-58293",
+ "name": "HIP 58293",
+ "aliases": [],
+ "cross_references": [
+  "hip:58293",
+  "hd:103836"
+ ],
+ "position_pc": {
+  "value": [
+   -24.175758,
+   0.287832,
+   -11.866089
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 87.842,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.93,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.024,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K3/K4V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.16919986025030045,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-9543c",
+ "name": "GJ 9543C",
+ "aliases": [],
+ "cross_references": [
+  "gl:9543c"
+ ],
+ "position_pc": {
+  "value": [
+   -9.803307,
+   -17.988824,
+   -13.23553
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 79.55,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.1,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "K5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.018810485289187044,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

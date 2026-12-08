@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-65640",
+ "name": "HIP 65640",
+ "aliases": [],
+ "cross_references": [
+  "hip:65640",
+  "hd:117099"
+ ],
+ "position_pc": {
+  "value": [
+   -20.451333,
+   -8.206135,
+   15.849945
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 88.533,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.76,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.999,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.2010018247113693,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3699b",
+ "name": "GJ 3699B",
+ "aliases": [],
+ "cross_references": [
+  "gl:3699b"
+ ],
+ "position_pc": {
+  "value": [
+   -16.742195,
+   -0.048544,
+   -4.118546
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 56.234,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 15.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0002589405105739,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

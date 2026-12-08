@@ -1,0 +1,48 @@
+{
+ "id": "star:hip-40167",
+ "name": "Tegmine",
+ "aliases": [
+  "Zeta 2 Cancri",
+  "Zeta Cancri",
+  "16 Cancri"
+ ],
+ "cross_references": [
+  "hip:40167",
+  "hd:68255"
+ ],
+ "position_pc": {
+  "value": [
+   -13.035978,
+   20.033032,
+   7.603791
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 81.805,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.67,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.531,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 7.426770437146974,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

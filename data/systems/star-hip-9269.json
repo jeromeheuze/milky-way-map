@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-9269",
+ "name": "Gl 82.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:9269",
+  "hd:12051",
+  "gl:82.1"
+ ],
+ "position_pc": {
+  "value": [
+   18.141117,
+   10.380114,
+   13.682198
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 81.478,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.14,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.773,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.7571815097147052,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

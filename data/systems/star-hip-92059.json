@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-92059",
+ "name": "HIP 92059",
+ "aliases": [],
+ "cross_references": [
+  "hip:92059"
+ ],
+ "position_pc": {
+  "value": [
+   2.954247,
+   -14.585095,
+   -10.164384
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 58.778,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.16,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "Fp",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0015402811480716135,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

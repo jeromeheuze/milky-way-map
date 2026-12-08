@@ -1,0 +1,48 @@
+{
+ "id": "star:hip-61317",
+ "name": "Chara",
+ "aliases": [
+  "Beta Canum Venaticorum",
+  "8 Canum Venaticorum"
+ ],
+ "cross_references": [
+  "hip:61317",
+  "hd:109358",
+  "gl:475"
+ ],
+ "position_pc": {
+  "value": [
+   -6.266213,
+   -0.929293,
+   5.576481
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 27.526,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.24,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.588,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.2496833972112191,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

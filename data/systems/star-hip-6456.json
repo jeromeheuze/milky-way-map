@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-6456",
+ "name": "Gl 57.1A",
+ "aliases": [],
+ "cross_references": [
+  "hip:6456",
+  "hd:8389",
+  "gl:57.1a"
+ ],
+ "position_pc": {
+  "value": [
+   27.798471,
+   10.538,
+   -6.844904
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 99.499,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.85,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.9,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.587218865971303,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

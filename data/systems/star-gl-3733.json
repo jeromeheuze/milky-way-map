@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3733",
+ "name": "GJ 3733",
+ "aliases": [],
+ "cross_references": [
+  "gl:3733"
+ ],
+ "position_pc": {
+  "value": [
+   -20.567639,
+   -2.921974,
+   12.77952
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 79.55,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.22,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0026693160636242844,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

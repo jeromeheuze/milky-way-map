@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-77349",
+ "name": "GJ 3916",
+ "aliases": [],
+ "cross_references": [
+  "hip:77349",
+  "gl:3916"
+ ],
+ "position_pc": {
+  "value": [
+   -8.109596,
+   -12.417672,
+   -2.855097
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 49.261,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.27,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.565,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K:...",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.006165950018614816,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-100017",
+ "name": "Gl 788",
+ "aliases": [],
+ "cross_references": [
+  "hip:100017",
+  "hd:193664",
+  "gl:788"
+ ],
+ "position_pc": {
+  "value": [
+   3.899623,
+   -5.69941,
+   16.154269
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 57.301,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.91,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.602,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.163054323328467,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

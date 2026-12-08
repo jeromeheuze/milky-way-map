@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-33142",
+ "name": "GJ 3412A",
+ "aliases": [],
+ "cross_references": [
+  "hip:33142",
+  "gl:3412a"
+ ],
+ "position_pc": {
+  "value": [
+   -1.192279,
+   4.95947,
+   9.15366
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 34.178,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.01,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.552,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0037739835253658574,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

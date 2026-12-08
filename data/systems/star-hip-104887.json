@@ -1,0 +1,49 @@
+{
+ "id": "star:hip-104887",
+ "name": "Tau Cygni A",
+ "aliases": [
+  "65 Cygni A",
+  "Tau Cygni",
+  "65 Cygni"
+ ],
+ "cross_references": [
+  "hip:104887",
+  "hd:202444",
+  "gl:822.1a"
+ ],
+ "position_pc": {
+  "value": [
+   12.034413,
+   -10.573279,
+   12.536148
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 66.346,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 3.74,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.393,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F1IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 11.502705477901149,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

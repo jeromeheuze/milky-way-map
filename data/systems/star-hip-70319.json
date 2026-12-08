@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-70319",
+ "name": "Gl 547",
+ "aliases": [],
+ "cross_references": [
+  "hip:70319",
+  "hd:126053",
+  "gl:547"
+ ],
+ "position_pc": {
+  "value": [
+   -13.937186,
+   -10.056877,
+   0.372487
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 56.07,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.25,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.639,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G1V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.8143291852092444,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

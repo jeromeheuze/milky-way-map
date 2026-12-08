@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-3998",
+ "name": "Gl 39",
+ "aliases": [],
+ "cross_references": [
+  "hip:3998",
+  "hd:4913",
+  "gl:39"
+ ],
+ "position_pc": {
+  "value": [
+   19.733086,
+   4.497969,
+   6.866058
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 69.706,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.22,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.194,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.08158306174490076,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-29316",
+ "name": "Gl 228A",
+ "aliases": [],
+ "cross_references": [
+  "hip:29316",
+  "gl:228a"
+ ],
+ "position_pc": {
+  "value": [
+   -0.510998,
+   10.722973,
+   1.954403
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 35.587,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.41,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.45,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M3",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.007105587633694735,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

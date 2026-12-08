@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-112426",
+ "name": "Gl 871.2",
+ "aliases": [],
+ "cross_references": [
+  "hip:112426",
+  "hd:215704",
+  "gl:871.2"
+ ],
+ "position_pc": {
+  "value": [
+   18.017673,
+   -5.998954,
+   22.800692
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 96.782,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.87,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.803,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.545506588170373,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

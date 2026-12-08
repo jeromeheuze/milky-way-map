@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-36626",
+ "name": "Gl 277A",
+ "aliases": [],
+ "cross_references": [
+  "hip:36626",
+  "gl:277a"
+ ],
+ "position_pc": {
+  "value": [
+   -3.739646,
+   8.814115,
+   7.01255
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 38.708,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.52,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.439,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M3.5Ve",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.00759976214361037,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

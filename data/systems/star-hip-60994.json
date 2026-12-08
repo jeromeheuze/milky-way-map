@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-60994",
+ "name": "Gl 469.2A",
+ "aliases": [],
+ "cross_references": [
+  "hip:60994",
+  "hd:108799",
+  "gl:469.2a"
+ ],
+ "position_pc": {
+  "value": [
+   -23.772227,
+   -3.13807,
+   -5.709459
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 80.394,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.37,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.591,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G1/G2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.4983042106226594,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

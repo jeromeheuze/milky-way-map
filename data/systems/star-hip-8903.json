@@ -1,0 +1,48 @@
+{
+ "id": "star:hip-8903",
+ "name": "Sheratan",
+ "aliases": [
+  "Beta Arietis",
+  "6 Arietis"
+ ],
+ "cross_references": [
+  "hip:8903",
+  "hd:11636",
+  "gl:80"
+ ],
+ "position_pc": {
+  "value": [
+   14.752622,
+   8.063457,
+   6.389157
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 58.661,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 2.64,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.165,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "A5V...",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 24.774220576332848,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

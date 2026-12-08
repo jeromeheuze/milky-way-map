@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-71192",
+ "name": "HIP 71192",
+ "aliases": [],
+ "cross_references": [
+  "hip:71192",
+  "hd:128385"
+ ],
+ "position_pc": {
+  "value": [
+   -9.636807,
+   -7.637521,
+   26.851852
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 96.325,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.504,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.7410049263526066,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

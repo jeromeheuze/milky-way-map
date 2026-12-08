@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-11852",
+ "name": "GJ 3167",
+ "aliases": [],
+ "cross_references": [
+  "hip:11852",
+  "hd:16348",
+  "gl:3167"
+ ],
+ "position_pc": {
+  "value": [
+   5.311651,
+   4.186698,
+   -21.697651
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 74.127,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.84,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.045,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K4V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.1309784962399685,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

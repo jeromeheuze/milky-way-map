@@ -1,0 +1,48 @@
+{
+ "id": "star:hd-116657",
+ "name": "Zeta Ursae Majoris B",
+ "aliases": [
+  "79 Ursae Majoris B",
+  "Zeta Ursae Majoris",
+  "79 Ursae Majoris"
+ ],
+ "cross_references": [
+  "hd:116657",
+  "gl:3784b"
+ ],
+ "position_pc": {
+  "value": [
+   -12.960884,
+   -4.971592,
+   19.766651
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 78.782,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 3.95,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.13,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "A1 m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 13.365955165464419,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

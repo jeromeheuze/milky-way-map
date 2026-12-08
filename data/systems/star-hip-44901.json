@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-44901",
+ "name": "15 Ursae Majoris",
+ "aliases": [],
+ "cross_references": [
+  "hip:44901",
+  "hd:78209",
+  "gl:3534"
+ ],
+ "position_pc": {
+  "value": [
+   -13.136539,
+   12.157018,
+   22.586243
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 93.993,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.46,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.288,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "Am",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 11.890496789850978,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-4856",
+ "name": "Gl 48",
+ "aliases": [],
+ "cross_references": [
+  "hip:4856",
+  "gl:48"
+ ],
+ "position_pc": {
+  "value": [
+   2.493198,
+   0.697723,
+   7.819133
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 26.864,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.98,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.501,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M3.5e",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.006020048636844589,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3705",
+ "name": "GJ 3705",
+ "aliases": [],
+ "cross_references": [
+  "gl:3705"
+ ],
+ "position_pc": {
+  "value": [
+   -21.217031,
+   -0.888934,
+   -1.319508
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 69.395,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.5,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "DA4",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0015703628043335514,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

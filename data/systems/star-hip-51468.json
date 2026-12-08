@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-51468",
+ "name": "GJ 3606",
+ "aliases": [],
+ "cross_references": [
+  "hip:51468",
+  "hd:90875",
+  "gl:3606"
+ ],
+ "position_pc": {
+  "value": [
+   -10.927739,
+   4.482729,
+   20.254318
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 76.473,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.74,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.15,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.15275660582380723,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

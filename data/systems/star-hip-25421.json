@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-25421",
+ "name": "GJ 1079",
+ "aliases": [],
+ "cross_references": [
+  "hip:25421",
+  "hd:35854",
+  "gl:1079"
+ ],
+ "position_pc": {
+  "value": [
+   2.19941,
+   14.825278,
+   -9.549867
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 57.963,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.7,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.946,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2/K3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.2288758657062362,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-542-1b",
+ "name": "Gl 542.1B",
+ "aliases": [],
+ "cross_references": [
+  "gl:542.1b"
+ ],
+ "position_pc": {
+  "value": [
+   -13.153776,
+   -9.1254,
+   -7.744641
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 58.004,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.3,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.0013182567385564047,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

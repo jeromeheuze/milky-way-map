@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-13394",
+ "name": "HIP 13394",
+ "aliases": [],
+ "cross_references": [
+  "hip:13394",
+  "hd:17591"
+ ],
+ "position_pc": {
+  "value": [
+   9.977113,
+   9.334801,
+   27.296304
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 99.559,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.78,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.574,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.574707877289847,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

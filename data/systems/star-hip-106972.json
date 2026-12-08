@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-106972",
+ "name": "GJ 4210",
+ "aliases": [],
+ "cross_references": [
+  "hip:106972",
+  "gl:4210"
+ ],
+ "position_pc": {
+  "value": [
+   17.729026,
+   -12.424801,
+   11.323806
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 79.687,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.62,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.515,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M3:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.011694993910198705,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

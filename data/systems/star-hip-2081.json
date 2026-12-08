@@ -1,0 +1,46 @@
+{
+ "id": "star:hip-2081",
+ "name": "Ankaa",
+ "aliases": [
+  "Alpha Phoenicis"
+ ],
+ "cross_references": [
+  "hip:2081",
+  "hd:2261"
+ ],
+ "position_pc": {
+  "value": [
+   19.083654,
+   2.198282,
+   -17.483284
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 84.716,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 2.4,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.083,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0III...",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 64.44659847416881,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-102264",
+ "name": "GJ 4157",
+ "aliases": [],
+ "cross_references": [
+  "hip:102264",
+  "hd:197214",
+  "gl:4157"
+ ],
+ "position_pc": {
+  "value": [
+   12.699588,
+   -14.703969,
+   -10.958366
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 72.754,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.95,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.671,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G3/G5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.719117735782509,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

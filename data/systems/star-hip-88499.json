@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-88499",
+ "name": "GJ 4041",
+ "aliases": [],
+ "cross_references": [
+  "hip:88499",
+  "gl:4041"
+ ],
+ "position_pc": {
+  "value": [
+   0.320826,
+   -17.124685,
+   12.424439
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 69.013,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.83,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.48,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.018163519311765113,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

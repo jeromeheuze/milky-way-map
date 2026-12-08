@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-4045",
+ "name": "GJ 4045",
+ "aliases": [],
+ "cross_references": [
+  "gl:4045"
+ ],
+ "position_pc": {
+  "value": [
+   0.387089,
+   -4.555931,
+   -19.889402
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 66.563,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 14.1,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0008309980410444,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

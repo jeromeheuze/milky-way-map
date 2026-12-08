@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-795b",
+ "name": "Gl 795B",
+ "aliases": [],
+ "cross_references": [
+  "gl:795b"
+ ],
+ "position_pc": {
+  "value": [
+   11.874912,
+   -14.19963,
+   1.609963
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 60.601,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.4,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "K8 V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.05223961889991197,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

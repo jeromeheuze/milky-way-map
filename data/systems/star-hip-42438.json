@@ -1,0 +1,48 @@
+{
+ "id": "star:hip-42438",
+ "name": "Pi 1 Ursae Majoris",
+ "aliases": [
+  "Pi Ursae Majoris",
+  "3 Ursae Majoris"
+ ],
+ "cross_references": [
+  "hip:42438",
+  "hd:72905",
+  "gl:311"
+ ],
+ "position_pc": {
+  "value": [
+   -3.880282,
+   4.657464,
+   13.012521
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 46.821,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.63,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.618,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G1.5Vb",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.004615790278395,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

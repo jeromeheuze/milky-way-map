@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-22263",
+ "name": "58 Eridani",
+ "aliases": [],
+ "cross_references": [
+  "hip:22263",
+  "hd:30495",
+  "gl:177"
+ ],
+ "position_pc": {
+  "value": [
+   3.945704,
+   12.072764,
+   -3.867261
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 43.303,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.49,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.632,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.9772372209558103,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

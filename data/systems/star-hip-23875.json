@@ -1,0 +1,48 @@
+{
+ "id": "star:hip-23875",
+ "name": "Cursa",
+ "aliases": [
+  "Beta Eridani",
+  "67 Eridani"
+ ],
+ "cross_references": [
+  "hip:23875",
+  "hd:33111",
+  "gl:9175"
+ ],
+ "position_pc": {
+  "value": [
+   6.156194,
+   26.585876,
+   -2.429001
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 89.358,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 2.78,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.161,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "A3IIIvar",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 50.53589947531675,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

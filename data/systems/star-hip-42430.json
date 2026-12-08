@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-42430",
+ "name": "Gl 314A",
+ "aliases": [],
+ "cross_references": [
+  "hip:42430",
+  "hd:73752",
+  "gl:314a"
+ ],
+ "position_pc": {
+  "value": [
+   -11.454706,
+   13.756704,
+   -7.474291
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 63.27,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.05,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.72,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G3/G5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 3.1304011900962374,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

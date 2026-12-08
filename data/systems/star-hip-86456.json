@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-86456",
+ "name": "GJ 9599",
+ "aliases": [],
+ "cross_references": [
+  "hip:86456",
+  "hd:161284",
+  "gl:9599"
+ ],
+ "position_pc": {
+  "value": [
+   -0.973737,
+   -11.089865,
+   23.875572
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 85.921,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.39,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.93,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.2661950651151837,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

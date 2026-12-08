@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-9120",
+ "name": "GJ 9120",
+ "aliases": [],
+ "cross_references": [
+  "gl:9120"
+ ],
+ "position_pc": {
+  "value": [
+   10.809276,
+   15.389973,
+   8.962962
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 67.949,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.1,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M3.5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0021757049509257935,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

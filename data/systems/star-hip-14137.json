@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-14137",
+ "name": "HIP 14137",
+ "aliases": [],
+ "cross_references": [
+  "hip:14137"
+ ],
+ "position_pc": {
+  "value": [
+   13.171745,
+   13.437374,
+   16.583839
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 81.805,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.73,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.788,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.07027486176561344,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-108569",
+ "name": "Gl 842",
+ "aliases": [],
+ "cross_references": [
+  "hip:108569",
+  "gl:842"
+ ],
+ "position_pc": {
+  "value": [
+   5.223357,
+   -3.028532,
+   -10.354419
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 39.093,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.74,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.479,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.015892784698824686,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

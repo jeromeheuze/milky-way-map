@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-85829",
+ "name": "Nu 2 Draconis",
+ "aliases": [
+  "Nu Draconis",
+  "25 Draconis"
+ ],
+ "cross_references": [
+  "hip:85829",
+  "hd:159560"
+ ],
+ "position_pc": {
+  "value": [
+   -2.101791,
+   -17.284211,
+   25.026701
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 99.438,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.86,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.279,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "Am",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 9.212977276685555,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,35 @@
+{
+ "id": "star:hip-14589",
+ "name": "HIP 14589",
+ "aliases": [],
+ "cross_references": [
+  "hip:14589"
+ ],
+ "position_pc": {
+  "value": [
+   12.859874,
+   13.83994,
+   -8.479933
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 67.541,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.86,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.01691998602503004,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

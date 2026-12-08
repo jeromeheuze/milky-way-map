@@ -1,0 +1,36 @@
+{
+ "id": "star:hip-61722",
+ "name": "GJ 3738",
+ "aliases": [],
+ "cross_references": [
+  "hip:61722",
+  "gl:3738"
+ ],
+ "position_pc": {
+  "value": [
+   -14.631991,
+   -2.519384,
+   15.943938
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 71.058,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.13,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.005812995677253878,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

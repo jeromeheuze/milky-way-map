@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-149b",
+ "name": "Gl 149B",
+ "aliases": [],
+ "cross_references": [
+  "gl:149b"
+ ],
+ "position_pc": {
+  "value": [
+   13.304391,
+   19.499467,
+   -10.73851
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 84.584,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 15.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0003369767985844,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

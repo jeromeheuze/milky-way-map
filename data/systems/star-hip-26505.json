@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-26505",
+ "name": "GJ 3358",
+ "aliases": [],
+ "cross_references": [
+  "hip:26505",
+  "hd:37008",
+  "gl:3358"
+ ],
+ "position_pc": {
+  "value": [
+   1.193551,
+   12.508582,
+   15.766197
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 65.757,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.74,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.834,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.28392262394249085,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

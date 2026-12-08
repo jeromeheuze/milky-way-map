@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3629",
+ "name": "GJ 3629",
+ "aliases": [],
+ "cross_references": [
+  "gl:3629"
+ ],
+ "position_pc": {
+  "value": [
+   -17.150375,
+   5.296613,
+   13.101018
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 72.479,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.46,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0017766423082036158,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-26335",
+ "name": "Gl 208",
+ "aliases": [],
+ "cross_references": [
+  "hip:26335",
+  "hd:245409",
+  "gl:208"
+ ],
+ "position_pc": {
+  "value": [
+   1.127296,
+   10.963123,
+   2.207773
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 36.659,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.78,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.415,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K7",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.03385322128153541,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

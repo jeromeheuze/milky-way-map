@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-86036",
+ "name": "26 Draconis A",
+ "aliases": [
+  "26 Draconis"
+ ],
+ "cross_references": [
+  "hip:86036",
+  "hd:160269",
+  "gl:684a"
+ ],
+ "position_pc": {
+  "value": [
+   -0.728444,
+   -6.649556,
+   12.514635
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 46.283,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.23,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.602,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.4190575216890922,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

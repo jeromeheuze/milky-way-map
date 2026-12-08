@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-63738",
+ "name": "Gl 496A",
+ "aliases": [],
+ "cross_references": [
+  "hip:63738",
+  "hd:113415",
+  "gl:496a"
+ ],
+ "position_pc": {
+  "value": [
+   -25.392435,
+   -7.253425,
+   -9.917473
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 92.004,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.58,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.554,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 4.062561981868435,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3961",
+ "name": "GJ 3961",
+ "aliases": [],
+ "cross_references": [
+  "gl:3961"
+ ],
+ "position_pc": {
+  "value": [
+   -3.851272,
+   -9.874025,
+   -14.371756
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 58.242,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0044014928428681484,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

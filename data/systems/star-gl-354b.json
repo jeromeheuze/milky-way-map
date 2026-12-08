@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-354b",
+ "name": "Gl 354B",
+ "aliases": [],
+ "cross_references": [
+  "gl:354b"
+ ],
+ "position_pc": {
+  "value": [
+   -6.697339,
+   5.007531,
+   10.580543
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 43.986,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.8,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.0004781894606659,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-63942",
+ "name": "Gl 499A",
+ "aliases": [],
+ "cross_references": [
+  "hip:63942",
+  "gl:499a"
+ ],
+ "position_pc": {
+  "value": [
+   -16.856941,
+   -5.013792,
+   6.655749
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 61.331,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.44,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.29,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.05157034063026453,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

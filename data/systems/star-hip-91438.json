@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-91438",
+ "name": "Gl 722",
+ "aliases": [],
+ "cross_references": [
+  "hip:91438",
+  "hd:172051",
+  "gl:722"
+ ],
+ "position_pc": {
+  "value": [
+   2.062141,
+   -12.035562,
+   -4.700031
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 42.674,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.85,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.673,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.6817105263058533,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-38657",
+ "name": "Gl 292.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:38657",
+  "hd:64468",
+  "gl:292.1"
+ ],
+ "position_pc": {
+  "value": [
+   -9.389066,
+   17.131531,
+   6.816949
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 67.485,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.76,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.95,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.29349452222697914,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

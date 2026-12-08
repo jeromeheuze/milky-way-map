@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-42748",
+ "name": "Gl 319A",
+ "aliases": [],
+ "cross_references": [
+  "hip:42748",
+  "gl:319a"
+ ],
+ "position_pc": {
+  "value": [
+   -9.920795,
+   11.539875,
+   2.562122
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 50.333,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.62,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.4,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.029430659896990105,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

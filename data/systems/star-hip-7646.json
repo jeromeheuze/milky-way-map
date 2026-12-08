@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-7646",
+ "name": "GJ 3103",
+ "aliases": [],
+ "cross_references": [
+  "hip:7646",
+  "gl:3103"
+ ],
+ "position_pc": {
+  "value": [
+   18.385837,
+   8.427299,
+   0.230014
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 65.97,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.496,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.008165823713585913,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

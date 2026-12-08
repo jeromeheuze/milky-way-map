@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-84223",
+ "name": "GJ 1213",
+ "aliases": [],
+ "cross_references": [
+  "hip:84223",
+  "gl:1213"
+ ],
+ "position_pc": {
+  "value": [
+   -3.804297,
+   -18.257189,
+   16.988489
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 82.279,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.07,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.28,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M1V:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.05195172830110672,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-4289b",
+ "name": "GJ 4289B",
+ "aliases": [],
+ "cross_references": [
+  "gl:4289b"
+ ],
+ "position_pc": {
+  "value": [
+   11.506504,
+   -4.27898,
+   -6.903899
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 45.937,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.64,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0015191476984475203,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

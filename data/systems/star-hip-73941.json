@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-73941",
+ "name": "HIP 73941",
+ "aliases": [],
+ "cross_references": [
+  "hip:73941",
+  "hd:134044"
+ ],
+ "position_pc": {
+  "value": [
+   -16.472493,
+   -17.447476,
+   17.726867
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 97.302,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.35,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.537,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F8V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.2346010577312225,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

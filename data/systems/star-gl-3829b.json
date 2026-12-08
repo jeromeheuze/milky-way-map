@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3829b",
+ "name": "GJ 3829B",
+ "aliases": [],
+ "cross_references": [
+  "gl:3829b"
+ ],
+ "position_pc": {
+  "value": [
+   -21.112509,
+   -13.735931,
+   -0.258576
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 82.155,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 21.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m+",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.199885109e-06,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

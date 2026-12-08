@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-55846",
+ "name": "83 Leonis A",
+ "aliases": [
+  "83 Leonis"
+ ],
+ "cross_references": [
+  "hip:55846",
+  "hd:99491",
+  "gl:429a"
+ ],
+ "position_pc": {
+  "value": [
+   -17.535582,
+   2.561653,
+   0.932819
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 57.88,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.49,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.778,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.6956647535283518,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-95492",
+ "name": "HIP 95492",
+ "aliases": [],
+ "cross_references": [
+  "hip:95492",
+  "hd:182807"
+ ],
+ "position_pc": {
+  "value": [
+   9.046729,
+   -23.135242,
+   11.53761
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 89.334,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.19,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.528,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.1837353276021747,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

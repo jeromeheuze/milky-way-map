@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-96536",
+ "name": "Gl 764.2",
+ "aliases": [],
+ "cross_references": [
+  "hip:96536",
+  "hd:184985",
+  "gl:764.2"
+ ],
+ "position_pc": {
+  "value": [
+   12.230967,
+   -26.971288,
+   -7.549754
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 99.681,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.46,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.501,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 5.3259857484906155,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

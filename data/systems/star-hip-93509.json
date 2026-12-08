@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-93509",
+ "name": "HIP 93509",
+ "aliases": [],
+ "cross_references": [
+  "hip:93509",
+  "hd:177082"
+ ],
+ "position_pc": {
+  "value": [
+   7.096665,
+   -25.31742,
+   6.832711
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 88.605,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.88,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.629,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.1376272858234304,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

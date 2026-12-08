@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-51814",
+ "name": "37 Ursae Majoris",
+ "aliases": [],
+ "cross_references": [
+  "hip:51814",
+  "hd:91480"
+ ],
+ "position_pc": {
+  "value": [
+   -13.438117,
+   5.214896,
+   22.266643
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 86.514,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.16,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.349,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F1V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 5.286886658508809,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

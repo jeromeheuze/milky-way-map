@@ -1,0 +1,35 @@
+{
+ "id": "star:hip-110922",
+ "name": "HIP 110922",
+ "aliases": [],
+ "cross_references": [
+  "hip:110922"
+ ],
+ "position_pc": {
+  "value": [
+   16.910841,
+   -7.144261,
+   -8.915023
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 66.563,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.97,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.005910170366102437,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

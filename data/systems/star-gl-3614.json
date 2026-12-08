@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3614",
+ "name": "GJ 3614",
+ "aliases": [],
+ "cross_references": [
+  "gl:3614"
+ ],
+ "position_pc": {
+  "value": [
+   -12.719236,
+   4.696902,
+   -5.118732
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 47.269,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 16.46,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "DQP9",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 4.76869998102e-05,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-63253",
+ "name": "Gl 490A",
+ "aliases": [],
+ "cross_references": [
+  "hip:63253",
+  "gl:490a"
+ ],
+ "position_pc": {
+  "value": [
+   -15.235201,
+   -3.916767,
+   11.107011
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 62.807,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.57,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.423,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0Vvar",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.019107329810428716,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

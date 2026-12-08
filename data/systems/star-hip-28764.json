@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-28764",
+ "name": "GJ 9200",
+ "aliases": [],
+ "cross_references": [
+  "hip:28764",
+  "hd:41700",
+  "gl:9200"
+ ],
+ "position_pc": {
+  "value": [
+   -0.366477,
+   18.77064,
+   -18.79822
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 86.652,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.35,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.517,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G0IV-V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.7733726245425578,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

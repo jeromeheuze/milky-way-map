@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-74824",
+ "name": "Beta Circini",
+ "aliases": [],
+ "cross_references": [
+  "hip:74824",
+  "hd:135379",
+  "gl:580.1"
+ ],
+ "position_pc": {
+  "value": [
+   -10.304156,
+   -12.012956,
+   -26.134351
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 99.651,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.07,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.088,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "A3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 19.14255925021086,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

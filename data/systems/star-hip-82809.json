@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-82809",
+ "name": "Gl 643",
+ "aliases": [],
+ "cross_references": [
+  "hip:82809",
+  "gl:643"
+ ],
+ "position_pc": {
+  "value": [
+   -1.847524,
+   -6.382123,
+   -0.971952
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 21.901,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.73,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.7,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M4",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.000797994687268,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

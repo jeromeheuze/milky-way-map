@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-33848",
+ "name": "HIP 33848",
+ "aliases": [],
+ "cross_references": [
+  "hip:33848",
+  "hd:52456"
+ ],
+ "position_pc": {
+  "value": [
+   -7.464952,
+   27.104706,
+   3.415518
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 92.369,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.16,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.863,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.38053972500270866,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

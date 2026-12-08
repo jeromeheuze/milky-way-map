@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-113201",
+ "name": "GJ 4303",
+ "aliases": [],
+ "cross_references": [
+  "hip:113201",
+  "gl:4303"
+ ],
+ "position_pc": {
+  "value": [
+   14.561208,
+   -4.212978,
+   -19.614573
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 80.852,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.653,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M4",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.01225744632049806,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

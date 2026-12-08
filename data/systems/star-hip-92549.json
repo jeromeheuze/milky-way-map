@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-92549",
+ "name": "Gl 732.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:92549",
+  "hd:175225",
+  "gl:732.1"
+ ],
+ "position_pc": {
+  "value": [
+   3.449372,
+   -15.066097,
+   20.492175
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 83.716,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.51,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.843,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G9IVa",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 3.5875668303926154,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

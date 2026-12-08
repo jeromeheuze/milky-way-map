@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-84478",
+ "name": "Gl 664",
+ "aliases": [],
+ "cross_references": [
+  "hip:84478",
+  "hd:156026",
+  "gl:664"
+ ],
+ "position_pc": {
+  "value": [
+   -1.014027,
+   -5.243915,
+   -2.668326
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 19.473,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.33,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.144,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.09120108393559093,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

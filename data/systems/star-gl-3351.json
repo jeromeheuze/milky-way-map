@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3351",
+ "name": "GJ 3351",
+ "aliases": [],
+ "cross_references": [
+  "gl:3351"
+ ],
+ "position_pc": {
+  "value": [
+   0.385679,
+   3.996744,
+   21.751693
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 72.159,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 18.4,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.8603728806e-05,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

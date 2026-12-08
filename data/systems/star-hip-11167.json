@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-11167",
+ "name": "HIP 11167",
+ "aliases": [],
+ "cross_references": [
+  "hip:11167"
+ ],
+ "position_pc": {
+  "value": [
+   13.086201,
+   9.485195,
+   18.812278
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 80.892,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.06,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.303,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.020174370856119252,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

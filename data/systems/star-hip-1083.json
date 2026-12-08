@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-1083",
+ "name": "HIP 1083",
+ "aliases": [],
+ "cross_references": [
+  "hip:1083"
+ ],
+ "position_pc": {
+  "value": [
+   22.521034,
+   1.326619,
+   -16.894723
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 91.927,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.77,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.444,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.03404081897010009,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

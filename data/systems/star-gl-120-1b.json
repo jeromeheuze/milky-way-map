@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-120-1b",
+ "name": "Gl 120.1B",
+ "aliases": [],
+ "cross_references": [
+  "gl:120.1b"
+ ],
+ "position_pc": {
+  "value": [
+   14.581228,
+   14.23336,
+   -9.487611
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 73.31,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.2,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.23099362801731854,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

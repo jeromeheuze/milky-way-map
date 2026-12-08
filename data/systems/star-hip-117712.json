@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-117712",
+ "name": "Gl 909A",
+ "aliases": [],
+ "cross_references": [
+  "hip:117712",
+  "hd:223778",
+  "gl:909a"
+ ],
+ "position_pc": {
+  "value": [
+   2.717175,
+   -0.089877,
+   10.546133
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 35.521,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.36,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.977,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.2951209226666385,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-102040",
+ "name": "Gl 797A",
+ "aliases": [],
+ "cross_references": [
+  "hip:102040",
+  "hd:197076",
+  "gl:797a"
+ ],
+ "position_pc": {
+  "value": [
+   12.706773,
+   -15.042779,
+   7.141968
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 68.319,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.43,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.611,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.0242359141215682,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

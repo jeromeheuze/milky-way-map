@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-8514",
+ "name": "HIP 8514",
+ "aliases": [],
+ "cross_references": [
+  "hip:8514",
+  "hd:11262"
+ ],
+ "position_pc": {
+  "value": [
+   19.021213,
+   9.882247,
+   -16.990989
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 89.211,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.37,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.523,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F6V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.8450154191794736,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

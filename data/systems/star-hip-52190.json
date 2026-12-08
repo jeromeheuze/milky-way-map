@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-52190",
+ "name": "HIP 52190",
+ "aliases": [],
+ "cross_references": [
+  "hip:52190"
+ ],
+ "position_pc": {
+  "value": [
+   -10.361981,
+   3.784815,
+   -8.59416
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 45.61,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.02,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.529,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.006655795963672291,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

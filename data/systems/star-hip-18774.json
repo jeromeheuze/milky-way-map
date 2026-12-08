@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-18774",
+ "name": "Gl 156.2",
+ "aliases": [],
+ "cross_references": [
+  "hip:18774",
+  "hd:24451",
+  "gl:156.2"
+ ],
+ "position_pc": {
+  "value": [
+   1.924127,
+   3.377703,
+   15.777964
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 52.999,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.2,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.132,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K4V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.12067019095932749,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

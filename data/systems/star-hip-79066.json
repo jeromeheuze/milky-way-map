@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-79066",
+ "name": "HIP 79066",
+ "aliases": [],
+ "cross_references": [
+  "hip:79066",
+  "hd:144840"
+ ],
+ "position_pc": {
+  "value": [
+   -12.860757,
+   -24.291824,
+   -6.414198
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 92.057,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.7,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.963,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.22972063071583523,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

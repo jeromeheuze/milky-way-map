@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-14478",
+ "name": "GJ 3199A",
+ "aliases": [],
+ "cross_references": [
+  "hip:14478",
+  "gl:3199a"
+ ],
+ "position_pc": {
+  "value": [
+   14.262856,
+   15.142747,
+   17.678609
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 89.041,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.66,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.19,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K6",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0887973489325766,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

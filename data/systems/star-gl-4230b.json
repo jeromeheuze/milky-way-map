@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-4230b",
+ "name": "GJ 4230B",
+ "aliases": [],
+ "cross_references": [
+  "gl:4230b"
+ ],
+ "position_pc": {
+  "value": [
+   3.823145,
+   -2.321727,
+   -19.912001
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 66.563,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.5,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.0228875865706236,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

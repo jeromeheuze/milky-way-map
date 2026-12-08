@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-734b",
+ "name": "Gl 734B",
+ "aliases": [],
+ "cross_references": [
+  "gl:734b"
+ ],
+ "position_pc": {
+  "value": [
+   3.751375,
+   -15.357134,
+   3.065202
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 52.521,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.3,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.002716439268839078,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

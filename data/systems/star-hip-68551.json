@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-68551",
+ "name": "Gl 536.1A",
+ "aliases": [],
+ "cross_references": [
+  "hip:68551",
+  "gl:536.1a"
+ ],
+ "position_pc": {
+  "value": [
+   -23.014284,
+   -13.553625,
+   7.404359
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 90.398,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.63,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.424,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2...",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.03746277983440596,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

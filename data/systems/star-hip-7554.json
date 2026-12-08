@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-7554",
+ "name": "GJ 3102",
+ "aliases": [],
+ "cross_references": [
+  "hip:7554",
+  "gl:3102"
+ ],
+ "position_pc": {
+  "value": [
+   13.389027,
+   6.05572,
+   -17.021512
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 73.343,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.39,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.416,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.030760968147407048,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

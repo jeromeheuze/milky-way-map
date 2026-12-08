@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-84051",
+ "name": "HIP 84051",
+ "aliases": [],
+ "cross_references": [
+  "hip:84051"
+ ],
+ "position_pc": {
+  "value": [
+   -1.611037,
+   -7.417776,
+   -9.897948
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 40.683,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.05,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.457,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.01294195841449985,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-25623",
+ "name": "Gl 204",
+ "aliases": [],
+ "cross_references": [
+  "hip:25623",
+  "hd:36003",
+  "gl:204"
+ ],
+ "position_pc": {
+  "value": [
+   1.784269,
+   12.872953,
+   -0.794769
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 42.468,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.65,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.113,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.1285878692634399,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

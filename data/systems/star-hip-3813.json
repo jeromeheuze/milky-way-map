@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-3813",
+ "name": "GJ 3059",
+ "aliases": [],
+ "cross_references": [
+  "hip:3813",
+  "gl:3059"
+ ],
+ "position_pc": {
+  "value": [
+   13.519827,
+   2.937206,
+   -16.573103
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 70.414,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.76,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.426,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.020155798128251898,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

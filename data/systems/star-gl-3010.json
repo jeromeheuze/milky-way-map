@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3010",
+ "name": "GJ 3010",
+ "aliases": [],
+ "cross_references": [
+  "gl:3010"
+ ],
+ "position_pc": {
+  "value": [
+   9.934814,
+   0.386096,
+   3.784683
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 34.697,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.54,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0003780941866833,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,40 @@
+{
+ "id": "star:hip-106811",
+ "name": "Gl 835",
+ "aliases": [],
+ "cross_references": [
+  "hip:106811",
+  "gl:835"
+ ],
+ "position_pc": {
+  "value": [
+   9.597367,
+   -6.84533,
+   6.195318
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 43.436,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.83,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.495,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.01806342083169975,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

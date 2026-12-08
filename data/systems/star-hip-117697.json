@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-117697",
+ "name": "HIP 117697",
+ "aliases": [],
+ "cross_references": [
+  "hip:117697"
+ ],
+ "position_pc": {
+  "value": [
+   25.071687,
+   -0.856274,
+   -8.959708
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 86.883,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.69,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.474,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.013037670471382134,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

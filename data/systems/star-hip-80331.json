@@ -1,0 +1,50 @@
+{
+ "id": "star:hip-80331",
+ "name": "Athebyne",
+ "aliases": [
+  "Eta Draconis A",
+  "14 Draconis A",
+  "Eta Draconis",
+  "14 Draconis"
+ ],
+ "cross_references": [
+  "hip:80331",
+  "hd:148387",
+  "gl:624.1a"
+ ],
+ "position_pc": {
+  "value": [
+   -5.477258,
+   -12.300885,
+   24.814526
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 92.082,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 2.73,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.91,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G8III",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 56.182362813422785,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

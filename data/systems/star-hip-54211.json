@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-54211",
+ "name": "Gl 412A",
+ "aliases": [],
+ "cross_references": [
+  "hip:54211",
+  "gl:412a"
+ ],
+ "position_pc": {
+  "value": [
+   -3.416483,
+   0.828486,
+   3.33921
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 15.812,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.82,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.491,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2Vvar",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.006070158063410442,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

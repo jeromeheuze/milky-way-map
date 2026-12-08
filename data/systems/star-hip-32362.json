@@ -1,0 +1,48 @@
+{
+ "id": "star:hip-32362",
+ "name": "Alzirr",
+ "aliases": [
+  "Xi Geminorum",
+  "31 Geminorum"
+ ],
+ "cross_references": [
+  "hip:32362",
+  "hd:48737",
+  "gl:242"
+ ],
+ "position_pc": {
+  "value": [
+   -3.444569,
+   17.203451,
+   4.0169
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 58.704,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 3.35,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.443,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F5IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 12.894366199598709,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

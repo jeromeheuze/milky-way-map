@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-3583",
+ "name": "GJ 1021",
+ "aliases": [],
+ "cross_references": [
+  "hip:3583",
+  "hd:4391",
+  "gl:1021"
+ ],
+ "position_pc": {
+  "value": [
+   10.027401,
+   2.02916,
+   -11.185157
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 49.44,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.8,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.635,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.9576349769692682,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

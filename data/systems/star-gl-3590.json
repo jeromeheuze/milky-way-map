@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3590",
+ "name": "GJ 3590",
+ "aliases": [],
+ "cross_references": [
+  "gl:3590"
+ ],
+ "position_pc": {
+  "value": [
+   -13.919512,
+   6.855192,
+   9.477941
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 59.301,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.001045201441458435,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

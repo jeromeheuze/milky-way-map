@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-70873",
+ "name": "GJ 3852",
+ "aliases": [],
+ "cross_references": [
+  "hip:70873",
+  "hd:127334",
+  "gl:3852"
+ ],
+ "position_pc": {
+  "value": [
+   -14.060506,
+   -10.751378,
+   15.823354
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 77.435,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.36,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.702,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.4034598729211754,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

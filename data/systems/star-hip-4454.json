@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-4454",
+ "name": "GJ 3066",
+ "aliases": [],
+ "cross_references": [
+  "hip:4454",
+  "hd:5351",
+  "gl:3066"
+ ],
+ "position_pc": {
+  "value": [
+   8.474835,
+   2.155228,
+   22.832174
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 79.745,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.12,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.025,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K4V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.11705770359631368,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

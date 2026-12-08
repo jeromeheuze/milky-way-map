@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-118008",
+ "name": "GJ 4377",
+ "aliases": [],
+ "cross_references": [
+  "hip:118008",
+  "hd:224228",
+  "gl:4377"
+ ],
+ "position_pc": {
+  "value": [
+   17.057646,
+   -0.284499,
+   -13.840751
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 71.651,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.24,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.973,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.21261798598625217,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

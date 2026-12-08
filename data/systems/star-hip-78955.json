@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-78955",
+ "name": "HIP 78955",
+ "aliases": [],
+ "cross_references": [
+  "hip:78955",
+  "hd:144585"
+ ],
+ "position_pc": {
+  "value": [
+   -12.439823,
+   -23.165251,
+   -6.590609
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 88.413,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.32,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.66,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.8967059212111452,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

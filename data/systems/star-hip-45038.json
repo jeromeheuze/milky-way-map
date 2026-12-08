@@ -1,0 +1,51 @@
+{
+ "id": "star:hip-45038",
+ "name": "Sigma 2 Ursae Majoris A",
+ "aliases": [
+  "Sigma Ursae Majoris A",
+  "13 Ursae Majoris A",
+  "Sigma 2 Ursae Majoris",
+  "Sigma Ursae Majoris",
+  "13 Ursae Majoris"
+ ],
+ "cross_references": [
+  "hip:45038",
+  "hd:78154",
+  "gl:335a"
+ ],
+ "position_pc": {
+  "value": [
+   -5.847532,
+   5.339885,
+   18.777611
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 66.468,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.8,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.489,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F7IV-V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 4.349106072324534,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

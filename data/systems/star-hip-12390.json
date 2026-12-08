@@ -1,0 +1,49 @@
+{
+ "id": "star:hip-12390",
+ "name": "Epsilon Ceti A",
+ "aliases": [
+  "83 Ceti A",
+  "Epsilon Ceti",
+  "83 Ceti"
+ ],
+ "cross_references": [
+  "hip:12390",
+  "hd:16620",
+  "gl:105.4a"
+ ],
+ "position_pc": {
+  "value": [
+   16.130169,
+   13.482598,
+   -4.419553
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 70.066,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.83,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.447,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 4.698941086052153,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

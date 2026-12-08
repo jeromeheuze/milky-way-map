@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-45839",
+ "name": "Gl 340.3",
+ "aliases": [],
+ "cross_references": [
+  "hip:45839",
+  "hd:80632",
+  "gl:340.3"
+ ],
+ "position_pc": {
+  "value": [
+   -17.856382,
+   14.88548,
+   -2.342487
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 76.205,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.1,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.163,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.10894316796591327,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

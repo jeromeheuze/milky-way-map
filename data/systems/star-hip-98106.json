@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-98106",
+ "name": "GJ 1244",
+ "aliases": [],
+ "cross_references": [
+  "hip:98106",
+  "hd:187456",
+  "gl:1244"
+ ],
+ "position_pc": {
+  "value": [
+   3.46739,
+   -6.238047,
+   -22.449965
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 76.833,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.4,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.058,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.21105711628843465,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

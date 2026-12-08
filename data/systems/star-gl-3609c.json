@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3609c",
+ "name": "GJ 3609C",
+ "aliases": [],
+ "cross_references": [
+  "gl:3609c"
+ ],
+ "position_pc": {
+  "value": [
+   -20.008288,
+   8.179863,
+   -8.57849
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 75.85,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.13,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.57,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.00263754574088934,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

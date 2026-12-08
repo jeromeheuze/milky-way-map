@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3777",
+ "name": "GJ 3777",
+ "aliases": [],
+ "cross_references": [
+  "gl:3777"
+ ],
+ "position_pc": {
+  "value": [
+   -13.436734,
+   -4.893605,
+   -10.163428
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 57.221,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.8,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M3.5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.002034229743211725,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

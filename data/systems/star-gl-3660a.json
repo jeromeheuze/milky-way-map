@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3660a",
+ "name": "GJ 3660A",
+ "aliases": [],
+ "cross_references": [
+  "gl:3660a"
+ ],
+ "position_pc": {
+  "value": [
+   -4.570007,
+   0.693016,
+   22.252302
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 74.127,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.15,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M2.5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.006211550208324409,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

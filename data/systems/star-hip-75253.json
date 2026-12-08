@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-75253",
+ "name": "GJ 1191",
+ "aliases": [],
+ "cross_references": [
+  "hip:75253",
+  "hd:136713",
+  "gl:1191"
+ ],
+ "position_pc": {
+  "value": [
+   -13.778665,
+   -16.806029,
+   -4.091096
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 72.127,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.97,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.97,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.27618494420752926,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

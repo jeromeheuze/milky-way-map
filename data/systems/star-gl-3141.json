@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3141",
+ "name": "GJ 3141",
+ "aliases": [],
+ "cross_references": [
+  "gl:3141"
+ ],
+ "position_pc": {
+  "value": [
+   6.756994,
+   4.359223,
+   -15.94416
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 58.242,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.25,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0034962300400270146,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

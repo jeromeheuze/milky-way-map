@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-70865",
+ "name": "Gl 552",
+ "aliases": [],
+ "cross_references": [
+  "hip:70865",
+  "gl:552"
+ ],
+ "position_pc": {
+  "value": [
+   -10.725239,
+   -8.192278,
+   3.751075
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 45.687,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.67,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.471,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M3",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.00922146665124263,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

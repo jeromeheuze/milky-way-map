@@ -1,0 +1,44 @@
+{
+ "id": "star:hd-38392",
+ "name": "Gl 216B",
+ "aliases": [],
+ "cross_references": [
+  "hd:38392",
+  "gl:216b"
+ ],
+ "position_pc": {
+  "value": [
+   0.562689,
+   8.271905,
+   -3.420733
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 29.254,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.13,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.94,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2 V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.24751413180743126,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

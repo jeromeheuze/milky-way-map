@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-904-1b",
+ "name": "Gl 904.1B",
+ "aliases": [],
+ "cross_references": [
+  "gl:904.1b"
+ ],
+ "position_pc": {
+  "value": [
+   23.645014,
+   -1.980116,
+   8.808435
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 82.55,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.7,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.011651987230250006,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

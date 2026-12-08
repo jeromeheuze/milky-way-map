@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-98066",
+ "name": "Terebellum",
+ "aliases": [
+  "Omega Sagittarii",
+  "58 Sagittarii"
+ ],
+ "cross_references": [
+  "hip:98066",
+  "hd:188376"
+ ],
+ "position_pc": {
+  "value": [
+   11.280499,
+   -20.384256,
+   -11.514028
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 84.76,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.7,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.748,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G3/G5III",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 7.755324957585906,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-84521",
+ "name": "GJ 2128",
+ "aliases": [],
+ "cross_references": [
+  "hip:84521",
+  "gl:2128"
+ ],
+ "position_pc": {
+  "value": [
+   -2.773224,
+   -14.497538,
+   2.089781
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 48.622,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.49,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.517,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M3.5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.004906818567679515,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

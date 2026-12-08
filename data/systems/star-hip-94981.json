@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-94981",
+ "name": "Gl 754.2",
+ "aliases": [],
+ "cross_references": [
+  "hip:94981",
+  "hd:181655",
+  "gl:754.2"
+ ],
+ "position_pc": {
+  "value": [
+   6.875262,
+   -18.979773,
+   15.39512
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 82.802,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.29,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.676,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G8V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.7108029875993274,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

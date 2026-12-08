@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-3450b",
+ "name": "GJ 3450B",
+ "aliases": [],
+ "cross_references": [
+  "gl:3450b"
+ ],
+ "position_pc": {
+  "value": [
+   -8.400694,
+   19.767538,
+   -3.355778
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 70.903,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.14941699574067008,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

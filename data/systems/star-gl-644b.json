@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-644b",
+ "name": "Gl 644B",
+ "aliases": [],
+ "cross_references": [
+  "gl:644b"
+ ],
+ "position_pc": {
+  "value": [
+   -1.5779,
+   -5.45522,
+   -0.83226
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 18.72,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.9,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.0031448504654769593,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

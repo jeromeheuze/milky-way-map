@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-9448b",
+ "name": "GJ 9448B",
+ "aliases": [],
+ "cross_references": [
+  "gl:9448b"
+ ],
+ "position_pc": {
+  "value": [
+   -16.313813,
+   -6.922797,
+   10.70448
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 67.527,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.3,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.011271974561755093,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-764-1b",
+ "name": "Gl 764.1B",
+ "aliases": [],
+ "cross_references": [
+  "gl:764.1b"
+ ],
+ "position_pc": {
+  "value": [
+   12.221239,
+   -27.203329,
+   -5.497293
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 98.895,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.2,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "K7",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.06661929002234548,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

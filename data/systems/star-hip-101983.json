@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-101983",
+ "name": "Phi 2 Pavonis",
+ "aliases": [
+  "Phi Pavonis"
+ ],
+ "cross_references": [
+  "hip:101983",
+  "hd:196378",
+  "gl:794.2"
+ ],
+ "position_pc": {
+  "value": [
+   7.795677,
+   -9.286908,
+   -21.473863
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 80.433,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.11,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.544,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F8V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 4.786300923226383,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

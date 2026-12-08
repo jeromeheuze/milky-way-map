@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-771b",
+ "name": "Gl 771B",
+ "aliases": [],
+ "cross_references": [
+  "gl:771b"
+ ],
+ "position_pc": {
+  "value": [
+   6.568143,
+   -11.934418,
+   1.529196
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 44.71,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.4,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M3",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0045081670454146005,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

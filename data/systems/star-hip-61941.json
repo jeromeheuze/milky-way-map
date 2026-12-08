@@ -1,0 +1,50 @@
+{
+ "id": "star:hip-61941",
+ "name": "Porrima",
+ "aliases": [
+  "Gamma Virginis A",
+  "29 Virginis A",
+  "Gamma Virginis",
+  "29 Virginis"
+ ],
+ "cross_references": [
+  "hip:61941",
+  "hd:110379",
+  "gl:482a"
+ ],
+ "position_pc": {
+  "value": [
+   -11.488622,
+   -2.111702,
+   -0.295552
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 38.111,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 2.74,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.368,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F0V+...",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 9.532350439205146,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

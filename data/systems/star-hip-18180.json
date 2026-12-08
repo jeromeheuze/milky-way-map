@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-18180",
+ "name": "Gl 155.3",
+ "aliases": [],
+ "cross_references": [
+  "hip:18180",
+  "gl:155.3"
+ ],
+ "position_pc": {
+  "value": [
+   10.743871,
+   17.41761,
+   -15.458484
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 83.651,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.13,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.45,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.008053784411990653,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

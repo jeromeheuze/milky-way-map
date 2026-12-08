@@ -1,0 +1,40 @@
+{
+ "id": "star:hip-80817",
+ "name": "GJ 2121",
+ "aliases": [],
+ "cross_references": [
+  "hip:80817",
+  "gl:2121"
+ ],
+ "position_pc": {
+  "value": [
+   -8.285506,
+   -20.056967,
+   -5.678484
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 73.162,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.27,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.474,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.00541501918953489,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

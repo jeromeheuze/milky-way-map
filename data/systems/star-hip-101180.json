@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-101180",
+ "name": "Gl 793",
+ "aliases": [],
+ "cross_references": [
+  "hip:101180",
+  "gl:793"
+ ],
+ "position_pc": {
+  "value": [
+   2.028515,
+   -2.630896,
+   7.272756
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 26.078,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.54,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.542,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M3",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.003385322128153541,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

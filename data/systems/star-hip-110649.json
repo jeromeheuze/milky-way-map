@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-110649",
+ "name": "Gl 857",
+ "aliases": [],
+ "cross_references": [
+  "hip:110649",
+  "hd:212330",
+  "gl:857"
+ ],
+ "position_pc": {
+  "value": [
+   10.029346,
+   -4.416161,
+   -17.400173
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 67.069,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.31,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.665,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F9V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.7669416454115106,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

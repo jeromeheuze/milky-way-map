@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-1060a",
+ "name": "GJ 1060A",
+ "aliases": [],
+ "cross_references": [
+  "gl:1060a"
+ ],
+ "position_pc": {
+  "value": [
+   9.449172,
+   12.193084,
+   -7.965528
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 56.624,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 14.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "DA5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0006594775259495,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

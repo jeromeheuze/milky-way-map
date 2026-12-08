@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-13375",
+ "name": "Gl 116",
+ "aliases": [],
+ "cross_references": [
+  "hip:13375",
+  "gl:116"
+ ],
+ "position_pc": {
+  "value": [
+   8.809932,
+   8.223946,
+   8.248817
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 47.635,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.315,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K6:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.02684108083545227,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

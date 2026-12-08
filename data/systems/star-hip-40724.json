@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-40724",
+ "name": "GJ 3493",
+ "aliases": [],
+ "cross_references": [
+  "hip:40724",
+  "gl:3493"
+ ],
+ "position_pc": {
+  "value": [
+   -15.386987,
+   22.234017,
+   -7.347562
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 91.386,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.82,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.132,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.08068633703638185,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

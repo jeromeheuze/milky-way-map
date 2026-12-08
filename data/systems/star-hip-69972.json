@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-69972",
+ "name": "Gl 542",
+ "aliases": [],
+ "cross_references": [
+  "hip:69972",
+  "hd:125072",
+  "gl:542"
+ ],
+ "position_pc": {
+  "value": [
+   -4.936333,
+   -3.427027,
+   -10.152722
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 38.48,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.66,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.017,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.2627846540838492,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

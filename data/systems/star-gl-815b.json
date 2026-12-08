@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-815b",
+ "name": "Gl 815B",
+ "aliases": [],
+ "cross_references": [
+  "gl:815b"
+ ],
+ "position_pc": {
+  "value": [
+   8.176081,
+   -8.169572,
+   9.722424
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 49.261,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.9,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.0034514373933585574,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

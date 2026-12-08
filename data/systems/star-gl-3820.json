@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3820",
+ "name": "GJ 3820",
+ "aliases": [],
+ "cross_references": [
+  "gl:3820"
+ ],
+ "position_pc": {
+  "value": [
+   -7.288764,
+   -4.173097,
+   -3.029698
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 29.121,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "K2 :",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0004381269820225,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

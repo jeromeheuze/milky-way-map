@@ -1,0 +1,36 @@
+{
+ "id": "star:hip-60444",
+ "name": "GJ 3722",
+ "aliases": [],
+ "cross_references": [
+  "hip:60444",
+  "gl:3722"
+ ],
+ "position_pc": {
+  "value": [
+   -4.973677,
+   -0.512951,
+   11.887881
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 42.063,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.19,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.004839494493016622,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-4031",
+ "name": "GJ 4031",
+ "aliases": [],
+ "cross_references": [
+  "gl:4031"
+ ],
+ "position_pc": {
+  "value": [
+   -0.833457,
+   -22.473434,
+   5.923034
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 75.85,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.71,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0015459662193866729,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

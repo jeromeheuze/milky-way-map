@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3402",
+ "name": "GJ 3402",
+ "aliases": [],
+ "cross_references": [
+  "gl:3402"
+ ],
+ "position_pc": {
+  "value": [
+   -4.3302,
+   23.666923,
+   6.791619
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 81.539,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.77,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M3",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0016904409316432633,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

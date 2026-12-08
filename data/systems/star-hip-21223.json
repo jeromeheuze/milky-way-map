@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-21223",
+ "name": "GJ 3298",
+ "aliases": [],
+ "cross_references": [
+  "hip:21223",
+  "hd:29086",
+  "gl:3298"
+ ],
+ "position_pc": {
+  "value": [
+   7.325216,
+   18.397104,
+   -14.892531
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 80.812,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.74,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.99,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K4V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.17060823890031235,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

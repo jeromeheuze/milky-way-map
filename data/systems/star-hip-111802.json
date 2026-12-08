@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-111802",
+ "name": "Gl 867A",
+ "aliases": [],
+ "cross_references": [
+  "hip:111802",
+  "hd:214479",
+  "gl:867a"
+ ],
+ "position_pc": {
+  "value": [
+   7.631801,
+   -2.824618,
+   -3.062202
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 28.359,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.06,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.466,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0Vpe",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.015645880180405514,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

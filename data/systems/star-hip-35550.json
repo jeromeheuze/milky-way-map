@@ -1,0 +1,50 @@
+{
+ "id": "star:hip-35550",
+ "name": "Wasat",
+ "aliases": [
+  "Delta Geminorum A",
+  "55 Geminorum A",
+  "Delta Geminorum",
+  "55 Geminorum"
+ ],
+ "cross_references": [
+  "hip:35550",
+  "hd:56986",
+  "gl:271a"
+ ],
+ "position_pc": {
+  "value": [
+   -5.888392,
+   16.151258,
+   6.939513
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 60.466,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 3.5,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.374,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F0IV...",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 11.912420080273744,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

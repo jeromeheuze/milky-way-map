@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-45343",
+ "name": "Gl 338A",
+ "aliases": [],
+ "cross_references": [
+  "hip:45343",
+  "hd:79210",
+  "gl:338a"
+ ],
+ "position_pc": {
+  "value": [
+   -2.642238,
+   2.329858,
+   4.62201
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 18.954,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.64,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.41,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.025846396357698437,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

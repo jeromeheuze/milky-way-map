@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-87322",
+ "name": "Gl 696",
+ "aliases": [],
+ "cross_references": [
+  "hip:87322",
+  "hd:162283",
+  "gl:696"
+ ],
+ "position_pc": {
+  "value": [
+   -0.89163,
+   -21.651233,
+   -2.296795
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 71.073,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.17,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.419,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.035350861336199704,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

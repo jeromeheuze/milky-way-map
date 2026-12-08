@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-3810",
+ "name": "64 Piscium",
+ "aliases": [],
+ "cross_references": [
+  "hip:3810",
+  "hd:4676",
+  "gl:34.1"
+ ],
+ "position_pc": {
+  "value": [
+   21.92421,
+   4.758056,
+   6.833532
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 76.491,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.07,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.502,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F8V...",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 4.491588901059317,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3936b",
+ "name": "GJ 3936B",
+ "aliases": [],
+ "cross_references": [
+  "gl:3936b"
+ ],
+ "position_pc": {
+  "value": [
+   -9.450603,
+   -16.661368,
+   11.265482
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 72.479,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 15.17,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0003677900704224,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

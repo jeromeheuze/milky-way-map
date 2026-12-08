@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-26834",
+ "name": "HIP 26834",
+ "aliases": [],
+ "cross_references": [
+  "hip:26834",
+  "hd:37986"
+ ],
+ "position_pc": {
+  "value": [
+   2.207368,
+   27.883593,
+   -7.825671
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 94.73,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.36,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.801,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G8/K0IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.8356030182312477,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

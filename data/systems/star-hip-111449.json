@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-111449",
+ "name": "Upsilon Aquarii",
+ "aliases": [
+  "59 Aquarii"
+ ],
+ "cross_references": [
+  "hip:111449",
+  "hd:213845",
+  "gl:863.2"
+ ],
+ "position_pc": {
+  "value": [
+   19.762752,
+   -7.715712,
+   -8.020157
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 73.975,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.21,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.446,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 3.691475581654129,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-33202",
+ "name": "38 Geminorum A",
+ "aliases": [
+  "38 Geminorum"
+ ],
+ "cross_references": [
+  "hip:33202",
+  "hd:50635",
+  "gl:9220a"
+ ],
+ "position_pc": {
+  "value": [
+   -5.893353,
+   24.247254,
+   5.842527
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 83.587,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.73,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.321,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F0Vp",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 7.338376673335376,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

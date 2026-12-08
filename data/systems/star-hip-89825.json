@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-89825",
+ "name": "Gl 710",
+ "aliases": [],
+ "cross_references": [
+  "hip:89825",
+  "hd:168442",
+  "gl:710"
+ ],
+ "position_pc": {
+  "value": [
+   1.690966,
+   -19.477219,
+   -0.661744
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 63.802,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.66,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.35,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.045582695154019436,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

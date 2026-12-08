@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-55454",
+ "name": "Gl 425A",
+ "aliases": [],
+ "cross_references": [
+  "hip:55454",
+  "hd:98712",
+  "gl:425a"
+ ],
+ "position_pc": {
+  "value": [
+   -12.159172,
+   2.065062,
+   -4.599891
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 42.932,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.57,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.34,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K4/K5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.05633781508509383,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

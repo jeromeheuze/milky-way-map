@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-1295",
+ "name": "GJ 1006A",
+ "aliases": [],
+ "cross_references": [
+  "hip:1295",
+  "gl:1006a"
+ ],
+ "position_pc": {
+  "value": [
+   15.299442,
+   1.086202,
+   5.540292
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 53.189,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.79,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.485,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.004454510633598985,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

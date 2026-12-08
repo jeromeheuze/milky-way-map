@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-92043",
+ "name": "110 Herculis",
+ "aliases": [],
+ "cross_references": [
+  "hip:92043",
+  "hd:173667",
+  "gl:725.2"
+ ],
+ "position_pc": {
+  "value": [
+   3.560021,
+   -17.631081,
+   6.741603
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 62.65,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.19,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.483,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F6V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 6.773295140086068,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

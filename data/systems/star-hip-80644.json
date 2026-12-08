@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-80644",
+ "name": "Gl 626",
+ "aliases": [],
+ "cross_references": [
+  "hip:80644",
+  "hd:148467",
+  "gl:626"
+ ],
+ "position_pc": {
+  "value": [
+   -6.793243,
+   -15.993878,
+   2.227696
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 57.14,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.83,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.253,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.07855973322609892,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

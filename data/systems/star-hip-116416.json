@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-116416",
+ "name": "GJ 4343",
+ "aliases": [],
+ "cross_references": [
+  "hip:116416",
+  "hd:221851",
+  "gl:4343"
+ ],
+ "position_pc": {
+  "value": [
+   20.256983,
+   -2.180329,
+   12.320125
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 77.656,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.9,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.845,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.34166461281382243,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

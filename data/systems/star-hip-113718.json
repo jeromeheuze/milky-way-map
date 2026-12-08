@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-113718",
+ "name": "Gl 886",
+ "aliases": [],
+ "cross_references": [
+  "hip:113718",
+  "hd:217580",
+  "gl:886"
+ ],
+ "position_pc": {
+  "value": [
+   16.45298,
+   -4.265825,
+   -1.143461
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 55.563,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.48,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.943,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K4V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.2575134990410312,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

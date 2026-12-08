@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-76330",
+ "name": "HIP 76330",
+ "aliases": [],
+ "cross_references": [
+  "hip:76330",
+  "hd:139194"
+ ],
+ "position_pc": {
+  "value": [
+   -14.203557,
+   -19.460573,
+   17.639352
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 97.389,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.61,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.866,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.27925438412373366,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

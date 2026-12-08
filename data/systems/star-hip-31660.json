@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-31660",
+ "name": "HIP 31660",
+ "aliases": [],
+ "cross_references": [
+  "hip:31660",
+  "hd:47127"
+ ],
+ "position_pc": {
+  "value": [
+   -4.293529,
+   25.959712,
+   5.679591
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 87.794,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.84,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.725,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.1587773561551262,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

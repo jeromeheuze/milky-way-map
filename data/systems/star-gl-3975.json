@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3975",
+ "name": "GJ 3975",
+ "aliases": [],
+ "cross_references": [
+  "gl:3975"
+ ],
+ "position_pc": {
+  "value": [
+   -6.165152,
+   -19.822207,
+   -1.759948
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 67.949,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.4,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "k",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0016504409856522755,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

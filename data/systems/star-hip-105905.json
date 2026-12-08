@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-105905",
+ "name": "Gl 827.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:105905",
+  "hd:203850",
+  "gl:827.1"
+ ],
+ "position_pc": {
+  "value": [
+   10.068417,
+   -7.939135,
+   -19.09929
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 75.03,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.65,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.924,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.1598085459473091,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-96183",
+ "name": "HIP 96183",
+ "aliases": [],
+ "cross_references": [
+  "hip:96183",
+  "hd:184385"
+ ],
+ "position_pc": {
+  "value": [
+   7.565716,
+   -17.519843,
+   7.648494
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 67.055,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.89,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.745,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.6456542290346552,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

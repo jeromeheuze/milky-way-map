@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-53253",
+ "name": "Gl 404.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:53253",
+  "hd:94510",
+  "gl:404.1"
+ ],
+ "position_pc": {
+  "value": [
+   -14.436596,
+   4.310989,
+   -24.92996
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 95.006,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 3.78,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.945,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0III-IV...",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 22.740499508958955,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

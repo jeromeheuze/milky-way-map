@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-17749",
+ "name": "Gl 153A",
+ "aliases": [],
+ "cross_references": [
+  "hip:17749",
+  "hd:23189",
+  "gl:153a"
+ ],
+ "position_pc": {
+  "value": [
+   3.43374,
+   5.28837,
+   16.149783
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 56.546,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.17,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.314,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.05623413251903491,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

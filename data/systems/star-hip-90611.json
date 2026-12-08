@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-90611",
+ "name": "HIP 90611",
+ "aliases": [],
+ "cross_references": [
+  "hip:90611",
+  "hd:170209"
+ ],
+ "position_pc": {
+  "value": [
+   3.329697,
+   -25.83875,
+   -13.835954
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 96.211,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.37,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.211,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2:V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.13539418114050739,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

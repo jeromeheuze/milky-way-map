@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-69414",
+ "name": "GJ 3830",
+ "aliases": [],
+ "cross_references": [
+  "hip:69414",
+  "hd:124292",
+  "gl:3830"
+ ],
+ "position_pc": {
+  "value": [
+   -18.422924,
+   -12.050342,
+   -1.27706
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 71.92,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.05,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.733,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.640914356644776,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

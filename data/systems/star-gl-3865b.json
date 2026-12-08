@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3865b",
+ "name": "GJ 3865B",
+ "aliases": [],
+ "cross_references": [
+  "gl:3865b"
+ ],
+ "position_pc": {
+  "value": [
+   -17.419293,
+   -15.231127,
+   -9.464726
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 81.539,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 16.3,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "k-m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0001644371723215,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

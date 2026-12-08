@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-70536",
+ "name": "Gl 548B",
+ "aliases": [],
+ "cross_references": [
+  "hip:70536",
+  "gl:548b"
+ ],
+ "position_pc": {
+  "value": [
+   -11.828627,
+   -8.734969,
+   6.430405
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 52.344,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.98,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.452,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.02284546488551827,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

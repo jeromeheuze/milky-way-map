@@ -1,0 +1,50 @@
+{
+ "id": "star:hip-98036",
+ "name": "Alshain",
+ "aliases": [
+  "Beta Aquilae A",
+  "60 Aquilae A",
+  "Beta Aquilae",
+  "60 Aquilae"
+ ],
+ "cross_references": [
+  "hip:98036",
+  "hd:188512",
+  "gl:771a"
+ ],
+ "position_pc": {
+  "value": [
+   6.563854,
+   -11.925647,
+   1.528534
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 44.679,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 3.71,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.855,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G8IVvar",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 5.360434578161428,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

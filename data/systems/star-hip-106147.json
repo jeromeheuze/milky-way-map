@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-106147",
+ "name": "Gl 830",
+ "aliases": [],
+ "cross_references": [
+  "hip:106147",
+  "hd:204587",
+  "gl:830"
+ ],
+ "position_pc": {
+  "value": [
+   14.257376,
+   -10.935535,
+   -3.986783
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 60.032,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.11,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.261,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K4/K5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.06698846094165262,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

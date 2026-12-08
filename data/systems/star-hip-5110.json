@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-5110",
+ "name": "HIP 5110",
+ "aliases": [],
+ "cross_references": [
+  "hip:5110",
+  "hd:6440"
+ ],
+ "position_pc": {
+  "value": [
+   24.452324,
+   7.184951,
+   7.015276
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 86.216,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.66,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.197,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.20912213301552862,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

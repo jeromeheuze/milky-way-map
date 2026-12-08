@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-107649",
+ "name": "Gl 838",
+ "aliases": [],
+ "cross_references": [
+  "hip:107649",
+  "hd:207129",
+  "gl:838"
+ ],
+ "position_pc": {
+  "value": [
+   9.103246,
+   -5.896903,
+   -11.755527
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 52.168,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.57,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.601,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.318256738556407,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

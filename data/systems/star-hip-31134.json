@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-31134",
+ "name": "HIP 31134",
+ "aliases": [],
+ "cross_references": [
+  "hip:31134",
+  "hd:47252"
+ ],
+ "position_pc": {
+  "value": [
+   -1.402475,
+   9.996355,
+   -25.90361
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 90.674,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.27,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.781,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G8/K0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.33113112148259105,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

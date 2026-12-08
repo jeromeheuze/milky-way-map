@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-17414",
+ "name": "Gl 150.1B",
+ "aliases": [],
+ "cross_references": [
+  "hip:17414",
+  "gl:150.1b"
+ ],
+ "position_pc": {
+  "value": [
+   9.49558,
+   14.061364,
+   5.081392
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 57.768,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.99,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.42,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.027567666102900974,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,42 @@
+{
+ "id": "star:hd-144069",
+ "name": "Xi Scorpii B",
+ "aliases": [
+  "Xi Scorpii"
+ ],
+ "cross_references": [
+  "hd:144069",
+  "gl:9540b"
+ ],
+ "position_pc": {
+  "value": [
+   -11.530091,
+   -20.87948,
+   -4.798316
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 79.357,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "F6 IV-V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 5.157034063026458,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

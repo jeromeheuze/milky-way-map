@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-51007",
+ "name": "Gl 390",
+ "aliases": [],
+ "cross_references": [
+  "hip:51007",
+  "gl:390"
+ ],
+ "position_pc": {
+  "value": [
+   -11.124476,
+   4.884423,
+   -2.192331
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 40.266,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.15,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.459,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.011566447741656449,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

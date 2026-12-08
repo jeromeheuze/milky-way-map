@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-89962",
+ "name": "Eta Serpentis",
+ "aliases": [
+  "58 Serpentis"
+ ],
+ "cross_references": [
+  "hip:89962",
+  "hd:168723",
+  "gl:711"
+ ],
+ "position_pc": {
+  "value": [
+   1.719456,
+   -18.438938,
+   -0.937748
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 60.478,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 3.23,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.941,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0III-IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 15.289736466907097,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

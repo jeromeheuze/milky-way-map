@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-72577",
+ "name": "Gl 563.3",
+ "aliases": [],
+ "cross_references": [
+  "hip:72577",
+  "hd:130871",
+  "gl:563.3"
+ ],
+ "position_pc": {
+  "value": [
+   -22.039124,
+   -20.257007,
+   3.577374
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 98.329,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.08,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.957,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.18467155239867047,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3292",
+ "name": "GJ 3292",
+ "aliases": [],
+ "cross_references": [
+  "gl:3292"
+ ],
+ "position_pc": {
+  "value": [
+   4.73009,
+   11.321245,
+   3.112185
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 41.286,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.5,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0005556483128371,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

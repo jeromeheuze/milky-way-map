@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-83405",
+ "name": "GJ 3987",
+ "aliases": [],
+ "cross_references": [
+  "hip:83405",
+  "gl:3987"
+ ],
+ "position_pc": {
+  "value": [
+   -4.647042,
+   -18.239866,
+   -2.001046
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 61.737,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.86,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.237,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.014138391390945635,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

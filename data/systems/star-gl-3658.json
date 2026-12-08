@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3658",
+ "name": "GJ 3658",
+ "aliases": [],
+ "cross_references": [
+  "gl:3658"
+ ],
+ "position_pc": {
+  "value": [
+   -17.082512,
+   2.755599,
+   17.189425
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 79.55,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.74,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.004153364054890737,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

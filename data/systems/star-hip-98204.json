@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-98204",
+ "name": "Gl 773A",
+ "aliases": [],
+ "cross_references": [
+  "hip:98204",
+  "hd:188807",
+  "gl:773a"
+ ],
+ "position_pc": {
+  "value": [
+   8.930258,
+   -15.892831,
+   -4.064186
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 60.918,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.29,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.318,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K4V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.05845208403588553,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-78241",
+ "name": "GJ 9533",
+ "aliases": [],
+ "cross_references": [
+  "hip:78241",
+  "hd:143291",
+  "gl:9533"
+ ],
+ "position_pc": {
+  "value": [
+   -11.737082,
+   -20.032156,
+   12.210074
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 85.56,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.02,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.757,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.3711931900441402,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

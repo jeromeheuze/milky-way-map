@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3105",
+ "name": "GJ 3105",
+ "aliases": [],
+ "cross_references": [
+  "gl:3105"
+ ],
+ "position_pc": {
+  "value": [
+   12.621315,
+   5.903795,
+   8.636618
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 53.468,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.91,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0006385574850788,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

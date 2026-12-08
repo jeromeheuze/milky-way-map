@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-469-2b",
+ "name": "Gl 469.2B",
+ "aliases": [],
+ "cross_references": [
+  "gl:469.2b"
+ ],
+ "position_pc": {
+  "value": [
+   -24.092869,
+   -3.180208,
+   -5.78665
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 81.478,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.2,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.11355336278419369,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

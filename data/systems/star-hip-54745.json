@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-54745",
+ "name": "Gl 417",
+ "aliases": [],
+ "cross_references": [
+  "hip:54745",
+  "hd:97334",
+  "gl:417"
+ ],
+ "position_pc": {
+  "value": [
+   -17.399524,
+   3.65562,
+   12.82955
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 71.51,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.41,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.1428783347897713,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

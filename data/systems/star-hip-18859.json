@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-18859",
+ "name": "Gl 159",
+ "aliases": [],
+ "cross_references": [
+  "hip:18859",
+  "hd:25457",
+  "gl:159"
+ ],
+ "position_pc": {
+  "value": [
+   9.229661,
+   16.415565,
+   -0.088392
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 61.423,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.38,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.516,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.1777097723531584,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

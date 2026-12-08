@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-21756",
+ "name": "Gl 175A",
+ "aliases": [],
+ "cross_references": [
+  "hip:21756",
+  "hd:30003",
+  "gl:175a"
+ ],
+ "position_pc": {
+  "value": [
+   5.379895,
+   14.840738,
+   -26.213784
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 99.803,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.53,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.677,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.9934254564980927,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

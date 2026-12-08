@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-103441",
+ "name": "Gl 813",
+ "aliases": [],
+ "cross_references": [
+  "hip:103441",
+  "gl:813"
+ ],
+ "position_pc": {
+  "value": [
+   8.907683,
+   -9.110321,
+   5.241957
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 44.937,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.98,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.533,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M3",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0026693160636242844,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

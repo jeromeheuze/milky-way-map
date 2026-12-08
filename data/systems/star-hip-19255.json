@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-19255",
+ "name": "HIP 19255",
+ "aliases": [],
+ "cross_references": [
+  "hip:19255",
+  "hd:25893"
+ ],
+ "position_pc": {
+  "value": [
+   7.559565,
+   14.153726,
+   12.570181
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 66.481,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.13,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.865,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.5086276903064367,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

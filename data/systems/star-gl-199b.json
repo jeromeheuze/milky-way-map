@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-199b",
+ "name": "Gl 199B",
+ "aliases": [],
+ "cross_references": [
+  "gl:199b"
+ ],
+ "position_pc": {
+  "value": [
+   3.375001,
+   18.56679,
+   -7.392916
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 66.104,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.5,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.0014242951649732906,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

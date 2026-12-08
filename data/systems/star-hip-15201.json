@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-15201",
+ "name": "Iota Hydri",
+ "aliases": [],
+ "cross_references": [
+  "hip:15201",
+  "hd:21024"
+ ],
+ "position_pc": {
+  "value": [
+   4.256475,
+   4.894832,
+   -28.992273
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 96.897,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.51,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.438,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F4III",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 4.803966829296808,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

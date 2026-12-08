@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-53541",
+ "name": "HIP 53541",
+ "aliases": [],
+ "cross_references": [
+  "hip:53541",
+  "hd:94818"
+ ],
+ "position_pc": {
+  "value": [
+   -23.247316,
+   6.535624,
+   13.351617
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 89.999,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.94,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.019,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.1760353953616164,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

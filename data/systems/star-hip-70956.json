@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-70956",
+ "name": "Gl 553",
+ "aliases": [],
+ "cross_references": [
+  "hip:70956",
+  "hd:127339",
+  "gl:553"
+ ],
+ "position_pc": {
+  "value": [
+   -13.287475,
+   -10.269291,
+   -2.553644
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 55.403,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.4,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.403,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.04369180633852877,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

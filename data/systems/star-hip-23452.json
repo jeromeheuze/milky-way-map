@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-23452",
+ "name": "Gl 185A",
+ "aliases": [],
+ "cross_references": [
+  "hip:23452",
+  "hd:32450",
+  "gl:185a"
+ ],
+ "position_pc": {
+  "value": [
+   1.985393,
+   7.742932,
+   -3.109538
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 27.975,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.31,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.43,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.030394849687701085,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

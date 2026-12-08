@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-112117",
+ "name": "Gl 871A",
+ "aliases": [],
+ "cross_references": [
+  "hip:112117",
+  "hd:214953",
+  "gl:871a"
+ ],
+ "position_pc": {
+  "value": [
+   15.148896,
+   -5.318822,
+   -17.344922
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 77.087,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.99,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.584,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.9552396696208865,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

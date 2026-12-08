@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-271b",
+ "name": "Gl 271B",
+ "aliases": [],
+ "cross_references": [
+  "gl:271b"
+ ],
+ "position_pc": {
+  "value": [
+   -5.727801,
+   15.711527,
+   6.751313
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 58.82,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.2,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "K3 V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.14859356422870063,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

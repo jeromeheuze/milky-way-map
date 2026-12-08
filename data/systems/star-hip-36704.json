@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-36704",
+ "name": "HIP 36704",
+ "aliases": [],
+ "cross_references": [
+  "hip:36704",
+  "hd:59747"
+ ],
+ "position_pc": {
+  "value": [
+   -6.228457,
+   14.495441,
+   11.901658
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 64.458,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.68,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.863,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.28813764348397,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

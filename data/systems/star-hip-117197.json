@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-117197",
+ "name": "Gl 906",
+ "aliases": [],
+ "cross_references": [
+  "hip:117197",
+  "gl:906"
+ ],
+ "position_pc": {
+  "value": [
+   15.436154,
+   -0.955945,
+   11.342034
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 62.554,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.89,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.338,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.03544867444738,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

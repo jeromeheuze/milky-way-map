@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-40b",
+ "name": "Gl 40B",
+ "aliases": [],
+ "cross_references": [
+  "gl:40b"
+ ],
+ "position_pc": {
+  "value": [
+   13.643442,
+   3.124548,
+   -5.915306
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 49.56,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 17.3,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.41880022315e-05,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

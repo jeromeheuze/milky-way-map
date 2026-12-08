@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3070",
+ "name": "GJ 3070",
+ "aliases": [],
+ "cross_references": [
+  "gl:3070"
+ ],
+ "position_pc": {
+  "value": [
+   20.714835,
+   5.735927,
+   -10.372801
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 77.841,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.84,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.23,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.009111712330429183,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

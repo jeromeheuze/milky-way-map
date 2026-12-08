@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-1444",
+ "name": "GJ 9008",
+ "aliases": [],
+ "cross_references": [
+  "hip:1444",
+  "hd:1388",
+  "gl:9008"
+ ],
+ "position_pc": {
+  "value": [
+   26.389981,
+   2.074756,
+   -6.333552
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 88.774,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.51,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.599,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.6054618868009711,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3911",
+ "name": "GJ 3911",
+ "aliases": [],
+ "cross_references": [
+  "gl:3911"
+ ],
+ "position_pc": {
+  "value": [
+   -8.081323,
+   -10.88757,
+   14.163999
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 63.952,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.58,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.001238226230958992,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

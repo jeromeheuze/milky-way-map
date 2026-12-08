@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-102207",
+ "name": "Gl 799.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:102207",
+  "gl:799.1"
+ ],
+ "position_pc": {
+  "value": [
+   12.687416,
+   -14.779264,
+   -7.118981
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 67.639,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.38,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": -0.199,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "DAw",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.004184080195674278,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

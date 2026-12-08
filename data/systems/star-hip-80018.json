@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-80018",
+ "name": "Gl 618A",
+ "aliases": [],
+ "cross_references": [
+  "hip:80018",
+  "gl:618a"
+ ],
+ "position_pc": {
+  "value": [
+   -2.794995,
+   -5.99789,
+   -5.082844
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 27.214,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.56,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.55,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M4",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.003620762177566729,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

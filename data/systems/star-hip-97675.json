@@ -1,0 +1,49 @@
+{
+ "id": "star:hip-97675",
+ "name": "Omicron Aquilae A",
+ "aliases": [
+  "54 Aquilae A",
+  "Omicron Aquilae",
+  "54 Aquilae"
+ ],
+ "cross_references": [
+  "hip:97675",
+  "hd:187691",
+  "gl:768.1a"
+ ],
+ "position_pc": {
+  "value": [
+   8.789994,
+   -16.702189,
+   3.469379
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 62.59,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.12,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.563,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F8V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.8707805820246897,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-30862",
+ "name": "HIP 30862",
+ "aliases": [],
+ "cross_references": [
+  "hip:30862",
+  "hd:45391"
+ ],
+ "position_pc": {
+  "value": [
+   -2.473872,
+   19.605279,
+   14.611502
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 80.157,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.15,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.613,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.7264404185924759,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

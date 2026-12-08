@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-21482",
+ "name": "Gl 171.2A",
+ "aliases": [],
+ "cross_references": [
+  "hip:21482",
+  "hd:283750",
+  "gl:171.2a"
+ ],
+ "position_pc": {
+  "value": [
+   5.677691,
+   14.947421,
+   8.19354
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 58.598,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.1,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.104,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.16173350557998498,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

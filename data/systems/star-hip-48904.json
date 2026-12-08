@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-48904",
+ "name": "Gl 375",
+ "aliases": [],
+ "cross_references": [
+  "hip:48904",
+  "gl:375"
+ ],
+ "position_pc": {
+  "value": [
+   -9.193371,
+   5.384446,
+   -11.197758
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 50.411,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.27,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.555,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.006456542290346556,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

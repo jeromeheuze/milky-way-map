@@ -1,0 +1,48 @@
+{
+ "id": "star:hip-68933",
+ "name": "Menkent",
+ "aliases": [
+  "Theta Centauri",
+  "5 Centauri"
+ ],
+ "cross_references": [
+  "hip:68933",
+  "hd:123139",
+  "gl:539"
+ ],
+ "position_pc": {
+  "value": [
+   -12.358808,
+   -7.624204,
+   -10.694288
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 58.82,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 2.06,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.011,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0IIIb",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 42.46195639463128,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

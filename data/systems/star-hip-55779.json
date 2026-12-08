@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-55779",
+ "name": "GJ 3663",
+ "aliases": [],
+ "cross_references": [
+  "hip:55779",
+  "hd:99453",
+  "gl:3663"
+ ],
+ "position_pc": {
+  "value": [
+   -11.810087,
+   1.779831,
+   -24.457871
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 88.774,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.18,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.495,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 5.465123745198722,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-36635",
+ "name": "Gl 275.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:36635",
+  "gl:275.1"
+ ],
+ "position_pc": {
+  "value": [
+   -3.58452,
+   8.441158,
+   23.426152
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 82.052,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.84,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.494,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.02542143136204937,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

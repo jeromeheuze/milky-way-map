@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-113576",
+ "name": "Gl 884",
+ "aliases": [],
+ "cross_references": [
+  "hip:113576",
+  "hd:217357",
+  "gl:884"
+ ],
+ "position_pc": {
+  "value": [
+   7.334508,
+   -1.956062,
+   -3.148018
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 26.802,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.88,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.379,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5/M0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.04145720317867258,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

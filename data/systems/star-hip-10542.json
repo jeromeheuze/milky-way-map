@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-10542",
+ "name": "Gl 91.2A",
+ "aliases": [],
+ "cross_references": [
+  "hip:10542",
+  "hd:14001",
+  "gl:91.2a"
+ ],
+ "position_pc": {
+  "value": [
+   18.238996,
+   12.275632,
+   -7.244624
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 75.499,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.94,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.033,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.3113149665447022,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -26,7 +26,7 @@ body {
 #fade.on { opacity: 1; }
 .label.under { transform: translate(-50%, 0); }
 #trail { top: 12px; left: 12px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; max-width: calc(100vw - 370px); }
-#caveat { left: 12px; bottom: 52px; max-width: 420px; margin: 0; color: #c3cbdc; font-size: 12px; }
+#caveat { left: 12px; bottom: 90px; max-width: 420px; margin: 0; color: #c3cbdc; font-size: 12px; }
 [hidden] { display: none !important; }
 
 .panel {
@@ -41,6 +41,10 @@ body {
 #card { top: 12px; right: 12px; width: 320px; max-height: calc(100vh - 130px); overflow: auto; }
 #notes { left: 12px; right: 12px; bottom: 12px; padding: 6px 14px; color: #8e9ab3; font-size: 12px; }
 #notes p { margin: 2px 0; }
+#notes summary { cursor: pointer; }
+/* Opened credits sit above the fact card. */
+#notes:has(details[open]) { z-index: 3; }
+#notes a { color: #aeb9cf; }
 
 h1 { margin: 0 0 4px; font-size: 16px; }
 h2 { margin: 0 0 8px; font-size: 18px; }
@@ -89,9 +93,9 @@ dd { margin: 0; }
 .tag.estimated { border-style: dashed; }
 
 @media (max-width: 720px) {
-    #card { top: auto; bottom: 88px; left: 12px; right: 12px; width: auto; max-height: 34vh; z-index: 2; }
+    #card { top: auto; bottom: 100px; left: 12px; right: 12px; width: auto; max-height: 34vh; z-index: 2; }
     #trail { right: 12px; max-width: none; }
     #caveat { top: 100px; bottom: auto; right: 12px; max-width: none; }
     /* The data credits must stay visible on small screens. */
-    #notes p:first-child { display: none; }
+    #notes > p:first-child { display: none; }
 }

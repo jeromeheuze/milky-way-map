@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-13891",
+ "name": "HIP 13891",
+ "aliases": [],
+ "cross_references": [
+  "hip:13891",
+  "hd:18450"
+ ],
+ "position_pc": {
+  "value": [
+   18.604052,
+   18.42211,
+   13.210496
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 95.647,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.21,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.871,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.3894036338797172,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

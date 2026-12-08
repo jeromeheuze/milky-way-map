@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-51933",
+ "name": "Gl 398.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:51933",
+  "hd:91889",
+  "gl:398.1"
+ ],
+ "position_pc": {
+  "value": [
+   -22.898993,
+   8.728283,
+   -5.311883
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 81.784,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.71,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.528,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.8470821597992866,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

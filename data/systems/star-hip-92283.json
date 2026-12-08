@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-92283",
+ "name": "Gl 727",
+ "aliases": [],
+ "cross_references": [
+  "hip:92283",
+  "hd:174080",
+  "gl:727"
+ ],
+ "position_pc": {
+  "value": [
+   3.478461,
+   -16.19554,
+   3.143578
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 54.992,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.97,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.07,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.1605461886800971,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

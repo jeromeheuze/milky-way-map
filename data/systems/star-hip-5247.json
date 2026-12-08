@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-5247",
+ "name": "Gl 52",
+ "aliases": [],
+ "cross_references": [
+  "hip:5247",
+  "gl:52"
+ ],
+ "position_pc": {
+  "value": [
+   6.280112,
+   1.894184,
+   13.414196
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 48.702,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.289,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.048797772728648575,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,35 @@
+{
+ "id": "star:hip-33404",
+ "name": "HIP 33404",
+ "aliases": [],
+ "cross_references": [
+  "hip:33404"
+ ],
+ "position_pc": {
+  "value": [
+   -6.839961,
+   27.005477,
+   -10.772762
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 97.418,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.84,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.005680675741067717,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

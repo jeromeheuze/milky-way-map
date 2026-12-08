@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-30067",
+ "name": "HIP 30067",
+ "aliases": [],
+ "cross_references": [
+  "hip:30067",
+  "hd:43947"
+ ],
+ "position_pc": {
+  "value": [
+   -2.269189,
+   26.3749,
+   7.597446
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 89.825,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.61,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.562,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F8V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.4996848355023729,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

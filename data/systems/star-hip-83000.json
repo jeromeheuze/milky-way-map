@@ -1,0 +1,46 @@
+{
+ "id": "star:hip-83000",
+ "name": "Kappa Ophiuchi",
+ "aliases": [
+  "27 Ophiuchi"
+ ],
+ "cross_references": [
+  "hip:83000",
+  "hd:153210"
+ ],
+ "position_pc": {
+  "value": [
+   -7.432411,
+   -26.650562,
+   4.567947
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 91.463,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 3.19,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.16,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2IIIvar",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 36.27438014764577,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

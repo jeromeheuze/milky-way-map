@@ -1,0 +1,40 @@
+{
+ "id": "star:hip-7765",
+ "name": "HIP 7765",
+ "aliases": [],
+ "cross_references": [
+  "hip:7765",
+  "hd:10182"
+ ],
+ "position_pc": {
+  "value": [
+   10.666898,
+   4.970337,
+   3.210403
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 39.785,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.68,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "K0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.04369180633852877,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-26113",
+ "name": "GJ 3352",
+ "aliases": [],
+ "cross_references": [
+  "hip:26113",
+  "gl:3352"
+ ],
+ "position_pc": {
+  "value": [
+   1.800286,
+   15.889912,
+   19.900634
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 83.267,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.07,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.499,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M3",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.021183611352485,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

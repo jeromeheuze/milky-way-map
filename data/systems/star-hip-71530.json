@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-71530",
+ "name": "Gl 558.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:71530",
+  "hd:128020",
+  "gl:558.1"
+ ],
+ "position_pc": {
+  "value": [
+   -8.093175,
+   -6.657924,
+   -25.8502
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 90.978,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.03,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.506,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.625427318993699,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

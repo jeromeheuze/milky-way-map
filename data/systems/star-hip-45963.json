@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-45963",
+ "name": "GJ 1124",
+ "aliases": [],
+ "cross_references": [
+  "hip:45963",
+  "hd:80715",
+  "gl:1124"
+ ],
+ "position_pc": {
+  "value": [
+   -14.719753,
+   12.087455,
+   16.096335
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 81.336,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.69,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.987,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.45456919358492415,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

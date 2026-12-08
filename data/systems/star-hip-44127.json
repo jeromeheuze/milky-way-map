@@ -1,0 +1,50 @@
+{
+ "id": "star:hip-44127",
+ "name": "Talitha",
+ "aliases": [
+  "Iota Ursae Majoris A",
+  "9 Ursae Majoris A",
+  "Iota Ursae Majoris",
+  "9 Ursae Majoris"
+ ],
+ "cross_references": [
+  "hip:44127",
+  "hd:76644",
+  "gl:331a"
+ ],
+ "position_pc": {
+  "value": [
+   -6.835882,
+   6.883318,
+   10.789878
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 47.324,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 3.12,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.223,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "A7IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 10.356189770449859,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

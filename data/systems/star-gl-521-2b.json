@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-521-2b",
+ "name": "Gl 521.2B",
+ "aliases": [],
+ "cross_references": [
+  "gl:521.2b"
+ ],
+ "position_pc": {
+  "value": [
+   -14.52532,
+   -6.805249,
+   19.469722
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 82.279,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.46,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.36,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.03627438014764576,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

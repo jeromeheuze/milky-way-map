@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-76114",
+ "name": "HIP 76114",
+ "aliases": [],
+ "cross_references": [
+  "hip:76114",
+  "hd:138573"
+ ],
+ "position_pc": {
+  "value": [
+   -17.795616,
+   -23.77222,
+   5.755106
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 98.656,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.22,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.656,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5IV-V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.0308607400626255,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

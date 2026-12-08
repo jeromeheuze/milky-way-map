@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-116771",
+ "name": "Iota Piscium",
+ "aliases": [
+  "17 Piscium"
+ ],
+ "cross_references": [
+  "hip:116771",
+  "hd:222368",
+  "gl:904"
+ ],
+ "position_pc": {
+  "value": [
+   13.595494,
+   -1.192399,
+   1.34449
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 44.728,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.13,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.507,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 3.650900524844983,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

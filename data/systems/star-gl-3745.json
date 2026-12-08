@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3745",
+ "name": "GJ 3745",
+ "aliases": [],
+ "cross_references": [
+  "gl:3745"
+ ],
+ "position_pc": {
+  "value": [
+   -12.845717,
+   -2.601269,
+   17.343858
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 70.903,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 14.42,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0007021016602403,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

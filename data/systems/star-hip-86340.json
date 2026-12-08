@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-86340",
+ "name": "Gl 690A",
+ "aliases": [],
+ "cross_references": [
+  "hip:86340",
+  "gl:690a"
+ ],
+ "position_pc": {
+  "value": [
+   -0.746452,
+   -7.959035,
+   23.661083
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 81.458,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.1,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.117,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.12450878639160531,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

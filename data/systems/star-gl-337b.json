@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-337b",
+ "name": "Gl 337B",
+ "aliases": [],
+ "cross_references": [
+  "gl:337b"
+ ],
+ "position_pc": {
+  "value": [
+   -14.718079,
+   13.217168,
+   5.299268
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 66.794,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.3,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.4393392456444761,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

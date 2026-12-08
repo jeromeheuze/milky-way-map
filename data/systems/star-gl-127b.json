@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-127b",
+ "name": "Gl 127B",
+ "aliases": [],
+ "cross_references": [
+  "gl:127b"
+ ],
+ "position_pc": {
+  "value": [
+   8.257153,
+   9.176422,
+   -6.83884
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 46.028,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.7,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "G7 V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.3624098558997441,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

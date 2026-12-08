@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-101997",
+ "name": "Gl 796",
+ "aliases": [],
+ "cross_references": [
+  "hip:101997",
+  "hd:196761",
+  "gl:796"
+ ],
+ "position_pc": {
+  "value": [
+   8.468665,
+   -10.075057,
+   -5.797743
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 46.909,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.36,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.719,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G8/K0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.5147543199312623,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-88574",
+ "name": "Gl 701",
+ "aliases": [],
+ "cross_references": [
+  "hip:88574",
+  "hd:165222",
+  "gl:701"
+ ],
+ "position_pc": {
+  "value": [
+   0.173292,
+   -7.746096,
+   -0.410305
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 25.305,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.37,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.508,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.009366988779521163,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

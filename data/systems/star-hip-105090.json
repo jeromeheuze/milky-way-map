@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-105090",
+ "name": "Lacaille 8760",
+ "aliases": [],
+ "cross_references": [
+  "hip:105090",
+  "hd:202560",
+  "gl:825"
+ ],
+ "position_pc": {
+  "value": [
+   2.330004,
+   -2.003156,
+   -2.476477
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 12.871,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.69,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.397,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M1/M2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.028602236939542804,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

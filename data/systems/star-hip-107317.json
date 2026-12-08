@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-107317",
+ "name": "GJ 4213",
+ "aliases": [],
+ "cross_references": [
+  "hip:107317",
+  "gl:4213"
+ ],
+ "position_pc": {
+  "value": [
+   17.159521,
+   -11.550676,
+   2.408501
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 67.921,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.06,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.522,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M3V:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.005665001119195326,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-25094",
+ "name": "HIP 25094",
+ "aliases": [],
+ "cross_references": [
+  "hip:25094",
+  "hd:34575"
+ ],
+ "position_pc": {
+  "value": [
+   2.544711,
+   15.342016,
+   26.168935
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 99.287,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.09,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.75,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.1770637907805686,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

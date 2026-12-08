@@ -1,0 +1,40 @@
+{
+ "id": "star:hip-36853",
+ "name": "GJ 3453",
+ "aliases": [],
+ "cross_references": [
+  "hip:36853",
+  "gl:3453"
+ ],
+ "position_pc": {
+  "value": [
+   -9.928797,
+   22.658228,
+   10.164844
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 87.231,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.53,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.498,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.015219486509036513,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3981",
+ "name": "GJ 3981",
+ "aliases": [],
+ "cross_references": [
+  "gl:3981"
+ ],
+ "position_pc": {
+  "value": [
+   -3.345687,
+   -12.150849,
+   3.134553
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 42.358,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.13,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0008226213938831,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

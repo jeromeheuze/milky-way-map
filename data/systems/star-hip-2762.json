@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-2762",
+ "name": "13 Ceti A",
+ "aliases": [
+  "13 Ceti"
+ ],
+ "cross_references": [
+  "hip:2762",
+  "hd:3196",
+  "gl:23a"
+ ],
+ "position_pc": {
+  "value": [
+   20.961944,
+   3.249574,
+   -1.331907
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 69.321,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.2,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.567,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F8V...",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 3.2718998362317913,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

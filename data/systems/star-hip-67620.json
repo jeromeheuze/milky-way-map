@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-67620",
+ "name": "Gl 530",
+ "aliases": [],
+ "cross_references": [
+  "hip:67620",
+  "hd:120690",
+  "gl:530"
+ ],
+ "position_pc": {
+  "value": [
+   -15.684097,
+   -8.28143,
+   -8.041904
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 63.516,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.43,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.703,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.8847080928705308,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

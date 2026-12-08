@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3118b",
+ "name": "GJ 3118B",
+ "aliases": [],
+ "cross_references": [
+  "gl:3118b"
+ ],
+ "position_pc": {
+  "value": [
+   5.689817,
+   3.019976,
+   13.463777
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 48.68,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 14.5,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "DA6",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0003076096814741,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

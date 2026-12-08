@@ -1,0 +1,40 @@
+{
+ "id": "star:hip-10812",
+ "name": "GJ 1046",
+ "aliases": [],
+ "cross_references": [
+  "hip:10812",
+  "gl:1046"
+ ],
+ "position_pc": {
+  "value": [
+   9.256838,
+   6.431751,
+   -8.425761
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 45.899,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.59,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.51,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.003988411869090523,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

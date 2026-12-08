@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-60866",
+ "name": "Gl 468",
+ "aliases": [],
+ "cross_references": [
+  "hip:60866",
+  "hd:108581",
+  "gl:468"
+ ],
+ "position_pc": {
+  "value": [
+   -23.170096,
+   -2.898984,
+   -7.721295
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 80.216,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.24,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.218,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K4V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.10607181496353149,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

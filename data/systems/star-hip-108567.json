@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-108567",
+ "name": "GJ 4244",
+ "aliases": [],
+ "cross_references": [
+  "hip:108567",
+  "gl:4244"
+ ],
+ "position_pc": {
+  "value": [
+   9.855773,
+   -5.716933,
+   -20.498442
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 76.491,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.53,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.202,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K7",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.07385841781207964,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

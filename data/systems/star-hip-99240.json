@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-99240",
+ "name": "Delta Pavonis",
+ "aliases": [],
+ "cross_references": [
+  "hip:99240",
+  "hd:190248",
+  "gl:780"
+ ],
+ "position_pc": {
+  "value": [
+   1.313772,
+   -2.087713,
+   -5.587991
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 19.923,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 3.55,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.751,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5IV-Vvar",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.23594743344451,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

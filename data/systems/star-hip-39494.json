@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-39494",
+ "name": "GJ 3475",
+ "aliases": [],
+ "cross_references": [
+  "hip:39494",
+  "gl:3475"
+ ],
+ "position_pc": {
+  "value": [
+   -9.558923,
+   15.849303,
+   17.849773
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 83.867,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.83,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.27,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.06735967762229425,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

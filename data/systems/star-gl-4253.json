@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-4253",
+ "name": "GJ 4253",
+ "aliases": [],
+ "cross_references": [
+  "gl:4253"
+ ],
+ "position_pc": {
+  "value": [
+   14.078278,
+   -7.65032,
+   -12.63999
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 66.563,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.45,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M3.5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0037983939015450675,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

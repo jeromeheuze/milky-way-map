@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-97223",
+ "name": "HIP 97223",
+ "aliases": [],
+ "cross_references": [
+  "hip:97223",
+  "hd:332518"
+ ],
+ "position_pc": {
+  "value": [
+   7.822076,
+   -15.758607,
+   10.161588
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 66.265,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.15,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.175,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0786321227458418,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

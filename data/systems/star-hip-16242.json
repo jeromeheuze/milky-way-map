@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-16242",
+ "name": "Gl 143.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:16242",
+  "gl:143.1"
+ ],
+ "position_pc": {
+  "value": [
+   13.216177,
+   17.119784,
+   -4.470351
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 72.031,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.95,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.403,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.04446312674691084,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

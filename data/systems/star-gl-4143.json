@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-4143",
+ "name": "GJ 4143",
+ "aliases": [],
+ "cross_references": [
+  "gl:4143"
+ ],
+ "position_pc": {
+  "value": [
+   9.443308,
+   -13.636215,
+   4.705681
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 56.234,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.79,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.004979663541644856,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

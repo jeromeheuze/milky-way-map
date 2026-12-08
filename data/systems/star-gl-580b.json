@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-580b",
+ "name": "Gl 580B",
+ "aliases": [],
+ "cross_references": [
+  "gl:580b"
+ ],
+ "position_pc": {
+  "value": [
+   -11.469851,
+   -12.946061,
+   -0.408219
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 56.428,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.35,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.29922646366081873,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

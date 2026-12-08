@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3285",
+ "name": "GJ 3285",
+ "aliases": [],
+ "cross_references": [
+  "gl:3285"
+ ],
+ "position_pc": {
+  "value": [
+   4.817127,
+   11.06379,
+   2.608477
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 40.266,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 15.5,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "DC8",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 8.37915067438e-05,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

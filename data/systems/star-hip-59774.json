@@ -1,0 +1,48 @@
+{
+ "id": "star:hip-59774",
+ "name": "Megrez",
+ "aliases": [
+  "Delta Ursae Majoris",
+  "69 Ursae Majoris"
+ ],
+ "cross_references": [
+  "hip:59774",
+  "hd:106591",
+  "gl:459"
+ ],
+ "position_pc": {
+  "value": [
+   -13.402309,
+   -0.903455,
+   20.710384
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 80.513,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 3.32,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.077,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "A3Vvar",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 24.9344618809783,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

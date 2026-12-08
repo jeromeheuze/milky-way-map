@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-75686",
+ "name": "Gl 585.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:75686",
+  "gl:585.1"
+ ],
+ "position_pc": {
+  "value": [
+   -16.228092,
+   -20.717225,
+   1.193989
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 85.921,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.2,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.334,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.05025739801095915,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

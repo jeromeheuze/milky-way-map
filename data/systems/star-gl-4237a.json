@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-4237a",
+ "name": "GJ 4237A",
+ "aliases": [],
+ "cross_references": [
+  "gl:4237a"
+ ],
+ "position_pc": {
+  "value": [
+   14.473555,
+   -8.728083,
+   10.991578
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 65.757,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.03541604004264616,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-89805",
+ "name": "HIP 89805",
+ "aliases": [],
+ "cross_references": [
+  "hip:89805",
+  "hd:167425"
+ ],
+ "position_pc": {
+  "value": [
+   0.869508,
+   -10.10671,
+   -20.694284
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 75.169,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.17,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.584,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F9V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.574707877289847,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

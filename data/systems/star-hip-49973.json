@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-49973",
+ "name": "Gl 383",
+ "aliases": [],
+ "cross_references": [
+  "hip:49973",
+  "gl:383"
+ ],
+ "position_pc": {
+  "value": [
+   -14.512588,
+   7.383679,
+   -5.485444
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 56.041,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.93,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.413,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.027415741719278793,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

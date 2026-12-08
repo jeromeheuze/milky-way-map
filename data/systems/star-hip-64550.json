@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-64550",
+ "name": "HIP 64550",
+ "aliases": [],
+ "cross_references": [
+  "hip:64550",
+  "hd:114853"
+ ],
+ "position_pc": {
+  "value": [
+   -16.325121,
+   -5.452048,
+   -17.323452
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 79.647,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.93,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.643,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.8782132798980061,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

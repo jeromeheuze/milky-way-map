@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-92451",
+ "name": "GJ 4079",
+ "aliases": [],
+ "cross_references": [
+  "hip:92451",
+  "gl:4079"
+ ],
+ "position_pc": {
+  "value": [
+   1.657138,
+   -7.406914,
+   -14.305485
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 52.819,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.74,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.48,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M3",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.011555799554021287,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

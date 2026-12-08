@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-9236",
+ "name": "Alpha Hydri",
+ "aliases": [],
+ "cross_references": [
+  "hip:9236",
+  "hd:12311",
+  "gl:83"
+ ],
+ "position_pc": {
+  "value": [
+   9.103629,
+   5.191033,
+   -19.357346
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 71.793,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 2.86,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.29,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 30.283076942657782,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

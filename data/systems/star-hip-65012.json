@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-65012",
+ "name": "Gl 507B",
+ "aliases": [],
+ "cross_references": [
+  "hip:65012",
+  "gl:507b"
+ ],
+ "position_pc": {
+  "value": [
+   -12.00834,
+   -4.345675,
+   8.977588
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 50.914,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.03,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.47,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M3",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0032718998362317856,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

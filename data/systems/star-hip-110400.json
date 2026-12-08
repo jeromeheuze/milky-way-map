@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-110400",
+ "name": "GJ 4273",
+ "aliases": [],
+ "cross_references": [
+  "hip:110400",
+  "gl:4273"
+ ],
+ "position_pc": {
+  "value": [
+   7.022688,
+   -3.210968,
+   -16.964523
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 60.793,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.11,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.653,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.004333112852118382,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

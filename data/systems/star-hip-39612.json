@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-39612",
+ "name": "GJ 1107",
+ "aliases": [],
+ "cross_references": [
+  "hip:39612",
+  "gl:1107"
+ ],
+ "position_pc": {
+  "value": [
+   -12.638445,
+   20.684358,
+   16.397809
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 95.451,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.16,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.311,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0V:p",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.06438726829014609,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-3401b",
+ "name": "GJ 3401B",
+ "aliases": [],
+ "cross_references": [
+  "gl:3401b"
+ ],
+ "position_pc": {
+  "value": [
+   -1.710276,
+   10.219947,
+   -19.110627
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 70.903,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.3,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.1969699614899923,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

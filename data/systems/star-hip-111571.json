@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-111571",
+ "name": "Gl 864",
+ "aliases": [],
+ "cross_references": [
+  "hip:111571",
+  "hd:214100",
+  "gl:864"
+ ],
+ "position_pc": {
+  "value": [
+   15.98315,
+   -6.122451,
+   -0.251449
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 55.829,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.98,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.411,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.02598962421108662,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

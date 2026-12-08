@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3454",
+ "name": "GJ 3454",
+ "aliases": [],
+ "cross_references": [
+  "gl:3454"
+ ],
+ "position_pc": {
+  "value": [
+   -2.501754,
+   5.59158,
+   0.760864
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 20.133,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.22,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0001709228005234,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

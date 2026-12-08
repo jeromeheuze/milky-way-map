@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-14665",
+ "name": "HIP 14665",
+ "aliases": [],
+ "cross_references": [
+  "hip:14665"
+ ],
+ "position_pc": {
+  "value": [
+   15.095803,
+   16.397084,
+   -20.40924
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 98.566,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.98,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.459,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.01284694899831193,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

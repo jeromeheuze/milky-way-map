@@ -1,0 +1,40 @@
+{
+ "id": "star:hd-21809",
+ "name": "GJ 3233",
+ "aliases": [],
+ "cross_references": [
+  "hd:21809",
+  "gl:3233"
+ ],
+ "position_pc": {
+  "value": [
+   7.275942,
+   9.684042,
+   9.485038
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 50.178,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.28,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "G5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.2523480772480574,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-30112",
+ "name": "HIP 30112",
+ "aliases": [],
+ "cross_references": [
+  "hip:30112",
+  "hd:288595"
+ ],
+ "position_pc": {
+  "value": [
+   -2.505516,
+   28.324888,
+   1.121659
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 92.816,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.83,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.273,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.08248975239353291,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,35 @@
+{
+ "id": "star:hip-98681",
+ "name": "HIP 98681",
+ "aliases": [],
+ "cross_references": [
+  "hip:98681"
+ ],
+ "position_pc": {
+  "value": [
+   5.094198,
+   -8.596462,
+   -11.929778
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 50.756,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.92,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.02269864851883819,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-28790",
+ "name": "HIP 28790",
+ "aliases": [],
+ "cross_references": [
+  "hip:28790",
+  "hd:41742"
+ ],
+ "position_pc": {
+  "value": [
+   -0.38684,
+   18.988498,
+   -19.044838
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 87.724,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.93,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.493,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F4V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.674237657088991,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

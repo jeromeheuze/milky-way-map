@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-5027",
+ "name": "GJ 9036",
+ "aliases": [],
+ "cross_references": [
+  "hip:5027",
+  "hd:6378",
+  "gl:9036"
+ ],
+ "position_pc": {
+  "value": [
+   20.797464,
+   6.003127,
+   -10.373599
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 78.29,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.78,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.194,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K4/K5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0614327561270521,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

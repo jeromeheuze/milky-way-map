@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-32560",
+ "name": "Gl 246",
+ "aliases": [],
+ "cross_references": [
+  "hip:32560",
+  "gl:246"
+ ],
+ "position_pc": {
+  "value": [
+   -2.576389,
+   12.217068,
+   9.586163
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 51.339,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.06,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": -0.098,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "DAn",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.003235936569296281,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-686-1b",
+ "name": "Gl 686.1B",
+ "aliases": [],
+ "cross_references": [
+  "gl:686.1b"
+ ],
+ "position_pc": {
+  "value": [
+   -1.970235,
+   -20.290382,
+   8.633603
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 72.206,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.22,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.38,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.03486582933528727,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

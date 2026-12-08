@@ -1,0 +1,44 @@
+{
+ "id": "star:hd-190780",
+ "name": "GJ 4134",
+ "aliases": [],
+ "cross_references": [
+  "hd:190780",
+  "gl:4134"
+ ],
+ "position_pc": {
+  "value": [
+   5.547739,
+   -9.222487,
+   15.069377
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 60.399,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.72,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.94,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "dK0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.24389337302789127,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

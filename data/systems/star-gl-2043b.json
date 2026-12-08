@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-2043b",
+ "name": "GJ 2043B",
+ "aliases": [],
+ "cross_references": [
+  "gl:2043b"
+ ],
+ "position_pc": {
+  "value": [
+   2.785016,
+   20.754494,
+   5.838077
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 70.903,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 14.68,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0005525861556301,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

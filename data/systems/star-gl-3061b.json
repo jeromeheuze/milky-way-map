@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3061b",
+ "name": "GJ 3061B",
+ "aliases": [],
+ "cross_references": [
+  "gl:3061b"
+ ],
+ "position_pc": {
+  "value": [
+   12.474213,
+   2.796668,
+   5.911497
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 45.937,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.3,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0008271799518641,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

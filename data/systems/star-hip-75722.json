@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-75722",
+ "name": "Gl 586B",
+ "aliases": [],
+ "cross_references": [
+  "hip:75722",
+  "hd:137778",
+  "gl:586b"
+ ],
+ "position_pc": {
+  "value": [
+   -12.434009,
+   -15.943968,
+   -3.331985
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 66.835,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.57,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.868,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.3429256732975601,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

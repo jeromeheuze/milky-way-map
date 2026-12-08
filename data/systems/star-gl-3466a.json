@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3466a",
+ "name": "GJ 3466A",
+ "aliases": [],
+ "cross_references": [
+  "gl:3466a"
+ ],
+ "position_pc": {
+  "value": [
+   -5.236433,
+   9.554939,
+   -6.126411
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 40.77,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.38,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M4",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0006053408747539,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

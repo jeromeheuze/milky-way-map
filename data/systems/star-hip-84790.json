@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-84790",
+ "name": "Gl 671",
+ "aliases": [],
+ "cross_references": [
+  "hip:84790",
+  "gl:671"
+ ],
+ "position_pc": {
+  "value": [
+   -1.609655,
+   -9.100608,
+   8.238201
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 40.381,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.37,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.56,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M4",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0037809418668329608,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

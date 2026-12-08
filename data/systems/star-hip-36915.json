@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-36915",
+ "name": "GJ 3452",
+ "aliases": [],
+ "cross_references": [
+  "hip:36915",
+  "gl:3452"
+ ],
+ "position_pc": {
+  "value": [
+   -2.978085,
+   6.739117,
+   10.463809
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 41.74,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.36,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.591,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.004077556617502123,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

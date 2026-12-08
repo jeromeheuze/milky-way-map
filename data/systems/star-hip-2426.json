@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-2426",
+ "name": "HIP 2426",
+ "aliases": [],
+ "cross_references": [
+  "hip:2426"
+ ],
+ "position_pc": {
+  "value": [
+   7.680802,
+   1.042799,
+   25.952795
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 88.341,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.63,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.359,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.03577667699361108,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

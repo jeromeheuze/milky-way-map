@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-39757",
+ "name": "Tureis",
+ "aliases": [
+  "Rho Puppis",
+  "15 Puppis"
+ ],
+ "cross_references": [
+  "hip:39757",
+  "hd:67523"
+ ],
+ "position_pc": {
+  "value": [
+   -9.379037,
+   15.076242,
+   -8.018549
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 63.541,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 2.83,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.458,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F2mF5IIp",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 24.389337302789126,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

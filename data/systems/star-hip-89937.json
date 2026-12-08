@@ -1,0 +1,49 @@
+{
+ "id": "star:hip-89937",
+ "name": "Chi Draconis A",
+ "aliases": [
+  "44 Draconis A",
+  "Chi Draconis",
+  "44 Draconis"
+ ],
+ "cross_references": [
+  "hip:89937",
+  "hd:170153",
+  "gl:713a"
+ ],
+ "position_pc": {
+  "value": [
+   0.219434,
+   -2.381656,
+   7.694536
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 26.28,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 3.55,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.489,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F7Vvar",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.1498096103893576,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

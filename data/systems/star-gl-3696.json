@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3696",
+ "name": "GJ 3696",
+ "aliases": [],
+ "cross_references": [
+  "gl:3696"
+ ],
+ "position_pc": {
+  "value": [
+   -13.149525,
+   0.09716,
+   12.081248
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 58.242,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 14.08,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0006480372941923,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-102851",
+ "name": "Gl 808.2",
+ "aliases": [],
+ "cross_references": [
+  "hip:102851",
+  "hd:198550",
+  "gl:808.2"
+ ],
+ "position_pc": {
+  "value": [
+   12.367073,
+   -13.475509,
+   10.299356
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 68.463,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.32,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.068,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.1803017740859568,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

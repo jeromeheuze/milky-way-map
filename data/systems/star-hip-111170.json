@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-111170",
+ "name": "Gl 862.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:111170",
+  "hd:213429",
+  "gl:862.1"
+ ],
+ "position_pc": {
+  "value": [
+   23.379623,
+   -9.52853,
+   -2.901126
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 82.886,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.15,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.565,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.9498445997580447,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

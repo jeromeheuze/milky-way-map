@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-65352",
+ "name": "GJ 3781A",
+ "aliases": [],
+ "cross_references": [
+  "hip:65352",
+  "hd:116442",
+  "gl:3781a"
+ ],
+ "position_pc": {
+  "value": [
+   -14.415009,
+   -5.508346,
+   0.734032
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 50.387,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.06,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.78,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.31160183031054617,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

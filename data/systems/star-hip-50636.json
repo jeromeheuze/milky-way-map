@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-50636",
+ "name": "HIP 50636",
+ "aliases": [],
+ "cross_references": [
+  "hip:50636",
+  "hd:89694"
+ ],
+ "position_pc": {
+  "value": [
+   -9.975212,
+   4.62288,
+   -4.813494
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 39.145,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.65,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.678,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K1III",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.006892868607318448,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

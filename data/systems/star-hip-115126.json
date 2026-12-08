@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-115126",
+ "name": "94 Aquarii A",
+ "aliases": [
+  "94 Aquarii"
+ ],
+ "cross_references": [
+  "hip:115126",
+  "hd:219834",
+  "gl:894.2a"
+ ],
+ "position_pc": {
+  "value": [
+   20.213398,
+   -3.645056,
+   -4.915367
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 68.882,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.2,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.787,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G6/G8IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 3.2299812405956247,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

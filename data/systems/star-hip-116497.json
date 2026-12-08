@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-116497",
+ "name": "GJ 4349",
+ "aliases": [],
+ "cross_references": [
+  "hip:116497",
+  "gl:4349"
+ ],
+ "position_pc": {
+  "value": [
+   14.023836,
+   -1.447567,
+   20.509732
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 81.174,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.72,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.461,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.011066237839776652,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

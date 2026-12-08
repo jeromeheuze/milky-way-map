@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-78709",
+ "name": "Gl 609.2",
+ "aliases": [],
+ "cross_references": [
+  "hip:78709",
+  "hd:144287",
+  "gl:609.2"
+ ],
+ "position_pc": {
+  "value": [
+   -9.736708,
+   -17.576679,
+   9.47872
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 72.463,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.1,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.771,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G8V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.6211550208324418,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

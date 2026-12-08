@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-99550",
+ "name": "HIP 99550",
+ "aliases": [],
+ "cross_references": [
+  "hip:99550"
+ ],
+ "position_pc": {
+  "value": [
+   12.546507,
+   -19.290874,
+   -5.267562
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 76.996,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.3,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.424,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.014655478409559098,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

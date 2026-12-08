@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-25662",
+ "name": "GJ 3347A",
+ "aliases": [],
+ "cross_references": [
+  "hip:25662",
+  "hd:35956",
+  "gl:3347a"
+ ],
+ "position_pc": {
+  "value": [
+   3.724437,
+   27.242526,
+   6.121296
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 91.875,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.71,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.582,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.4308694127493387,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3718",
+ "name": "GJ 3718",
+ "aliases": [],
+ "cross_references": [
+  "gl:3718"
+ ],
+ "position_pc": {
+  "value": [
+   -19.332842,
+   -1.306997,
+   15.796614
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 81.539,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.89,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.00954992586021435,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

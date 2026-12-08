@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-114859",
+ "name": "GJ 4317",
+ "aliases": [],
+ "cross_references": [
+  "hip:114859",
+  "gl:4317"
+ ],
+ "position_pc": {
+  "value": [
+   3.30744,
+   -0.643556,
+   -22.207637
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 73.261,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.96,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.05,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.045582695154019436,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

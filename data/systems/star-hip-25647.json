@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-25647",
+ "name": "HIP 25647",
+ "aliases": [],
+ "cross_references": [
+  "hip:25647",
+  "hd:36705"
+ ],
+ "position_pc": {
+  "value": [
+   0.856775,
+   6.243901,
+   -13.796544
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 49.47,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.88,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.83,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K1III(p)",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.35481338923357547,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

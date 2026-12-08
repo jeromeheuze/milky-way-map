@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3171",
+ "name": "GJ 3171",
+ "aliases": [],
+ "cross_references": [
+  "gl:3171"
+ ],
+ "position_pc": {
+  "value": [
+   16.012799,
+   13.090057,
+   2.50341
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 67.949,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 16.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M5  e",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0001505220068632,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

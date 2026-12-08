@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-65520",
+ "name": "Gl 510",
+ "aliases": [],
+ "cross_references": [
+  "hip:65520",
+  "gl:510"
+ ],
+ "position_pc": {
+  "value": [
+   -13.712258,
+   -5.388558,
+   -7.957485
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 54.614,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.04,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.522,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.009366988779521163,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

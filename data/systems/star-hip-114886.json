@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-114886",
+ "name": "GJ 4320",
+ "aliases": [],
+ "cross_references": [
+  "hip:114886",
+  "hd:219538",
+  "gl:4320"
+ ],
+ "position_pc": {
+  "value": [
+   20.286628,
+   -3.915528,
+   12.253102
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 78.346,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.07,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.871,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.29730348496770204,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

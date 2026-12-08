@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-28267",
+ "name": "GJ 3376A",
+ "aliases": [],
+ "cross_references": [
+  "hip:28267",
+  "hd:40397",
+  "gl:3376a"
+ ],
+ "position_pc": {
+  "value": [
+   0.168086,
+   23.473456,
+   -1.909572
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 76.815,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.99,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.72,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.7726805850957021,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

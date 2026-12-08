@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-1068",
+ "name": "Gl 11A",
+ "aliases": [],
+ "cross_references": [
+  "hip:1068",
+  "gl:11a"
+ ],
+ "position_pc": {
+  "value": [
+   7.061621,
+   0.40914,
+   18.745971
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 65.349,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.49,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.4,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M6",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.003528580258285267,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

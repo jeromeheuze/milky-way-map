@@ -1,0 +1,60 @@
+{
+ "id": "star:hip-65143",
+ "name": "Gl 508.2",
+ "aliases": [],
+ "cross_references": [
+  "hip:65143",
+  "gl:508.2"
+ ],
+ "position_pc": {
+  "value": [
+   -12.438011,
+   -4.586621,
+   9.036
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 52.327,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.62,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.512,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.012670682249985478,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": [
+  {
+   "id": "planet:gj-508-2-b",
+   "name": "GJ 508.2 b",
+   "discovery_year": {
+    "value": 2025,
+    "provenance": "measured",
+    "source": "nasa-exoplanet-archive-pscomppars"
+   },
+   "orbital_period_days": null,
+   "semi_major_axis_au": null,
+   "eccentricity": null,
+   "radius_earth": null,
+   "mass_earth": null,
+   "mass_kind": null
+  }
+ ]
+}

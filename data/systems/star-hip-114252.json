@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-114252",
+ "name": "Gl 890",
+ "aliases": [],
+ "cross_references": [
+  "hip:114252",
+  "gl:890"
+ ],
+ "position_pc": {
+  "value": [
+   20.93688,
+   -4.802321,
+   -5.92075
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 72.673,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.87,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.397,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "Me",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.019408858775927754,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

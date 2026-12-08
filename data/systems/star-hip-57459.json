@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-57459",
+ "name": "Gl 443",
+ "aliases": [],
+ "cross_references": [
+  "hip:57459",
+  "gl:443"
+ ],
+ "position_pc": {
+  "value": [
+   -19.363249,
+   1.123663,
+   -4.841096
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 65.205,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.68,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.478,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.007406277836681544,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

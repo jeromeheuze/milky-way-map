@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3855",
+ "name": "GJ 3855",
+ "aliases": [],
+ "cross_references": [
+  "gl:3855"
+ ],
+ "position_pc": {
+  "value": [
+   -3.864652,
+   -2.983062,
+   8.360544
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 31.574,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 17.88,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M6.5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 5.7491018157e-06,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

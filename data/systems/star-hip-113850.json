@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-113850",
+ "name": "GJ 4310",
+ "aliases": [],
+ "cross_references": [
+  "hip:113850",
+  "gl:4310"
+ ],
+ "position_pc": {
+  "value": [
+   12.734474,
+   -3.213592,
+   -15.501046
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 66.265,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.65,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.643,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M3",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.01975149622060756,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

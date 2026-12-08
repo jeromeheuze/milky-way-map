@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-6405",
+ "name": "HIP 6405",
+ "aliases": [],
+ "cross_references": [
+  "hip:6405",
+  "hd:8262"
+ ],
+ "position_pc": {
+  "value": [
+   22.869656,
+   8.584517,
+   8.26012
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 84.104,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.96,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.627,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.952357486191919,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

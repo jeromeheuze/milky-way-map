@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-46626",
+ "name": "GJ 1126A",
+ "aliases": [],
+ "cross_references": [
+  "hip:46626",
+  "hd:82342",
+  "gl:1126a"
+ ],
+ "position_pc": {
+  "value": [
+   -12.996568,
+   9.930506,
+   -10.261587
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 62.977,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.31,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.985,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K3/K4V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.15402811480716133,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

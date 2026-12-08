@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-109422",
+ "name": "Tau Piscis Austrini",
+ "aliases": [
+  "15 Piscis Austrini"
+ ],
+ "cross_references": [
+  "hip:109422",
+  "hd:210302",
+  "gl:849.1"
+ ],
+ "position_pc": {
+  "value": [
+   13.670951,
+   -7.105556,
+   -9.83382
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 59.616,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.94,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.489,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F6V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 3.0760968147407075,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

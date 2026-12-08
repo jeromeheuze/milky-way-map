@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-50384",
+ "name": "39 Leonis A",
+ "aliases": [
+  "39 Leonis"
+ ],
+ "cross_references": [
+  "hip:50384",
+  "hd:89125",
+  "gl:387a"
+ ],
+ "position_pc": {
+  "value": [
+   -18.90255,
+   9.092886,
+   8.949656
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 74.38,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.81,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.5,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F8Vw",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.1478304741305343,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

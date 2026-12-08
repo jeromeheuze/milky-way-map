@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-19655",
+ "name": "GJ 1067",
+ "aliases": [],
+ "cross_references": [
+  "hip:19655",
+  "gl:1067"
+ ],
+ "position_pc": {
+  "value": [
+   3.994932,
+   7.9003,
+   24.592042
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 85.247,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.73,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.216,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0V:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.07627812340691605,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

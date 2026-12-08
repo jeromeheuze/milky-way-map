@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3667",
+ "name": "GJ 3667",
+ "aliases": [],
+ "cross_references": [
+  "gl:3667"
+ ],
+ "position_pc": {
+  "value": [
+   -8.254211,
+   1.113384,
+   2.752202
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 28.61,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.79,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "DC8",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.000204173794467,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

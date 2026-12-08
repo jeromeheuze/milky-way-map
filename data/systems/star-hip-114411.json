@@ -1,0 +1,40 @@
+{
+ "id": "star:hip-114411",
+ "name": "Gl 891",
+ "aliases": [],
+ "cross_references": [
+  "hip:114411",
+  "gl:891"
+ ],
+ "position_pc": {
+  "value": [
+   14.126141,
+   -3.114725,
+   -7.033821
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 52.462,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.27,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.566,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.006995197810512128,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

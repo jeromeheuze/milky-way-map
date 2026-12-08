@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-4093",
+ "name": "GJ 4093",
+ "aliases": [],
+ "cross_references": [
+  "gl:4093"
+ ],
+ "position_pc": {
+  "value": [
+   2.146992,
+   -7.68149,
+   22.433846
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 77.656,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.54,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.004759923796672494,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

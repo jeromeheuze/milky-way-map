@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-73786",
+ "name": "Gl 576",
+ "aliases": [],
+ "cross_references": [
+  "hip:73786",
+  "gl:576"
+ ],
+ "position_pc": {
+  "value": [
+   -12.797119,
+   -13.355452,
+   1.826052
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 60.624,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.83,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.3,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.03518843888209581,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-28066",
+ "name": "Gl 224",
+ "aliases": [],
+ "cross_references": [
+  "hip:28066",
+  "hd:39881",
+  "gl:224"
+ ],
+ "position_pc": {
+  "value": [
+   0.444193,
+   25.817177,
+   6.401967
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 86.767,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.65,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.4125375446227544,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

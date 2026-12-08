@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-40843",
+ "name": "Chi Cancri",
+ "aliases": [
+  "18 Cancri"
+ ],
+ "cross_references": [
+  "hip:40843",
+  "hd:69897",
+  "gl:303"
+ ],
+ "position_pc": {
+  "value": [
+   -9.32358,
+   13.3075,
+   8.357022
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 59.594,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.13,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.487,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F6V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.5798829360403723,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

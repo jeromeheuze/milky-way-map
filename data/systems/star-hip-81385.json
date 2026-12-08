@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-81385",
+ "name": "HIP 81385",
+ "aliases": [],
+ "cross_references": [
+  "hip:81385",
+  "hd:149621"
+ ],
+ "position_pc": {
+  "value": [
+   -7.908723,
+   -20.949622,
+   -14.624151
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 87.231,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.18,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.363,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K4V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.13255618607198588,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

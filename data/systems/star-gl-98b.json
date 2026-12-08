@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-98b",
+ "name": "Gl 98B",
+ "aliases": [],
+ "cross_references": [
+  "gl:98b"
+ ],
+ "position_pc": {
+  "value": [
+   13.232437,
+   9.950292,
+   1.283302
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 54.161,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.5,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "K7 V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.03805397250027083,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

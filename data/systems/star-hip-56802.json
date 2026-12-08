@@ -1,0 +1,49 @@
+{
+ "id": "star:hip-56802",
+ "name": "Iota Crateris A",
+ "aliases": [
+  "24 Crateris A",
+  "Iota Crateris",
+  "24 Crateris"
+ ],
+ "cross_references": [
+  "hip:56802",
+  "hd:101198",
+  "gl:3677a"
+ ],
+ "position_pc": {
+  "value": [
+   -25.911468,
+   2.418907,
+   -6.104835
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 87.184,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.48,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.52,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 3.9994474976109746,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

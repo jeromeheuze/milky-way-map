@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-21272",
+ "name": "GJ 9158",
+ "aliases": [],
+ "cross_references": [
+  "hip:21272",
+  "hd:28946",
+  "gl:9158"
+ ],
+ "position_pc": {
+  "value": [
+   9.90046,
+   25.082402,
+   2.541891
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 88.341,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.92,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.779,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.43411020970734515,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

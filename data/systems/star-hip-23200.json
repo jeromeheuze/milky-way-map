@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-23200",
+ "name": "Gl 182",
+ "aliases": [],
+ "cross_references": [
+  "hip:23200",
+  "gl:182"
+ ],
+ "position_pc": {
+  "value": [
+   6.740727,
+   24.973816,
+   0.805473
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 84.409,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.05,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.394,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0.5Ve",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.05571857489319293,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

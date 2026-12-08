@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-78734",
+ "name": "HIP 78734",
+ "aliases": [],
+ "cross_references": [
+  "hip:78734"
+ ],
+ "position_pc": {
+  "value": [
+   -9.275903,
+   -16.800841,
+   -12.492139
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 74.687,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.08,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.345,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.042422865492294994,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

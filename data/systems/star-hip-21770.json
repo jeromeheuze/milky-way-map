@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-21770",
+ "name": "Alpha Caeli A",
+ "aliases": [
+  "Alpha Caeli"
+ ],
+ "cross_references": [
+  "hip:21770",
+  "hd:29875",
+  "gl:174.1a"
+ ],
+ "position_pc": {
+  "value": [
+   5.101798,
+   14.124725,
+   -13.457617
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 65.771,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.44,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.342,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 5.931984396649727,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

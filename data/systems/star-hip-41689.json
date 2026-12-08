@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-41689",
+ "name": "Gl 308.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:41689",
+  "gl:308.1"
+ ],
+ "position_pc": {
+  "value": [
+   -5.689059,
+   7.418227,
+   17.380865
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 64.369,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.29,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.345,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.02596569790273782,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

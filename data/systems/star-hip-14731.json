@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-14731",
+ "name": "GJ 3205",
+ "aliases": [],
+ "cross_references": [
+  "hip:14731",
+  "gl:3205"
+ ],
+ "position_pc": {
+  "value": [
+   11.352731,
+   12.417347,
+   1.741281
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 55.168,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.82,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.5,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M4V:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.004660151117021838,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

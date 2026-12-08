@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-5224",
+ "name": "Gl 52.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:5224",
+  "hd:6673",
+  "gl:52.1"
+ ],
+ "position_pc": {
+  "value": [
+   17.649981,
+   5.294449,
+   -22.746837
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 95.479,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.84,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.925,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K1V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.21717008433479906,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

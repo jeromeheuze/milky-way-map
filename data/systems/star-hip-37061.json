@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-37061",
+ "name": "HIP 37061",
+ "aliases": [],
+ "cross_references": [
+  "hip:37061",
+  "hd:60272"
+ ],
+ "position_pc": {
+  "value": [
+   -6.183393,
+   13.73144,
+   23.683851
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 91.54,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.97,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.797,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G9V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.44504097664953696,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

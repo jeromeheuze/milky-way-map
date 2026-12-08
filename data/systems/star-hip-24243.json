@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-24243",
+ "name": "HIP 24243",
+ "aliases": [],
+ "cross_references": [
+  "hip:24243",
+  "hd:277656"
+ ],
+ "position_pc": {
+  "value": [
+   4.377504,
+   20.723285,
+   18.703432
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 92.161,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.89,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.01,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.19337485452952538,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-516b",
+ "name": "Gl 516B",
+ "aliases": [],
+ "cross_references": [
+  "gl:516b"
+ ],
+ "position_pc": {
+  "value": [
+   -12.110414,
+   -5.187082,
+   3.98018
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 44.888,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.3,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "dM3.5e",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.001984266498484641,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

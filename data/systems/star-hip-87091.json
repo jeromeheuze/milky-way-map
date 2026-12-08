@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-87091",
+ "name": "HIP 87091",
+ "aliases": [],
+ "cross_references": [
+  "hip:87091",
+  "hd:158866"
+ ],
+ "position_pc": {
+  "value": [
+   -0.221692,
+   -4.130627,
+   -30.262293
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 99.62,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.01,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.98,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2IV/V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.20230191786782709,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

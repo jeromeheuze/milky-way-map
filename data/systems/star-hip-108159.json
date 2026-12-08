@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-108159",
+ "name": "Gl 838.6",
+ "aliases": [],
+ "cross_references": [
+  "hip:108159",
+  "gl:838.6"
+ ],
+ "position_pc": {
+  "value": [
+   8.528789,
+   -5.187865,
+   -10.702409
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 47.733,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.99,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.56,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M3",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.002984008115930217,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

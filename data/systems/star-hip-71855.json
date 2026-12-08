@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-71855",
+ "name": "GJ 3863",
+ "aliases": [],
+ "cross_references": [
+  "hip:71855",
+  "hd:128400",
+  "gl:3863"
+ ],
+ "position_pc": {
+  "value": [
+   -3.901425,
+   -3.328433,
+   -19.327194
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 65.218,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.73,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.707,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.7079457843841379,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

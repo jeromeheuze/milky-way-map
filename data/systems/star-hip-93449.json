@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-93449",
+ "name": "HIP 93449",
+ "aliases": [],
+ "cross_references": [
+  "hip:93449"
+ ],
+ "position_pc": {
+  "value": [
+   5.209019,
+   -18.816853,
+   -14.687233
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 79.687,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.57,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "A5IIevar",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.01224616199265047,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

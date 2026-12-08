@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-14150",
+ "name": "51 Arietis",
+ "aliases": [],
+ "cross_references": [
+  "hip:14150",
+  "hd:18803",
+  "gl:120.2"
+ ],
+ "position_pc": {
+  "value": [
+   12.909469,
+   13.186603,
+   9.244673
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 67.318,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.62,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.696,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G8V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.8348337537236499,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-8043",
+ "name": "GJ 3108",
+ "aliases": [],
+ "cross_references": [
+  "hip:8043",
+  "gl:3108"
+ ],
+ "position_pc": {
+  "value": [
+   16.853387,
+   8.153255,
+   9.888565
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 69.057,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.4,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.46,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.027014690729572438,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-4219",
+ "name": "GJ 4219",
+ "aliases": [],
+ "cross_references": [
+  "gl:4219"
+ ],
+ "position_pc": {
+  "value": [
+   9.730952,
+   -6.383863,
+   12.321942
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 55.281,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.36,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M3.5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0011334438229710323,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,292 @@
+{
+ "id": "star:sol",
+ "name": "Sol",
+ "aliases": [
+  "Sun"
+ ],
+ "cross_references": [],
+ "position_pc": {
+  "value": [
+   5e-06,
+   0.0,
+   0.0
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 0.0,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": -26.7,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.656,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.0,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": [
+  {
+   "id": "planet:mercury",
+   "name": "Mercury",
+   "elements_epoch": "2026-01-01",
+   "orbital_period_days": {
+    "value": 87.96905927084886,
+    "provenance": "estimated",
+    "source": "jpl-horizons"
+   },
+   "semi_major_axis_au": {
+    "value": 0.387098098445222,
+    "provenance": "estimated",
+    "source": "jpl-horizons"
+   },
+   "eccentricity": {
+    "value": 0.2056426160956197,
+    "provenance": "estimated",
+    "source": "jpl-horizons"
+   },
+   "radius_earth": {
+    "value": 0.38289,
+    "provenance": "measured",
+    "source": "jpl-horizons"
+   },
+   "mass_earth": {
+    "value": 0.05529,
+    "provenance": "measured",
+    "source": "jpl-horizons"
+   },
+   "mass_kind": "Mass"
+  },
+  {
+   "id": "planet:venus",
+   "name": "Venus",
+   "elements_epoch": "2026-01-01",
+   "orbital_period_days": {
+    "value": 224.7018356212165,
+    "provenance": "estimated",
+    "source": "jpl-horizons"
+   },
+   "semi_major_axis_au": {
+    "value": 0.7233344506020272,
+    "provenance": "estimated",
+    "source": "jpl-horizons"
+   },
+   "eccentricity": {
+    "value": 0.006780942266658413,
+    "provenance": "estimated",
+    "source": "jpl-horizons"
+   },
+   "radius_earth": {
+    "value": 0.9499,
+    "provenance": "measured",
+    "source": "jpl-horizons"
+   },
+   "mass_earth": {
+    "value": 0.81519,
+    "provenance": "measured",
+    "source": "jpl-horizons"
+   },
+   "mass_kind": "Mass"
+  },
+  {
+   "id": "planet:earth",
+   "name": "Earth",
+   "elements_epoch": "2026-01-01",
+   "orbital_period_days": {
+    "value": 364.8153392526107,
+    "provenance": "estimated",
+    "source": "jpl-horizons"
+   },
+   "semi_major_axis_au": {
+    "value": 0.9991949045337011,
+    "provenance": "estimated",
+    "source": "jpl-horizons"
+   },
+   "eccentricity": {
+    "value": 0.01591429536350342,
+    "provenance": "estimated",
+    "source": "jpl-horizons"
+   },
+   "radius_earth": {
+    "value": 1.0,
+    "provenance": "measured",
+    "source": "jpl-horizons"
+   },
+   "mass_earth": {
+    "value": 1.0,
+    "provenance": "measured",
+    "source": "jpl-horizons"
+   },
+   "mass_kind": "Mass"
+  },
+  {
+   "id": "planet:mars",
+   "name": "Mars",
+   "elements_epoch": "2026-01-01",
+   "orbital_period_days": {
+    "value": 686.9816197390147,
+    "provenance": "estimated",
+    "source": "jpl-horizons"
+   },
+   "semi_major_axis_au": {
+    "value": 1.523694291780031,
+    "provenance": "estimated",
+    "source": "jpl-horizons"
+   },
+   "eccentricity": {
+    "value": 0.09348461380205672,
+    "provenance": "estimated",
+    "source": "jpl-horizons"
+   },
+   "radius_earth": {
+    "value": 0.53209,
+    "provenance": "measured",
+    "source": "jpl-horizons"
+   },
+   "mass_earth": {
+    "value": 0.10745,
+    "provenance": "measured",
+    "source": "jpl-horizons"
+   },
+   "mass_kind": "Mass"
+  },
+  {
+   "id": "planet:jupiter",
+   "name": "Jupiter",
+   "elements_epoch": "2026-01-01",
+   "orbital_period_days": {
+    "value": 4333.09324656749,
+    "provenance": "estimated",
+    "source": "jpl-horizons"
+   },
+   "semi_major_axis_au": {
+    "value": 5.203208126081963,
+    "provenance": "estimated",
+    "source": "jpl-horizons"
+   },
+   "eccentricity": {
+    "value": 0.04815922780877058,
+    "provenance": "estimated",
+    "source": "jpl-horizons"
+   },
+   "radius_earth": {
+    "value": 10.9733,
+    "provenance": "measured",
+    "source": "jpl-horizons"
+   },
+   "mass_earth": {
+    "value": 317.83765,
+    "provenance": "measured",
+    "source": "jpl-horizons"
+   },
+   "mass_kind": "Mass"
+  },
+  {
+   "id": "planet:saturn",
+   "name": "Saturn",
+   "elements_epoch": "2026-01-01",
+   "orbital_period_days": {
+    "value": 10767.74170146659,
+    "provenance": "estimated",
+    "source": "jpl-horizons"
+   },
+   "semi_major_axis_au": {
+    "value": 9.543891751529015,
+    "provenance": "estimated",
+    "source": "jpl-horizons"
+   },
+   "eccentricity": {
+    "value": 0.05540366888330445,
+    "provenance": "estimated",
+    "source": "jpl-horizons"
+   },
+   "radius_earth": {
+    "value": 9.14015,
+    "provenance": "measured",
+    "source": "jpl-horizons"
+   },
+   "mass_earth": {
+    "value": 95.16426,
+    "provenance": "measured",
+    "source": "jpl-horizons"
+   },
+   "mass_kind": "Mass"
+  },
+  {
+   "id": "planet:uranus",
+   "name": "Uranus",
+   "elements_epoch": "2026-01-01",
+   "orbital_period_days": {
+    "value": 30930.05663745752,
+    "provenance": "estimated",
+    "source": "jpl-horizons"
+   },
+   "semi_major_axis_au": {
+    "value": 19.28388408368587,
+    "provenance": "estimated",
+    "source": "jpl-horizons"
+   },
+   "eccentricity": {
+    "value": 0.04681618294358725,
+    "provenance": "estimated",
+    "source": "jpl-horizons"
+   },
+   "radius_earth": {
+    "value": 3.98085,
+    "provenance": "measured",
+    "source": "jpl-horizons"
+   },
+   "mass_earth": {
+    "value": 14.53618,
+    "provenance": "measured",
+    "source": "jpl-horizons"
+   },
+   "mass_kind": "Mass"
+  },
+  {
+   "id": "planet:neptune",
+   "name": "Neptune",
+   "elements_epoch": "2026-01-01",
+   "orbital_period_days": {
+    "value": 60337.55135128272,
+    "provenance": "estimated",
+    "source": "jpl-horizons"
+   },
+   "semi_major_axis_au": {
+    "value": 30.10696368267684,
+    "provenance": "estimated",
+    "source": "jpl-horizons"
+   },
+   "eccentricity": {
+    "value": 0.01096394748823198,
+    "provenance": "estimated",
+    "source": "jpl-horizons"
+   },
+   "radius_earth": {
+    "value": 3.86501,
+    "provenance": "measured",
+    "source": "jpl-horizons"
+   },
+   "mass_earth": {
+    "value": 17.14762,
+    "provenance": "measured",
+    "source": "jpl-horizons"
+   },
+   "mass_kind": "Mass"
+  }
+ ]
+}

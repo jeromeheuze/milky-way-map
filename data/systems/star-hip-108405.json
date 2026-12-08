@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-108405",
+ "name": "Gl 841A",
+ "aliases": [],
+ "cross_references": [
+  "hip:108405",
+  "gl:841a"
+ ],
+ "position_pc": {
+  "value": [
+   8.652443,
+   -5.112619,
+   -12.413516
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 52.093,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.36,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.51,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.015951443869276015,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

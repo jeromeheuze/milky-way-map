@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-58106",
+ "name": "Gl 452.5A",
+ "aliases": [],
+ "cross_references": [
+  "hip:58106",
+  "hd:103493",
+  "gl:452.5a"
+ ],
+ "position_pc": {
+  "value": [
+   -16.843279,
+   0.365879,
+   -25.067563
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 98.507,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.7,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.646,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.6595869074375604,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

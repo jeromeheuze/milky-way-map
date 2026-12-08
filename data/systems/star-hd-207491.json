@@ -1,0 +1,44 @@
+{
+ "id": "star:hd-207491",
+ "name": "Gl 838.1A",
+ "aliases": [],
+ "cross_references": [
+  "hd:207491",
+  "gl:838.1a"
+ ],
+ "position_pc": {
+  "value": [
+   20.421863,
+   -13.110683,
+   2.431804
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 79.55,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.65,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.04,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K3 V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.17963873990638898,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

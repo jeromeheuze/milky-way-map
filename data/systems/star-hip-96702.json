@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-96702",
+ "name": "GJ 4120",
+ "aliases": [],
+ "cross_references": [
+  "hip:96702",
+  "gl:4120"
+ ],
+ "position_pc": {
+  "value": [
+   2.913602,
+   -6.280566,
+   21.147399
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 72.576,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.94,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.48,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.018146797793969282,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

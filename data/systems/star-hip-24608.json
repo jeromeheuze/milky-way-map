@@ -1,0 +1,50 @@
+{
+ "id": "star:hip-24608",
+ "name": "Capella",
+ "aliases": [
+  "Alpha Aurigae A",
+  "13 Aurigae A",
+  "Alpha Aurigae",
+  "13 Aurigae"
+ ],
+ "cross_references": [
+  "hip:24608",
+  "hd:34029",
+  "gl:194a"
+ ],
+ "position_pc": {
+  "value": [
+   1.712633,
+   8.954439,
+   9.440007
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 42.803,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 0.08,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.795,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M1: comp",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 139.3156802945302,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

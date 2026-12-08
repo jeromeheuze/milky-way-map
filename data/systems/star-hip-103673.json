@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-103673",
+ "name": "HIP 103673",
+ "aliases": [],
+ "cross_references": [
+  "hip:103673",
+  "hd:199623"
+ ],
+ "position_pc": {
+  "value": [
+   12.412736,
+   -12.374014,
+   -21.850025
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 91.36,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.76,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.48,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F5IV-V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 3.394689053800784,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

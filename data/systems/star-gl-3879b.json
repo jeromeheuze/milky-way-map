@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3879b",
+ "name": "GJ 3879B",
+ "aliases": [],
+ "cross_references": [
+  "gl:3879b"
+ ],
+ "position_pc": {
+  "value": [
+   -11.385706,
+   -11.039258,
+   5.127839
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 54.36,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 18.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M7  :",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 8.782132799e-06,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

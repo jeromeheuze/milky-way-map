@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-17440",
+ "name": "Beta Reticuli",
+ "aliases": [],
+ "cross_references": [
+  "hip:17440",
+  "hd:23817",
+  "gl:154.2"
+ ],
+ "position_pc": {
+  "value": [
+   7.098485,
+   10.543736,
+   -27.019807
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 97.389,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 3.84,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.133,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0IV SB",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 22.59435770220978,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

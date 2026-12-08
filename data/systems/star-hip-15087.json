@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-15087",
+ "name": "GJ 9111",
+ "aliases": [],
+ "cross_references": [
+  "hip:15087",
+  "gl:9111"
+ ],
+ "position_pc": {
+  "value": [
+   11.56202,
+   13.133718,
+   22.679037
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 93.428,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.3,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.589,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.05420008904016233,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

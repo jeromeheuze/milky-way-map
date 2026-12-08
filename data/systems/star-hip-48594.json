@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-48594",
+ "name": "HIP 48594",
+ "aliases": [],
+ "cross_references": [
+  "hip:48594",
+  "hd:86140"
+ ],
+ "position_pc": {
+  "value": [
+   -12.945964,
+   7.887965,
+   -24.962651
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 95.256,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.953,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.18655203891005953,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

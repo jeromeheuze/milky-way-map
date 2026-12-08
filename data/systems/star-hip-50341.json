@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-50341",
+ "name": "Gl 386",
+ "aliases": [],
+ "cross_references": [
+  "hip:50341",
+  "gl:386"
+ ],
+ "position_pc": {
+  "value": [
+   -12.014959,
+   5.81047,
+   -2.827516
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 44.496,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.99,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.506,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.006510284984348607,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

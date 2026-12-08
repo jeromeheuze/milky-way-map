@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-21553",
+ "name": "Gl 172",
+ "aliases": [],
+ "cross_references": [
+  "hip:21553",
+  "hd:232979",
+  "gl:172"
+ ],
+ "position_pc": {
+  "value": [
+   2.144056,
+   5.710386,
+   8.063288
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 32.975,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.62,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.423,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K8V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.03173949408562225,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

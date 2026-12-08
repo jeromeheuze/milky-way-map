@@ -1,0 +1,40 @@
+{
+ "id": "star:hip-82132",
+ "name": "GJ 9577",
+ "aliases": [],
+ "cross_references": [
+  "hip:82132",
+  "gl:9577"
+ ],
+ "position_pc": {
+  "value": [
+   -7.406827,
+   -22.380482,
+   -13.96016
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 89.358,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.59,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.389,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.0379839390154507,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-76603",
+ "name": "HIP 76603",
+ "aliases": [],
+ "cross_references": [
+  "hip:76603",
+  "hd:139461"
+ ],
+ "position_pc": {
+  "value": [
+   -15.216546,
+   -21.464879,
+   -4.069202
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 86.836,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.45,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.505,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F6V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.6233045277654592,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

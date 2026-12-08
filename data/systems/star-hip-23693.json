@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-23693",
+ "name": "Zeta Doradus",
+ "aliases": [],
+ "cross_references": [
+  "hip:23693",
+  "hd:33262",
+  "gl:189"
+ ],
+ "position_pc": {
+  "value": [
+   1.474776,
+   6.085643,
+   -9.818715
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 37.983,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.71,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.526,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.543121065657792,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

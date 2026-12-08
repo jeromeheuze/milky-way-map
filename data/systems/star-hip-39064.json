@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-39064",
+ "name": "GJ 3471",
+ "aliases": [],
+ "cross_references": [
+  "hip:39064",
+  "hd:65430",
+  "gl:3471"
+ ],
+ "position_pc": {
+  "value": [
+   -11.049511,
+   19.222371,
+   8.441737
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 77.38,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.68,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.833,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.4153364054890736,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

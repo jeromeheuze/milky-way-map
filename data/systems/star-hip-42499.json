@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-42499",
+ "name": "Gl 315",
+ "aliases": [],
+ "cross_references": [
+  "hip:42499",
+  "hd:73667",
+  "gl:315"
+ ],
+ "position_pc": {
+  "value": [
+   -11.415277,
+   13.622713,
+   3.623324
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 59.161,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.61,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.832,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K1V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.2589405105739233,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

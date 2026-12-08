@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-103389",
+ "name": "Gl 811",
+ "aliases": [],
+ "cross_references": [
+  "hip:103389",
+  "hd:199260",
+  "gl:811"
+ ],
+ "position_pc": {
+  "value": [
+   13.729882,
+   -14.12012,
+   -9.732257
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 71.651,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.7,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.507,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.205972021747326,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

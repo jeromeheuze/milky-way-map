@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3951b",
+ "name": "GJ 3951B",
+ "aliases": [],
+ "cross_references": [
+  "gl:3951b"
+ ],
+ "position_pc": {
+  "value": [
+   -2.599964,
+   -5.474153,
+   23.810895
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 80.137,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 14.51,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0008256576326213,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

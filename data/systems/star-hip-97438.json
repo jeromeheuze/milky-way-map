@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-97438",
+ "name": "HIP 97438",
+ "aliases": [],
+ "cross_references": [
+  "hip:97438",
+  "hd:187748"
+ ],
+ "position_pc": {
+  "value": [
+   6.413203,
+   -12.551741,
+   23.85548
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 90.373,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.64,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.592,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.4763862777538626,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

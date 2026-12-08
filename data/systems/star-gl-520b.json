@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-520b",
+ "name": "Gl 520B",
+ "aliases": [],
+ "cross_references": [
+  "gl:520b"
+ ],
+ "position_pc": {
+  "value": [
+   -13.303506,
+   -6.052351,
+   16.310719
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 71.432,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.01662646796893535,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

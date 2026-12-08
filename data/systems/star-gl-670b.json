@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-670b",
+ "name": "Gl 670B",
+ "aliases": [],
+ "cross_references": [
+  "gl:670b"
+ ],
+ "position_pc": {
+  "value": [
+   -2.74869,
+   -15.994834,
+   -6.267336
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 56.743,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.9,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "K3",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.07257716502674275,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-34834",
+ "name": "Gl 268.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:34834",
+  "hd:55892",
+  "gl:268.1"
+ ],
+ "position_pc": {
+  "value": [
+   -4.57015,
+   13.949318,
+   -15.609196
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 69.886,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.49,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.324,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F0IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 6.39734835482648,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

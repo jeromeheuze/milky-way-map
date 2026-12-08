@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-69989",
+ "name": "18 Boötis",
+ "aliases": [],
+ "cross_references": [
+  "hip:69989",
+  "hd:125451",
+  "gl:3841"
+ ],
+ "position_pc": {
+  "value": [
+   -20.874592,
+   -14.517858,
+   5.872224
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 85.114,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.41,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.385,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F5IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 4.066305463404283,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-351b",
+ "name": "Gl 351B",
+ "aliases": [],
+ "cross_references": [
+  "gl:351b"
+ ],
+ "position_pc": {
+  "value": [
+   -11.226498,
+   8.559845,
+   -12.042884
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 60.523,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.65,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "F0 IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 4.138090648167254,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

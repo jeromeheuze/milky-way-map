@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-36152",
+ "name": "HIP 36152",
+ "aliases": [],
+ "cross_references": [
+  "hip:36152",
+  "hd:58551"
+ ],
+ "position_pc": {
+  "value": [
+   -10.480668,
+   26.324202,
+   11.181374
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 99.347,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.54,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.464,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F6V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.957041341480675,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

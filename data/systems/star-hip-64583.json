@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-64583",
+ "name": "Gl 503A",
+ "aliases": [],
+ "cross_references": [
+  "hip:64583",
+  "hd:114837",
+  "gl:503a"
+ ],
+ "position_pc": {
+  "value": [
+   -8.858292,
+   -2.974795,
+   -15.615439
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 59.355,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.9,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.489,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F7IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 3.162277660168378,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

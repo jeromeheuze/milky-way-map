@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3326",
+ "name": "GJ 3326",
+ "aliases": [],
+ "cross_references": [
+  "gl:3326"
+ ],
+ "position_pc": {
+  "value": [
+   3.238262,
+   13.048443,
+   2.627442
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 44.679,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.75,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0005166542425669,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

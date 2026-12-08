@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-72634",
+ "name": "GJ 3868A",
+ "aliases": [],
+ "cross_references": [
+  "hip:72634",
+  "hd:131023",
+  "gl:3868a"
+ ],
+ "position_pc": {
+  "value": [
+   -21.302669,
+   -19.698634,
+   4.971874
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 96.013,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.4,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.76,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K0...",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.8279421637123341,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

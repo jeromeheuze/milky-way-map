@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-97650",
+ "name": "51 Aquilae",
+ "aliases": [],
+ "cross_references": [
+  "hip:97650",
+  "hd:187532"
+ ],
+ "position_pc": {
+  "value": [
+   12.72542,
+   -24.243563,
+   -5.205022
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 90.902,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.38,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.402,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 4.768699981017778,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

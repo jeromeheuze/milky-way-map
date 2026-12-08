@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3928",
+ "name": "GJ 3928",
+ "aliases": [],
+ "cross_references": [
+  "gl:3928"
+ ],
+ "position_pc": {
+  "value": [
+   -4.590406,
+   -7.603905,
+   6.265541
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 35.452,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.68,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.000347056354008,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

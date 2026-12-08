@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-4115b",
+ "name": "GJ 4115B",
+ "aliases": [],
+ "cross_references": [
+  "gl:4115b"
+ ],
+ "position_pc": {
+  "value": [
+   8.306838,
+   -18.858179,
+   3.06462
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 67.949,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.52,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.52,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.0037119319004413993,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-69357",
+ "name": "GJ 3827",
+ "aliases": [],
+ "cross_references": [
+  "hip:69357",
+  "hd:124106",
+  "gl:3827"
+ ],
+ "position_pc": {
+  "value": [
+   -19.152715,
+   -12.410552,
+   -5.106265
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 76.276,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.93,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.865,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K1V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.32062693245054646,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

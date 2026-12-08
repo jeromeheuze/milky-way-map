@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-61053",
+ "name": "HIP 61053",
+ "aliases": [],
+ "cross_references": [
+  "hip:61053",
+  "hd:108954"
+ ],
+ "position_pc": {
+  "value": [
+   -12.964113,
+   -1.754868,
+   17.409243
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 71.027,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.2,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.568,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F9V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.3677288255958489,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

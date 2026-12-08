@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-17336",
+ "name": "HIP 17336",
+ "aliases": [],
+ "cross_references": [
+  "hip:17336",
+  "hd:23052"
+ ],
+ "position_pc": {
+  "value": [
+   13.28457,
+   19.440674,
+   7.330867
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 80.433,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.07,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.659,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.7870457896950982,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

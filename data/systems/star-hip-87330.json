@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-87330",
+ "name": "HIP 87330",
+ "aliases": [],
+ "cross_references": [
+  "hip:87330",
+  "hd:162020"
+ ],
+ "position_pc": {
+  "value": [
+   -0.916221,
+   -22.419832,
+   -19.041628
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 95.985,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.1,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.964,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2V:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.1728223872949765,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

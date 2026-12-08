@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-32423",
+ "name": "GJ 3408A",
+ "aliases": [],
+ "cross_references": [
+  "hip:32423",
+  "hd:263175",
+  "gl:3408a"
+ ],
+ "position_pc": {
+  "value": [
+   -4.417274,
+   21.670836,
+   14.119967
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 85.583,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.8,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.964,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.18113400926196016,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

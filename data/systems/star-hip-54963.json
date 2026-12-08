@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-54963",
+ "name": "Gl 421A",
+ "aliases": [],
+ "cross_references": [
+  "hip:54963",
+  "gl:421a"
+ ],
+ "position_pc": {
+  "value": [
+   -14.909199,
+   2.943565,
+   -4.980594
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 52.16,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.02,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.34,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.02187761623949552,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

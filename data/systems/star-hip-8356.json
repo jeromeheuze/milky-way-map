@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-8356",
+ "name": "HIP 8356",
+ "aliases": [],
+ "cross_references": [
+  "hip:8356"
+ ],
+ "position_pc": {
+  "value": [
+   23.056724,
+   11.709331,
+   14.029931
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 95.957,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.39,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.214,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.05262595620803177,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

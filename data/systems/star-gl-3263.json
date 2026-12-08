@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3263",
+ "name": "GJ 3263",
+ "aliases": [],
+ "cross_references": [
+  "gl:3263"
+ ],
+ "position_pc": {
+  "value": [
+   5.303193,
+   9.905127,
+   -5.116729
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 40.266,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.4,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M3.5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0014561294986160562,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

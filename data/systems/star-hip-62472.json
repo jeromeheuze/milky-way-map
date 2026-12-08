@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-62472",
+ "name": "GJ 1164A",
+ "aliases": [],
+ "cross_references": [
+  "hip:62472",
+  "hd:111261",
+  "gl:1164a"
+ ],
+ "position_pc": {
+  "value": [
+   -18.095102,
+   -3.860961,
+   -8.551907
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 66.481,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.9,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.149,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K4/K5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.09963226419544172,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

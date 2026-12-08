@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-4271",
+ "name": "GJ 4271",
+ "aliases": [],
+ "cross_references": [
+  "gl:4271"
+ ],
+ "position_pc": {
+  "value": [
+   16.937097,
+   -8.087722,
+   -13.731561
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 75.85,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 14.2,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.0009844643639804,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

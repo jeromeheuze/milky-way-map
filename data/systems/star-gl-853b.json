@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-853b",
+ "name": "Gl 853B",
+ "aliases": [],
+ "cross_references": [
+  "gl:853b"
+ ],
+ "position_pc": {
+  "value": [
+   7.289631,
+   -3.466212,
+   -10.959288
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 44.393,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.9,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.017684793782817995,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

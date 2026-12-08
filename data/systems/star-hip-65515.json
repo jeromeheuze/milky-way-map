@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-65515",
+ "name": "HIP 65515",
+ "aliases": [],
+ "cross_references": [
+  "hip:65515",
+  "hd:116956"
+ ],
+ "position_pc": {
+  "value": [
+   -10.955587,
+   -4.302211,
+   18.103858
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 70.429,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.29,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.804,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G9IV-V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.49294674131220567,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

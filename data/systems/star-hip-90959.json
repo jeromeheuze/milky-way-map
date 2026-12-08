@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-90959",
+ "name": "Gl 718",
+ "aliases": [],
+ "cross_references": [
+  "hip:90959",
+  "hd:171314",
+  "gl:718"
+ ],
+ "position_pc": {
+  "value": [
+   3.076769,
+   -21.028825,
+   8.722551
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 74.927,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.9,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.181,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K4V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.12659017493002436,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

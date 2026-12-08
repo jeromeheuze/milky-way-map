@@ -1,0 +1,44 @@
+{
+ "id": "star:hd-23713",
+ "name": "GJ 9132",
+ "aliases": [],
+ "cross_references": [
+  "hd:23713",
+  "gl:9132"
+ ],
+ "position_pc": {
+  "value": [
+   11.012067,
+   16.974427,
+   9.069554
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 72.318,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.24,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.54,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F6 V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.08621840810727009,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-66675",
+ "name": "Gl 521.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:66675",
+  "hd:118926",
+  "gl:521.1"
+ ],
+ "position_pc": {
+  "value": [
+   -13.371935,
+   -6.24388,
+   -1.080151
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 48.262,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.61,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.376,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.02731492422089181,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -24,11 +24,25 @@ CREDITS = {
     ARCHIVE: (
         "This research has made use of the NASA Exoplanet Archive, which is operated by the California "
         "Institute of Technology, under contract with the National Aeronautics and Space Administration "
-        "under the Exoplanet Exploration Program. Cite Christiansen et al. (2025). Check the current "
-        "wording at https://exoplanetarchive.ipac.caltech.edu/docs/acknowledge.html"
+        "under the Exoplanet Exploration Program. Citation: Christiansen et al. (2025), Planetary Science "
+        "Journal, https://iopscience.iop.org/article/10.3847/PSJ/ade3c2"
     ),
     HORIZONS: "NASA/JPL Solar System Dynamics Group, Horizons On-Line Ephemeris System.",
 }
+
+DATA_LICENSE = """# Data license
+
+The MIT license at the top of the repository covers the code, not these files. Each value names its source.
+
+- `hyg-4.4` (stars, including `index.json`): adapted from the HYG database v4.4 by David Nash, licensed
+  [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes: limited to 100 light years,
+  converted to JSON, names spelled out, values tagged. Share adaptations under the same license.
+- `nasa-exoplanet-archive-pscomppars` (exoplanets): from the NASA Exoplanet Archive, which told this project
+  that its acknowledgement is all it requires. Keep the acknowledgement and citation in `CREDITS.md` with any copy.
+- `jpl-horizons` (solar system planets): from NASA/JPL Horizons. We found no stated terms. Credit NASA/JPL.
+
+No source endorses this project. Values have not been checked against a second source and come with no warranty.
+"""
 
 
 def tagged(value, provenance: str, source: str) -> dict | None:
@@ -284,5 +298,6 @@ def build(raw_directory: Path, output_directory: Path, registry_path: Path) -> d
     (output_directory / "CREDITS.md").write_text(
         "# Credits\n\n" + "".join(f"- {text}\n" for text in CREDITS.values()), encoding="utf-8"
     )
+    (output_directory / "LICENSE.md").write_text(DATA_LICENSE, encoding="utf-8")
     registry.save()
     return report

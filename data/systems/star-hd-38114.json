@@ -1,0 +1,40 @@
+{
+ "id": "star:hd-38114",
+ "name": "GJ 3363",
+ "aliases": [],
+ "cross_references": [
+  "hd:38114",
+  "gl:3363"
+ ],
+ "position_pc": {
+  "value": [
+   1.161995,
+   17.551175,
+   11.159651
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 67.949,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.15,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "G5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.20777820975042652,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

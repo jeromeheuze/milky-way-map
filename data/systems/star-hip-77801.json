@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-77801",
+ "name": "39 Serpentis",
+ "aliases": [],
+ "cross_references": [
+  "hip:77801",
+  "hd:142267",
+  "gl:3924"
+ ],
+ "position_pc": {
+  "value": [
+   -8.875775,
+   -14.371331,
+   3.960759
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 56.585,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.07,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.598,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G0IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.978137704322986,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

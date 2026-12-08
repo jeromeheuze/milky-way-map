@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-56829",
+ "name": "GJ 3678",
+ "aliases": [],
+ "cross_references": [
+  "hip:56829",
+  "hd:101206",
+  "gl:3678"
+ ],
+ "position_pc": {
+  "value": [
+   -14.668165,
+   1.34812,
+   13.4168
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 64.984,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.22,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.98,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.17815581406628933,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

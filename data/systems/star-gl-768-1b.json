@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-768-1b",
+ "name": "Gl 768.1B",
+ "aliases": [],
+ "cross_references": [
+  "gl:768.1b"
+ ],
+ "position_pc": {
+  "value": [
+   8.882013,
+   -16.877015,
+   3.50551
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 63.245,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.1,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M3",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0018845167417215517,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

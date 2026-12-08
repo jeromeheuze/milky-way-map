@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-82817",
+ "name": "Gl 644A",
+ "aliases": [],
+ "cross_references": [
+  "hip:82817",
+  "hd:152751",
+  "gl:644a"
+ ],
+ "position_pc": {
+  "value": [
+   -1.703055,
+   -5.888724,
+   -0.898248
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 20.207,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.02,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.553,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M3Ve",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.008241381150130013,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

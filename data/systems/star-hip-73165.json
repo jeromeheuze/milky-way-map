@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-73165",
+ "name": "16 Librae",
+ "aliases": [],
+ "cross_references": [
+  "hip:73165",
+  "hd:132052",
+  "gl:9503"
+ ],
+ "position_pc": {
+  "value": [
+   -19.200694,
+   -18.734445,
+   -2.038952
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 87.747,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.47,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.318,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 10.270698960262813,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

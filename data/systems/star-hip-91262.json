@@ -1,0 +1,48 @@
+{
+ "id": "star:hip-91262",
+ "name": "Vega",
+ "aliases": [
+  "Alpha Lyrae",
+  "3 Lyrae"
+ ],
+ "cross_references": [
+  "hip:91262",
+  "hd:172167",
+  "gl:721"
+ ],
+ "position_pc": {
+  "value": [
+   0.960565,
+   -5.908009,
+   4.809731
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 25.045,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 0.03,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": -0.001,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "A0Vvar",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 49.93441887213498,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

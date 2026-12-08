@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-86765",
+ "name": "HIP 86765",
+ "aliases": [],
+ "cross_references": [
+  "hip:86765",
+  "hd:161098"
+ ],
+ "position_pc": {
+  "value": [
+   -2.135016,
+   -30.03778,
+   -2.062372
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 98.447,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.67,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.676,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.6785783509504071,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-44295",
+ "name": "GJ 1120A",
+ "aliases": [],
+ "cross_references": [
+  "hip:44295",
+  "hd:77175",
+  "gl:1120a"
+ ],
+ "position_pc": {
+  "value": [
+   -10.95819,
+   10.835398,
+   4.205979
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 52.102,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.67,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.285,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0V:p...",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.07564844408332812,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

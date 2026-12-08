@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-615-1b",
+ "name": "Gl 615.1B",
+ "aliases": [],
+ "cross_references": [
+  "gl:615.1b"
+ ],
+ "position_pc": {
+  "value": [
+   -10.63351,
+   -21.164717,
+   5.698159
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 79.453,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.5,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "G8 V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.5166542425669498,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

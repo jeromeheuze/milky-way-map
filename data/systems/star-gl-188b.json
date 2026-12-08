@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-188b",
+ "name": "Gl 188B",
+ "aliases": [],
+ "cross_references": [
+  "gl:188b"
+ ],
+ "position_pc": {
+  "value": [
+   3.416956,
+   14.641592,
+   5.073618
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 51.754,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.7,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "G4 V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.1513304741558168,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

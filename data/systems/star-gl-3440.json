@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3440",
+ "name": "GJ 3440",
+ "aliases": [],
+ "cross_references": [
+  "gl:3440"
+ ],
+ "position_pc": {
+  "value": [
+   -0.897337,
+   2.619948,
+   -22.557943
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 74.127,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.75,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.008978421709097255,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

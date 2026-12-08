@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-114455",
+ "name": "HIP 114455",
+ "aliases": [],
+ "cross_references": [
+  "hip:114455",
+  "hd:218760"
+ ],
+ "position_pc": {
+  "value": [
+   23.265305,
+   -5.071211,
+   -13.702068
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 89.603,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.65,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.966,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.22782427662500798,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

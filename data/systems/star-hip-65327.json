@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-65327",
+ "name": "Gl 509.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:65327",
+  "hd:238224",
+  "gl:509.1"
+ ],
+ "position_pc": {
+  "value": [
+   -12.305397,
+   -4.685954,
+   20.99567
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 80.832,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.69,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.262,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.07118688672622799,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

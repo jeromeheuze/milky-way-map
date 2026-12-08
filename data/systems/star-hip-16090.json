@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-16090",
+ "name": "HIP 16090",
+ "aliases": [],
+ "cross_references": [
+  "hip:16090"
+ ],
+ "position_pc": {
+  "value": [
+   16.515753,
+   20.995144,
+   13.838096
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 98.122,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.78,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.476,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.01530382532177437,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-19884",
+ "name": "Gl 167",
+ "aliases": [],
+ "cross_references": [
+  "hip:19884",
+  "hd:27274",
+  "gl:167"
+ ],
+ "position_pc": {
+  "value": [
+   3.418184,
+   7.004311,
+   -10.460011
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 42.546,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.64,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.115,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.1302566786136689,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

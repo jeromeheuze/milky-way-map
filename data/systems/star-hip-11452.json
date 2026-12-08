@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-11452",
+ "name": "Gl 98A",
+ "aliases": [],
+ "cross_references": [
+  "hip:11452",
+  "hd:15285",
+  "gl:98a"
+ ],
+ "position_pc": {
+  "value": [
+   13.661346,
+   10.272558,
+   1.324855
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 55.916,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.69,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.397,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K7V:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.08558546212208232,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

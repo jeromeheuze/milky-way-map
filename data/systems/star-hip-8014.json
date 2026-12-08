@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-8014",
+ "name": "GJ 3110",
+ "aliases": [],
+ "cross_references": [
+  "hip:8014",
+  "gl:3110"
+ ],
+ "position_pc": {
+  "value": [
+   15.583944,
+   7.510911,
+   -15.688134
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 76.169,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.19,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.381,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.015878153642056133,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

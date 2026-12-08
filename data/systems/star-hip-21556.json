@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-21556",
+ "name": "Gl 173",
+ "aliases": [],
+ "cross_references": [
+  "hip:21556",
+  "gl:173"
+ ],
+ "position_pc": {
+  "value": [
+   3.828396,
+   10.198489,
+   -2.12513
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 36.199,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.34,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.505,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M1",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.00784151540528121,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-27188",
+ "name": "Gl 215",
+ "aliases": [],
+ "cross_references": [
+  "hip:27188",
+  "gl:215"
+ ],
+ "position_pc": {
+  "value": [
+   0.395848,
+   6.382741,
+   12.148099
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 44.777,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.02,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.379,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.040476224868787304,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

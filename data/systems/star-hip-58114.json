@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-58114",
+ "name": "GJ 9381",
+ "aliases": [],
+ "cross_references": [
+  "hip:58114",
+  "gl:9381"
+ ],
+ "position_pc": {
+  "value": [
+   -26.271448,
+   0.559457,
+   0.446636
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 85.718,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.47,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.419,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.015531020752328458,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

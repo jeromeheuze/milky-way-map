@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-9160b",
+ "name": "GJ 9160B",
+ "aliases": [],
+ "cross_references": [
+  "gl:9160b"
+ ],
+ "position_pc": {
+  "value": [
+   8.260197,
+   22.143786,
+   -6.025263
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 79.55,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.3,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.6228737089440286,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

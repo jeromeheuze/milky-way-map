@@ -1,0 +1,36 @@
+{
+ "id": "star:hip-3937",
+ "name": "GJ 3060A",
+ "aliases": [],
+ "cross_references": [
+  "hip:3937",
+  "gl:3060a"
+ ],
+ "position_pc": {
+  "value": [
+   10.491115,
+   2.352447,
+   4.971757
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 38.635,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.01,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.0019195525237613793,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

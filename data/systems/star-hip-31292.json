@@ -1,0 +1,35 @@
+{
+ "id": "star:hip-31292",
+ "name": "HIP 31292",
+ "aliases": [],
+ "cross_references": [
+  "hip:31292"
+ ],
+ "position_pc": {
+  "value": [
+   -0.316527,
+   2.131914,
+   -8.409502
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 28.315,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.41,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.0017914306484060245,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-50782",
+ "name": "HIP 50782",
+ "aliases": [],
+ "cross_references": [
+  "hip:50782",
+  "hd:89813"
+ ],
+ "position_pc": {
+  "value": [
+   -23.507125,
+   10.693234,
+   5.165143
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 85.899,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.78,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.75,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.46687433439201875,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-38382",
+ "name": "9 Puppis A",
+ "aliases": [
+  "9 Puppis"
+ ],
+ "cross_references": [
+  "hip:38382",
+  "hd:64096",
+  "gl:291a"
+ ],
+ "position_pc": {
+  "value": [
+   -7.50733,
+   14.153226,
+   -3.964222
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 53.83,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.16,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.0473872763416394,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

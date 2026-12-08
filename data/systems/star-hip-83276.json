@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-83276",
+ "name": "Gl 650",
+ "aliases": [],
+ "cross_references": [
+  "hip:83276",
+  "hd:153631",
+  "gl:650"
+ ],
+ "position_pc": {
+  "value": [
+   -6.757095,
+   -25.747034,
+   -6.423637
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 89.309,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.12,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.608,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.9264031007363991,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

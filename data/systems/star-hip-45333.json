@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-45333",
+ "name": "16 Ursae Majoris",
+ "aliases": [],
+ "cross_references": [
+  "hip:45333",
+  "hd:79028",
+  "gl:337.1"
+ ],
+ "position_pc": {
+  "value": [
+   -7.020011,
+   6.192111,
+   17.185384
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 63.827,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.18,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.605,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F9V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.826181179810157,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

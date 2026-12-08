@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-67655",
+ "name": "HIP 67655",
+ "aliases": [],
+ "cross_references": [
+  "hip:67655",
+  "hd:120559"
+ ],
+ "position_pc": {
+  "value": [
+   -12.06506,
+   -6.393067,
+   -21.379766
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 82.739,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.97,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.663,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.3634126160642229,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

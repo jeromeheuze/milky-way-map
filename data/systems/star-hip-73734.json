@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-73734",
+ "name": "GJ 3890",
+ "aliases": [],
+ "cross_references": [
+  "hip:73734",
+  "gl:3890"
+ ],
+ "position_pc": {
+  "value": [
+   -6.120433,
+   -6.354988,
+   15.521589
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 58.232,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.5,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.011056050150387034,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

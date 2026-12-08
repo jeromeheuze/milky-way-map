@@ -1,0 +1,49 @@
+{
+ "id": "star:hip-86974",
+ "name": "Mu Herculis A",
+ "aliases": [
+  "86 Herculis A",
+  "Mu Herculis",
+  "86 Herculis"
+ ],
+ "cross_references": [
+  "hip:86974",
+  "hd:161797",
+  "gl:695a"
+ ],
+ "position_pc": {
+  "value": [
+   -0.434406,
+   -7.3437,
+   3.865655
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 27.105,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 3.42,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.75,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.5775078699705363,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

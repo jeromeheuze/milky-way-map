@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-78775",
+ "name": "Gl 611A",
+ "aliases": [],
+ "cross_references": [
+  "hip:78775",
+  "hd:144579",
+  "gl:611a"
+ ],
+ "position_pc": {
+  "value": [
+   -5.417667,
+   -9.869644,
+   9.168246
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 47.358,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.66,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.734,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G8V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.3981071705534972,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

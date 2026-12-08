@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-4084",
+ "name": "GJ 4084",
+ "aliases": [],
+ "cross_references": [
+  "gl:4084"
+ ],
+ "position_pc": {
+  "value": [
+   4.328931,
+   -18.877693,
+   8.808336
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 69.395,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.76,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0031045595881283557,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

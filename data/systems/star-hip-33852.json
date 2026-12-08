@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-33852",
+ "name": "Gl 257.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:33852",
+  "hd:51866",
+  "gl:257.1"
+ ],
+ "position_pc": {
+  "value": [
+   -3.544943,
+   12.860379,
+   15.013959
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 65.507,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.98,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.986,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.22573557110214454,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

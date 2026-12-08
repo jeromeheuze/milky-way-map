@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-12114",
+ "name": "268 G. Cet",
+ "aliases": [],
+ "cross_references": [
+  "hip:12114",
+  "hd:16160",
+  "gl:105a"
+ ],
+ "position_pc": {
+  "value": [
+   5.538462,
+   4.488223,
+   0.861013
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 23.419,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.79,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.918,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.21697015538008513,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

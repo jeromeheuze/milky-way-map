@@ -1,0 +1,48 @@
+{
+ "id": "star:hip-84405",
+ "name": "Guniibuu",
+ "aliases": [
+  "36 Ophiuchi A",
+  "36 Ophiuchi"
+ ],
+ "cross_references": [
+  "hip:84405",
+  "hd:155886",
+  "gl:663a"
+ ],
+ "position_pc": {
+  "value": [
+   -1.027046,
+   -5.204798,
+   -2.656955
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 19.352,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.33,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.855,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2:III:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.5680675741067719,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

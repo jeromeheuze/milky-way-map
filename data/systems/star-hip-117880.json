@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-117880",
+ "name": "HIP 117880",
+ "aliases": [],
+ "cross_references": [
+  "hip:117880",
+  "hd:224022"
+ ],
+ "position_pc": {
+  "value": [
+   21.120666,
+   -0.493707,
+   -17.91656
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 90.348,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.03,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.572,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F8IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.587021273464604,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

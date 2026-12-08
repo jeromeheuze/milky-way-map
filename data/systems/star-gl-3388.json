@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3388",
+ "name": "GJ 3388",
+ "aliases": [],
+ "cross_references": [
+  "gl:3388"
+ ],
+ "position_pc": {
+  "value": [
+   -0.690148,
+   11.254613,
+   14.263073
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 59.301,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.86,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.002066331517564482,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

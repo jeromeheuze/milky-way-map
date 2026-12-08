@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-67808",
+ "name": "Gl 533",
+ "aliases": [],
+ "cross_references": [
+  "hip:67808",
+  "gl:533"
+ ],
+ "position_pc": {
+  "value": [
+   -17.967487,
+   -9.700739,
+   4.692558
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 68.334,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.78,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.369,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.046816613972436416,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

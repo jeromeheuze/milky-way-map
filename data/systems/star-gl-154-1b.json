@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-154-1b",
+ "name": "Gl 154.1B",
+ "aliases": [],
+ "cross_references": [
+  "gl:154.1b"
+ ],
+ "position_pc": {
+  "value": [
+   10.660747,
+   16.016511,
+   -10.170511
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 70.981,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M3 V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.009453660459579653,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

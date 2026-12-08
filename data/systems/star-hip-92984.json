@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-92984",
+ "name": "HIP 92984",
+ "aliases": [],
+ "cross_references": [
+  "hip:92984",
+  "hd:175726"
+ ],
+ "position_pc": {
+  "value": [
+   6.463469,
+   -25.628215,
+   1.971158
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 86.445,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.71,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.583,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.267068224998548,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

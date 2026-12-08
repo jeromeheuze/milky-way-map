@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-42267",
+ "name": "GJ 3508",
+ "aliases": [],
+ "cross_references": [
+  "hip:42267",
+  "gl:3508"
+ ],
+ "position_pc": {
+  "value": [
+   -11.589055,
+   14.167542,
+   4.948766
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 61.842,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.8,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.563,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0059648564991937785,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

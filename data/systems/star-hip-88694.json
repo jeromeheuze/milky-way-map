@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-88694",
+ "name": "Gl 702.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:88694",
+  "hd:165185",
+  "gl:702.1"
+ ],
+ "position_pc": {
+  "value": [
+   0.396121,
+   -14.19176,
+   -10.322427
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 57.251,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.94,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.615,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.1292757442094157,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

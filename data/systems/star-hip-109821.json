@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-109821",
+ "name": "Gl 851.2",
+ "aliases": [],
+ "cross_references": [
+  "hip:109821",
+  "hd:210918",
+  "gl:851.2"
+ ],
+ "position_pc": {
+  "value": [
+   14.827393,
+   -7.3407,
+   -14.576985
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 71.92,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.23,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.648,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.3639548675066377,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

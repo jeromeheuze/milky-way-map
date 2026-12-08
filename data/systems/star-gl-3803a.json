@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3803a",
+ "name": "GJ 3803A",
+ "aliases": [],
+ "cross_references": [
+  "gl:3803a"
+ ],
+ "position_pc": {
+  "value": [
+   -13.545077,
+   -6.640244,
+   19.090069
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 79.357,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.3,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M3",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.006200118642087242,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

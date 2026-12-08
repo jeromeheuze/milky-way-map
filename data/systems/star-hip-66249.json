@@ -1,0 +1,48 @@
+{
+ "id": "star:hip-66249",
+ "name": "Heze",
+ "aliases": [
+  "Zeta Virginis",
+  "79 Virginis"
+ ],
+ "cross_references": [
+  "hip:66249",
+  "hd:118098",
+  "gl:3792"
+ ],
+ "position_pc": {
+  "value": [
+   -20.799365,
+   -9.118725,
+   -0.236175
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 74.076,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 3.38,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.114,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "A3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 19.971008660281843,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

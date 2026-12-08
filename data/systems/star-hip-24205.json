@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-24205",
+ "name": "HIP 24205",
+ "aliases": [],
+ "cross_references": [
+  "hip:24205",
+  "hd:33636"
+ ],
+ "position_pc": {
+  "value": [
+   5.908053,
+   27.661135,
+   2.178173
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 92.527,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.588,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.1107082559188641,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hd-146362",
+ "name": "Sigma Coronae Borealis B",
+ "aliases": [
+  "17 Coronae Borealis B",
+  "Sigma Coronae Borealis",
+  "17 Coronae Borealis"
+ ],
+ "cross_references": [
+  "hd:146362",
+  "gl:615.2b"
+ ],
+ "position_pc": {
+  "value": [
+   -7.988329,
+   -16.140612,
+   12.081973
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 70.735,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.72,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "G1 V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.8402335139076916,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

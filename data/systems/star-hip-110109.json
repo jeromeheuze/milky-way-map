@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-110109",
+ "name": "Gl 853A",
+ "aliases": [],
+ "cross_references": [
+  "hip:110109",
+  "hd:211415",
+  "gl:853a"
+ ],
+ "position_pc": {
+  "value": [
+   7.382862,
+   -3.511159,
+   -11.09963
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 44.962,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.36,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.614,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G1V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.187955027941651,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

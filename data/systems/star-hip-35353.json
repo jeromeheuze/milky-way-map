@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-35353",
+ "name": "GJ 3438",
+ "aliases": [],
+ "cross_references": [
+  "hip:35353",
+  "gl:3438"
+ ],
+ "position_pc": {
+  "value": [
+   -3.750777,
+   10.57187,
+   9.173201
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 47.262,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.3,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.508,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M1",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.01386755828871889,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

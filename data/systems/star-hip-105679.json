@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-105679",
+ "name": "Gl 826.2",
+ "aliases": [],
+ "cross_references": [
+  "hip:105679",
+  "gl:826.2"
+ ],
+ "position_pc": {
+  "value": [
+   13.468588,
+   -10.876911,
+   -18.366749
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 82.321,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.45,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.52,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.005807644175213118,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

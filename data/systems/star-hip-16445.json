@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-16445",
+ "name": "Gl 143.3",
+ "aliases": [],
+ "cross_references": [
+  "hip:16445",
+  "gl:143.3"
+ ],
+ "position_pc": {
+  "value": [
+   13.357052,
+   17.690953,
+   5.659223
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 74.618,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.26,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.55,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M3",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.005685910246988551,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

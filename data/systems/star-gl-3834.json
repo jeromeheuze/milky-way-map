@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3834",
+ "name": "GJ 3834",
+ "aliases": [],
+ "cross_references": [
+  "gl:3834"
+ ],
+ "position_pc": {
+  "value": [
+   -18.190564,
+   -12.089537,
+   9.478332
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 77.656,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.5,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.001966074633879099,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

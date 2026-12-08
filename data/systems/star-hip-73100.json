@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-73100",
+ "name": "GJ 3880",
+ "aliases": [],
+ "cross_references": [
+  "hip:73100",
+  "hd:132254",
+  "gl:3880"
+ ],
+ "position_pc": {
+  "value": [
+   -11.679364,
+   -11.316511,
+   19.127682
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 81.887,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.63,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.533,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 3.0732649292042913,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-51138",
+ "name": "HIP 51138",
+ "aliases": [],
+ "cross_references": [
+  "hip:51138",
+  "hd:307727"
+ ],
+ "position_pc": {
+  "value": [
+   -11.035391,
+   4.753013,
+   -23.482838
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 86.035,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.5,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.23,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.09602846792093805,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,48 @@
+{
+ "id": "star:hip-69673",
+ "name": "Arcturus",
+ "aliases": [
+  "Alpha Boötis",
+  "16 Boötis"
+ ],
+ "cross_references": [
+  "hip:69673",
+  "hd:124897",
+  "gl:541"
+ ],
+ "position_pc": {
+  "value": [
+   -8.823448,
+   -5.932531,
+   3.698938
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 36.717,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": -0.05,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.239,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2IIIp",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 115.55799554021293,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

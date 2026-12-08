@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-40118",
+ "name": "GJ 9256",
+ "aliases": [],
+ "cross_references": [
+  "hip:40118",
+  "hd:68017",
+  "gl:9256"
+ ],
+ "position_pc": {
+  "value": [
+   -9.988433,
+   15.433259,
+   11.692273
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 71.058,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.78,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.679,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G4V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.8024167763085841,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

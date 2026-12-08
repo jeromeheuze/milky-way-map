@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3728b",
+ "name": "GJ 3728B",
+ "aliases": [],
+ "cross_references": [
+  "gl:3728b"
+ ],
+ "position_pc": {
+  "value": [
+   -11.746287,
+   -1.487463,
+   -2.229649
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 39.296,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "g",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0050350060878790424,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

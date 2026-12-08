@@ -1,0 +1,40 @@
+{
+ "id": "star:hip-117779",
+ "name": "Gl 910",
+ "aliases": [],
+ "cross_references": [
+  "hip:117779",
+  "gl:910"
+ ],
+ "position_pc": {
+  "value": [
+   19.682003,
+   -0.589024,
+   10.922918
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 73.442,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.75,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.357,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.055616031959759206,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-46769",
+ "name": "Gl 353",
+ "aliases": [],
+ "cross_references": [
+  "hip:46769",
+  "gl:353"
+ ],
+ "position_pc": {
+  "value": [
+   -8.946689,
+   6.745552,
+   8.236775
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 45.356,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.19,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.475,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.014138391390945635,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

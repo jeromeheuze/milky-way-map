@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-49889",
+ "name": "GJ 3591",
+ "aliases": [],
+ "cross_references": [
+  "hip:49889",
+  "gl:3591"
+ ],
+ "position_pc": {
+  "value": [
+   -3.087645,
+   1.587627,
+   -27.739975
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 91.182,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.07,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.42,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.02539802813772817,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

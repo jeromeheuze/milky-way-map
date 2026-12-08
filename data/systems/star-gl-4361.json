@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-4361",
+ "name": "GJ 4361",
+ "aliases": [],
+ "cross_references": [
+  "gl:4361"
+ ],
+ "position_pc": {
+  "value": [
+   12.640183,
+   -0.745067,
+   -15.4813
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 65.231,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 14.6,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0005035006087879,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

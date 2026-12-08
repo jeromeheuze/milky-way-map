@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-83451",
+ "name": "GJ 9582A",
+ "aliases": [],
+ "cross_references": [
+  "hip:83451",
+  "hd:154712",
+  "gl:9582a"
+ ],
+ "position_pc": {
+  "value": [
+   -2.980203,
+   -11.801673,
+   20.734777
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 78.422,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.61,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.019,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K4V...",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.18113400926196016,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

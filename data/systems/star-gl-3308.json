@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-3308",
+ "name": "GJ 3308",
+ "aliases": [],
+ "cross_references": [
+  "gl:3308"
+ ],
+ "position_pc": {
+  "value": [
+   7.692634,
+   22.164047,
+   8.081339
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 80.932,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.4,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.002339914561055098,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

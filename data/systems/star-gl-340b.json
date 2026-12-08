@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-340b",
+ "name": "Gl 340B",
+ "aliases": [],
+ "cross_references": [
+  "gl:340b"
+ ],
+ "position_pc": {
+  "value": [
+   -11.702339,
+   10.003493,
+   8.380554
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 57.17,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.1,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "K3 V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.15402811480716133,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

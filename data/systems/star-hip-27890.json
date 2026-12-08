@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-27890",
+ "name": "Gl 224.1",
+ "aliases": [],
+ "cross_references": [
+  "hip:27890",
+  "hd:40409",
+  "gl:224.1"
+ ],
+ "position_pc": {
+  "value": [
+   0.305734,
+   11.875322,
+   -23.404792
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 85.605,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.65,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.022,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K1III/IV",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 8.279421637123338,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-11964",
+ "name": "Gl 103",
+ "aliases": [],
+ "cross_references": [
+  "hip:11964",
+  "hd:16157",
+  "gl:103"
+ ],
+ "position_pc": {
+  "value": [
+   6.546404,
+   5.224808,
+   -8.031079
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 37.846,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.89,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.39,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K7V comp SB",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.03259867889044682,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

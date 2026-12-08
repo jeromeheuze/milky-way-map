@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-112774",
+ "name": "Gl 875",
+ "aliases": [],
+ "cross_references": [
+  "hip:112774",
+  "hd:216133",
+  "gl:875"
+ ],
+ "position_pc": {
+  "value": [
+   13.379153,
+   -4.19766,
+   -1.744098
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 46.087,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 9.86,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.452,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.01978791335233736,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

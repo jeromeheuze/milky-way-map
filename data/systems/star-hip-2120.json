@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-2120",
+ "name": "Gl 21",
+ "aliases": [],
+ "cross_references": [
+  "hip:2120",
+  "gl:21"
+ ],
+ "position_pc": {
+  "value": [
+   5.558583,
+   0.654911,
+   15.497463
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 53.741,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.52,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.459,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M0",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.014641986429352763,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

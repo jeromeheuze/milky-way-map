@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3941",
+ "name": "GJ 3941",
+ "aliases": [],
+ "cross_references": [
+  "gl:3941"
+ ],
+ "position_pc": {
+  "value": [
+   -2.58386,
+   -4.729557,
+   23.191534
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 77.656,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 12.35,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "M1.5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.005670221181605433,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

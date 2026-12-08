@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-100925",
+ "name": "Gl 790",
+ "aliases": [],
+ "cross_references": [
+  "hip:100925",
+  "hd:194640",
+  "gl:790"
+ ],
+ "position_pc": {
+  "value": [
+   10.069952,
+   -13.395188,
+   -10.016766
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 63.677,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 6.61,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.724,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G6/G8V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.7537025766884254,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,49 @@
+{
+ "id": "star:hip-70497",
+ "name": "Theta Boötis A",
+ "aliases": [
+  "23 Boötis A",
+  "Theta Boötis",
+  "23 Boötis"
+ ],
+ "cross_references": [
+  "hip:70497",
+  "hd:126660",
+  "gl:549a"
+ ],
+ "position_pc": {
+  "value": [
+   -7.233871,
+   -5.313642,
+   11.426925
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 47.393,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.04,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.497,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F7V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 4.450409766495371,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

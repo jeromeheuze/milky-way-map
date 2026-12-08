@@ -1,0 +1,47 @@
+{
+ "id": "star:hip-104214",
+ "name": "61 Cygni A",
+ "aliases": [
+  "61 Cygni"
+ ],
+ "cross_references": [
+  "hip:104214",
+  "hd:201091",
+  "gl:820a"
+ ],
+ "position_pc": {
+  "value": [
+   1.979356,
+   -1.863636,
+   2.181892
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 11.371,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.2,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.069,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K5V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.08806432284180643,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-5862",
+ "name": "Nu Phoenicis",
+ "aliases": [],
+ "cross_references": [
+  "hip:5862",
+  "hd:7570",
+  "gl:55"
+ ],
+ "position_pc": {
+  "value": [
+   10.023612,
+   3.411601,
+   -10.786636
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 49.298,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.97,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.571,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "F8V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.045502431109353,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

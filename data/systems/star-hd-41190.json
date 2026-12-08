@@ -1,0 +1,40 @@
+{
+ "id": "star:hd-41190",
+ "name": "GJ 3383",
+ "aliases": [],
+ "cross_references": [
+  "hd:41190",
+  "gl:3383"
+ ],
+ "position_pc": {
+  "value": [
+   -0.352863,
+   18.569744,
+   6.285372
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 63.952,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.98,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "G5",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.21517905703397536,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

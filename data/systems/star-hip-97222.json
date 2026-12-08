@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-97222",
+ "name": "Gl 765.4A",
+ "aliases": [],
+ "cross_references": [
+  "hip:97222",
+  "hd:186858",
+  "gl:765.4a"
+ ],
+ "position_pc": {
+  "value": [
+   7.820123,
+   -15.760637,
+   11.690364
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 68.897,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.68,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K3V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.3293062701752084,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

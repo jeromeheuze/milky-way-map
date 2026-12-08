@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-64690",
+ "name": "HIP 64690",
+ "aliases": [],
+ "cross_references": [
+  "hip:64690",
+  "hd:113283"
+ ],
+ "position_pc": {
+  "value": [
+   -0.989584,
+   -0.338043,
+   -24.547701
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 80.137,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.11,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.71,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G5IV-V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.7530087105475889,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

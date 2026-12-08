@@ -1,0 +1,35 @@
+{
+ "id": "star:gl-816-1b",
+ "name": "Gl 816.1B",
+ "aliases": [],
+ "cross_references": [
+  "gl:816.1b"
+ ],
+ "position_pc": {
+  "value": [
+   9.640404,
+   -9.418172,
+   13.900103
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 63.147,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.0,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.0020606299132700004,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

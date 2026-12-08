@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-11565",
+ "name": "Gl 100A",
+ "aliases": [],
+ "cross_references": [
+  "hip:11565",
+  "hd:15468",
+  "gl:100a"
+ ],
+ "position_pc": {
+  "value": [
+   14.621447,
+   11.121247,
+   -6.678687
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 63.752,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.78,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.12,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K4V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.10232929922807536,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

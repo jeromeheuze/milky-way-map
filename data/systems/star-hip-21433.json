@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-21433",
+ "name": "Gl 171",
+ "aliases": [],
+ "cross_references": [
+  "hip:21433",
+  "hd:237287",
+  "gl:171"
+ ],
+ "position_pc": {
+  "value": [
+   6.022453,
+   15.710228,
+   24.400412
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 96.668,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 8.32,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.902,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K2V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.35941814631471447,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

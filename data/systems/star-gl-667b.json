@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-667b",
+ "name": "Gl 667B",
+ "aliases": [],
+ "cross_references": [
+  "gl:667b"
+ ],
+ "position_pc": {
+  "value": [
+   -1.017406,
+   -5.619572,
+   -3.99778
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 22.737,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.2,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "K5 V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.055821306891772615,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

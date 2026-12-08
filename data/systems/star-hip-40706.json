@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-40706",
+ "name": "GJ 1109",
+ "aliases": [],
+ "cross_references": [
+  "hip:40706",
+  "hd:70060",
+  "gl:1109"
+ ],
+ "position_pc": {
+  "value": [
+   -13.053888,
+   18.895299,
+   -17.092944
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 93.374,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 4.44,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.222,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "A4m...",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 11.956387999881212,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

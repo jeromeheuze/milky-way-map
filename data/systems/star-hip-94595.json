@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-94595",
+ "name": "HIP 94595",
+ "aliases": [],
+ "cross_references": [
+  "hip:94595"
+ ],
+ "position_pc": {
+  "value": [
+   7.906709,
+   -23.28406,
+   -15.615221
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 95.006,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.28,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.416,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.022740499508958956,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

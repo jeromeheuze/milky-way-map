@@ -1,0 +1,40 @@
+{
+ "id": "star:hip-59602",
+ "name": "GJ 9397",
+ "aliases": [],
+ "cross_references": [
+  "hip:59602",
+  "gl:9397"
+ ],
+ "position_pc": {
+  "value": [
+   -26.815131,
+   -1.562705,
+   8.05569
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 91.463,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.91,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "K:",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.011792340206530026,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

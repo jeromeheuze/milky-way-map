@@ -1,0 +1,44 @@
+{
+ "id": "star:hip-69064",
+ "name": "Gl 540",
+ "aliases": [],
+ "cross_references": [
+  "hip:69064",
+  "gl:540"
+ ],
+ "position_pc": {
+  "value": [
+   -2.342929,
+   -1.467099,
+   16.693229
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 55.187,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 10.31,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.379,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "M2",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.018741312399767552,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

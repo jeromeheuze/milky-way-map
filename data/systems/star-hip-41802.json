@@ -1,0 +1,40 @@
+{
+ "id": "star:hip-41802",
+ "name": "GJ 3501A",
+ "aliases": [],
+ "cross_references": [
+  "hip:41802",
+  "gl:3501a"
+ ],
+ "position_pc": {
+  "value": [
+   -16.075372,
+   20.694425,
+   -2.769843
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 85.944,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.19,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.387,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.02021156766960753,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

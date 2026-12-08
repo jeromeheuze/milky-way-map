@@ -1,0 +1,39 @@
+{
+ "id": "star:hip-103636",
+ "name": "HIP 103636",
+ "aliases": [],
+ "cross_references": [
+  "hip:103636"
+ ],
+ "position_pc": {
+  "value": [
+   11.059344,
+   -11.07326,
+   -25.799311
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 98.418,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.67,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 1.437,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.017029425618775473,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

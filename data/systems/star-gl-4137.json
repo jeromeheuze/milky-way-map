@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-4137",
+ "name": "GJ 4137",
+ "aliases": [],
+ "cross_references": [
+  "gl:4137"
+ ],
+ "position_pc": {
+  "value": [
+   10.837358,
+   -16.860218,
+   -9.597442
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 72.479,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 14.98,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0004381269820225,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

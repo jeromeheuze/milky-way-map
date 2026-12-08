@@ -1,0 +1,36 @@
+{
+ "id": "star:hip-72896",
+ "name": "Gl 568A",
+ "aliases": [],
+ "cross_references": [
+  "hip:72896",
+  "gl:568a"
+ ],
+ "position_pc": {
+  "value": [
+   -6.761181,
+   -6.408157,
+   4.061269
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 33.146,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 11.53,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": null,
+ "luminosity_solar": {
+  "value": 0.0021978598727848252,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

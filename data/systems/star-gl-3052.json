@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-3052",
+ "name": "GJ 3052",
+ "aliases": [],
+ "cross_references": [
+  "gl:3052"
+ ],
+ "position_pc": {
+  "value": [
+   11.962011,
+   2.34345,
+   1.958278
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 40.266,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.8,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0004010513660866,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

@@ -1,0 +1,39 @@
+{
+ "id": "star:gl-1194b",
+ "name": "GJ 1194B",
+ "aliases": [],
+ "cross_references": [
+  "gl:1194b"
+ ],
+ "position_pc": {
+  "value": [
+   -5.674589,
+   -8.10928,
+   9.389312
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 44.496,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 13.8,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": null,
+ "spectral_type": {
+  "value": "m",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.0004893279240819,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

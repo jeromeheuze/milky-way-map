@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-37853",
+ "name": "Gl 288A",
+ "aliases": [],
+ "cross_references": [
+  "hip:37853",
+  "hd:63077",
+  "gl:288a"
+ ],
+ "position_pc": {
+  "value": [
+   -5.594502,
+   11.272064,
+   -8.543229
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 49.605,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.36,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.589,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G0V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 1.4467716832477222,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

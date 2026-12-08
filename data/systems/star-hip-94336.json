@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-94336",
+ "name": "GJ 9648B",
+ "aliases": [],
+ "cross_references": [
+  "hip:94336",
+  "hd:179957",
+  "gl:9648b"
+ ],
+ "position_pc": {
+  "value": [
+   4.876505,
+   -14.989681,
+   18.689803
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 79.745,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 5.85,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.666,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "G4V+...",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 2.3790304458806246,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}

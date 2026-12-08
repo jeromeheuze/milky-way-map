@@ -1,0 +1,45 @@
+{
+ "id": "star:hip-109926",
+ "name": "GJ 4268A",
+ "aliases": [],
+ "cross_references": [
+  "hip:109926",
+  "hd:211472",
+  "gl:4268a"
+ ],
+ "position_pc": {
+  "value": [
+   11.191308,
+   -5.464271,
+   17.571867
+  ],
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "distance_ly": {
+  "value": 70.247,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "apparent_magnitude": {
+  "value": 7.5,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "colour_index": {
+  "value": 0.81,
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "spectral_type": {
+  "value": "K1V",
+  "provenance": "measured",
+  "source": "hyg-4.4"
+ },
+ "luminosity_solar": {
+  "value": 0.40401733537300044,
+  "provenance": "estimated",
+  "source": "hyg-4.4"
+ },
+ "planets": []
+}
